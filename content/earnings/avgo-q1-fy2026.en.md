@@ -70,7 +70,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: AI revenue of $8.4B, up 106% YoY and above the company's forecast</h3>
-<p>AI semiconductor revenue was $8.4B, 43% of total revenue. Hock Tan said <b>Q1 AI revenue of $8.4B, up 106% YoY, exceeded the company's outlook, driven by strong demand for custom AI accelerators and AI networking</b>, and said <b>AI revenue growth is accelerating, with Q2 AI semiconductor revenue expected to reach $10.7B</b> — about 27% QoQ growth.</p>
+<p>AI semiconductor revenue was $8.4B, 43% of total revenue. Hock Tan said: <b>"Q1 AI revenue of $8.4 billion grew 106% year-over-year, above our forecast, driven by robust demand for custom AI accelerators and AI networking,"</b> and added: <b>"Our AI revenue growth is accelerating, and we expect AI semiconductor revenue to be $10.7 billion in Q2"</b> — about 27% QoQ growth.</p>
 </div>
 
 <div class="sb">
@@ -80,12 +80,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 3: AI starts diluting gross margin; cost control makes up for it</h3>
-<p>Non-GAAP gross margin was 77.0%, 2.1pp below last year's 79.1% and 0.9pp below last quarter's 77.9%, as custom accelerators carry lower margins than software and traditional chips. But non-GAAP operating expenses rose only 3.8%, so operating margin actually rose from 65.9% to 66.4%. The CFO guided Q2 <b>revenue up 47% YoY to $22B, with adjusted EBITDA at 68% of revenue</b>.</p>
+<p>Non-GAAP gross margin was 77.0%, 2.1pp below last year's 79.1% and 0.9pp below last quarter's 77.9%, as custom accelerators carry lower margins than software and traditional chips. But non-GAAP operating expenses rose only 3.8%, so operating margin actually rose from 65.9% to 66.4%. The CFO said: <b>"In Q2 we expect revenue growth to increase 47% year-over-year to $22.0 billion, with adjusted EBITDA of 68%."</b></p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 4: $10.9B returned, more than the quarter's free cash flow</h3>
-<p>CFO Kirsten Spears said that <b>consistent with its commitment to return excess cash to shareholders, the company returned $10.9B in Q1 through $3.1B of cash dividends and $7.8B of buybacks</b>. That is about $2.9B more than free cash flow of $8.0B; cash fell $2.0B, total debt rose slightly by $900M, and shareholders' equity dipped. The company also announced a new $10B buyback program.</p>
+<p>CFO Kirsten Spears said: <b>"Consistent with our commitment to return excess cash to shareholders, we returned $10.9 billion in the first quarter through $3.1 billion of cash dividends and $7.8 billion of stock repurchases."</b> That is about $2.9B more than free cash flow of $8.0B; cash fell $2.0B, total debt rose slightly by $900M, and shareholders' equity dipped. The company also announced a new $10B buyback program.</p>
 </div>
 
 <div class="sb">

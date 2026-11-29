@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY26 EPS Guidance</div><div class="value">$3.65–3.70</div><div class="change wn">Prior $3.80–3.90</div></div>
 </div>
 
-> 📌 **Methodology note**: This article was refreshed to v3.0 format in Nov 2026. Palo Alto's fiscal year ends in July, so FY26 Q2 covers Nov 2025–Jan 2026. Figures were re-verified against the SEC Form 8-K press release (filed 2026/2/17) and Form 10-Q (filed 2026/2/18, US GAAP and company Non-GAAP, in $ millions), correcting earlier NGS ARR ("over $5B"→$6.3B), FCF margin (37.6% was not for this quarter), and valuation multiples, while removing unsourced inferences. Executive remarks are paraphrased from the press release. Share prices are from Yahoo Finance.
+> 📌 **Methodology note**: This article was refreshed to v3.0 format in Nov 2026. Palo Alto's fiscal year ends in July, so FY26 Q2 covers Nov 2025–Jan 2026. Figures were re-verified against the SEC Form 8-K press release (filed 2026/2/17) and Form 10-Q (filed 2026/2/18, US GAAP and company Non-GAAP, in $ millions), correcting earlier NGS ARR ("over $5B"→$6.3B), FCF margin (37.6% was not for this quarter), and valuation multiples, while removing unsourced inferences. Executive remarks are from the press release. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -84,17 +84,17 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: AI Accelerates Platformization</h3>
-<p>NGS ARR reached $6.3B (+33% YoY), accelerating from 29% in Q1. CEO Nikesh Arora noted that platformization <b>was accelerating due to AI, as customers seek to modernize and standardize their security architectures around Palo Alto's approach</b>, adding that AI security adoption remained <b>steady and strong</b> as a durable long-term trend. All four guided quarterly metrics topped the high end.</p>
+<p>NGS ARR reached $6.3B (+33% YoY), accelerating from 29% in Q1. CEO Nikesh Arora said platformization is "a trend that is <b>accelerating due to AI - customers are keen to both modernize and normalize their cybersecurity stack, aligning them to our approach</b>," adding: "We also saw <b>steady and strong</b> adoption of AI security, which we expect will be a long term trend." All four guided quarterly metrics topped the high end.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Operating Margin Exceeds 30% for Three Straight Quarters</h3>
-<p>Non-GAAP operating income reached $785M with a 30.3% operating margin, up 1.9pp YoY. CFO Dipak Golechha highlighted that this marked <b>the third consecutive quarter with a Non-GAAP operating margin above 30%</b>. Against 15% revenue growth, R&D rose just 1% and S&M 9%, demonstrating clear operating leverage; GAAP operating income grew 65% YoY.</p>
+<p>Non-GAAP operating income reached $785M with a 30.3% operating margin, up 1.9pp YoY. CFO Dipak Golechha pointed to <b>"our third straight quarter of 30%-plus non-GAAP operating margins."</b> Against 15% revenue growth, R&D rose just 1% and S&M 9%, demonstrating clear operating leverage; GAAP operating income grew 65% YoY.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 3: Two Acquisitions Expand the Platform</h3>
-<p>Palo Alto closed the acquisition of observability firm Chronosphere on 1/29 ($2.95B total consideration) and identity security leader CyberArk on 2/11 ($2.3B cash + 112M shares), then signed an agreement on 2/16 to acquire Koi Security for $300M. Golechha stated the company would apply <b>the operational excellence playbook built over recent years</b> to CyberArk and Chronosphere to unlock meaningful integration value.</p>
+<p>Palo Alto closed the acquisition of observability firm Chronosphere on 1/29 ($2.95B total consideration) and identity security leader CyberArk on 2/11 ($2.3B cash + 112M shares), then signed an agreement on 2/16 to acquire Koi Security for $300M. Golechha said: "We are deploying <b>the same playbook of operational excellence that has guided Palo Alto Networks the last several years</b> across CyberArk and Chronosphere, and look forward to driving significant integration value post-close."</p>
 </div>
 
 <div class="sb">

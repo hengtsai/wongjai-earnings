@@ -89,17 +89,17 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: AI revenue hits $5.2B as growth accelerates to 63%</h3>
-<p>CEO Hock Tan said record third-quarter revenue was driven by custom AI accelerators, networking, and VMware, <b>with Q3 AI revenue growth accelerating to 63% YoY at $5.2B</b>. Compared with +77% YoY ($4.1B) in Q1 and +46% YoY (over $4.4B) in Q2, AI growth re-accelerated in Q3. AI now represents roughly one-third of total revenue and nearly 60% of semiconductor revenue.</p>
+<p>CEO Hock Tan said: "Broadcom achieved record third quarter revenue on continued strength in custom AI accelerators, networking and VMware. <b>Q3 AI revenue growth accelerated to 63% year-over-year to $5.2 billion</b>." Compared with +77% YoY ($4.1B) in Q1 and +46% YoY (over $4.4B) in Q2, AI growth re-accelerated in Q3. AI now represents roughly one-third of total revenue and nearly 60% of semiconductor revenue.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Q4 AI guidance of $6.2B marks 11 straight quarters of growth</h3>
-<p>Tan said <b>Q4 AI semiconductor revenue is expected to accelerate to $6.2B, marking 11 consecutive quarters of growth</b>, as customers continue to invest heavily. Total Q4 revenue guidance is $17.4B (+24% YoY) with a 67% adjusted EBITDA margin. At $6.2B, AI would account for roughly 36% of Q4 revenue (our estimate).</p>
+<p>Tan said: <b>"We expect growth in AI semiconductor revenue to accelerate to $6.2 billion in Q4, delivering eleven consecutive quarters of growth, as our customers continue to strongly invest."</b> Total Q4 revenue guidance is $17.4B (+24% YoY) with a 67% adjusted EBITDA margin. At $6.2B, AI would account for roughly 36% of Q4 revenue (our estimate).</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 3: Record free cash flow of $7.0B</h3>
-<p>CFO Kirsten Spears said revenue grew 22% YoY to a record $16.0B and adjusted EBITDA rose 30% YoY to $10.7B, <b>reflecting strong operating leverage</b>; free cash flow hit a record $7.0B (+47% YoY), or 44% of revenue. Capex was just $140M, allowing the asset-light model to convert most EBITDA into cash.</p>
+<p>CFO Kirsten Spears said: "Consolidated revenue grew 22% year-over-year to a record $16.0 billion. Adjusted EBITDA increased 30% year-over-year to $10.7 billion <b>reflecting strong operating leverage</b>"; free cash flow hit a record $7.0B (+47% YoY), or 44% of revenue. Capex was just $140M, allowing the asset-light model to convert most EBITDA into cash.</p>
 </div>
 
 <div class="sb">

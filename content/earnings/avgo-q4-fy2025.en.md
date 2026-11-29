@@ -90,7 +90,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: AI Semiconductors Surge 74% YoY, Q1 Set to Double to $8.2B</h3>
-<p>Q4 revenue reached a record $18.02B (+28% YoY). CEO Hock Tan attributed the growth <b>primarily to a 74% YoY surge in AI semiconductor revenue</b> and projected continued momentum, <b>expecting Q1 AI semiconductor revenue to double YoY to $8.2B</b>, driven by custom AI accelerators and Ethernet AI switches. Against Q1 total revenue guidance of $19.1B, AI will account for over 40%.</p>
+<p>Q4 revenue reached a record $18.02B (+28% YoY). CEO Hock Tan said growth was <b>"driven primarily by AI semiconductor revenue increasing 74% year-over-year,"</b> and added: <b>"We see the momentum continuing in Q1 and expect AI semiconductor revenue to double year-over-year to $8.2 billion, driven by custom AI accelerators and Ethernet AI switches."</b> Against Q1 total revenue guidance of $19.1B, AI will account for over 40%.</p>
 </div>
 
 <div class="sb">
@@ -105,7 +105,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 4: Full-Year FCF Hits $26.9B, Dividend Raised for 15th Consecutive Year</h3>
-<p>CFO Kirsten Spears noted that FY25 adjusted EBITDA rose 35% YoY to a record $43.0B, with free cash flow reaching $26.9B. Supported by cash flow growth, the quarterly dividend was raised 10% to $0.65—targeting $2.60 for full-year FY26—<b>marking the 15th consecutive annual increase since dividends began in 2011</b>. Q4 FCF represented 41% of revenue on just $240M in CapEx.</p>
+<p>CFO Kirsten Spears noted that FY25 adjusted EBITDA rose 35% YoY to a record $43.0B, with free cash flow reaching $26.9B. Supported by cash flow growth, the quarterly dividend was raised 10% to $0.65—targeting $2.60 for full-year FY26—<b>"the fifteenth consecutive increase in annual dividends since we initiated dividends in fiscal 2011."</b> Q4 FCF represented 41% of revenue on just $240M in CapEx.</p>
 </div>
 
 <div class="sb">

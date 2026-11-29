@@ -88,12 +88,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: ARR tops $5.25B, growth accelerates to 24%</h3>
-<p>CEO George Kurtz said <b>FY26 will go down as the best year in CrowdStrike's history</b>; ending ARR was $5.25B, making it the fastest and only pure-play cybersecurity software company to reach that scale, and full-year net new ARR was $1.01B, topping $1B for the first time. Q4 net new ARR was $331M, up 47% YoY, and ARR growth accelerated to 24%.</p>
+<p>CEO George Kurtz said: <b>"FY26 will go down in our history books as CrowdStrike's best year yet"</b>; ending ARR was $5.25B, making it the fastest and only pure-play cybersecurity software company to reach that scale, and full-year net new ARR was $1.01B, topping $1B for the first time. Q4 net new ARR was $331M, up 47% YoY, and ARR growth accelerated to 24%.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Falcon Flex up more than 120% YoY</h3>
-<p>Ending ARR from Falcon Flex accounts reached $1.69B, up more than 120% YoY, now about one-third of total ARR (our estimate). Customers using 6 or more modules make up 50% and those using 8 or more 24%, as platformization drives cross-selling. Kurtz said that as enterprises rapidly adopt AI, CrowdStrike is <b>the critical infrastructure securing every layer of AI, from GPUs to agents to prompts</b>.</p>
+<p>Ending ARR from Falcon Flex accounts reached $1.69B, up more than 120% YoY, now about one-third of total ARR (our estimate). Customers using 6 or more modules make up 50% and those using 8 or more 24%, as platformization drives cross-selling. Kurtz said: <b>"As enterprises rapidly adopt AI, CrowdStrike is mission-critical infrastructure - securing AI across every layer from GPU to agent to prompt."</b></p>
 </div>
 
 <div class="sb">
@@ -103,12 +103,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 4: Record cash flow, deferred revenue up 27%</h3>
-<p>Q4 operating cash flow was $498M and free cash flow $376M; for the full year they were $1.61B and $1.24B, both records. Deferred revenue rose 27% YoY to $4.75B, faster than revenue growth. With $5.23B in cash and only $750M of long-term debt, the balance sheet is healthy. Podbere said the combination of accelerating growth, expanding profitability and record cash flow puts the company <b>in rare territory</b>.</p>
+<p>Q4 operating cash flow was $498M and free cash flow $376M; for the full year they were $1.61B and $1.24B, both records. Deferred revenue rose 27% YoY to $4.75B, faster than revenue growth. With $5.23B in cash and only $750M of long-term debt, the balance sheet is healthy. Podbere said: "The combination of accelerating growth, expanding profitability, and record cash flow generation puts CrowdStrike <b>in rare air</b>."</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 5: FY27 ARR guidance raised again, targeting $20B by FY36</h3>
-<p>Podbere said the company entered FY27 with a record Q1 pipeline and therefore has <b>strong confidence in raising its FY27 ARR outlook again</b>. FY27 guidance calls for ending ARR of $6.47–6.52B, revenue of $5.87–5.93B and non-GAAP EPS of $4.78–4.90; the long-term target is ending ARR of $20B in FY36. The company also acquired SGNL and Seraphic Security this quarter.</p>
+<p>Podbere said: "With exceptional momentum across the business and a record Q1 pipeline entering FY27, <b>we have strong conviction to once again raise our FY27 ARR outlook</b>." FY27 guidance calls for ending ARR of $6.47–6.52B, revenue of $5.87–5.93B and non-GAAP EPS of $4.78–4.90; the long-term target is ending ARR of $20B in FY36. The company also acquired SGNL and Seraphic Security this quarter.</p>
 </div>
 
 ---

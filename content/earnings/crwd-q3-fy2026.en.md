@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY26 Revenue Guidance</div><div class="value">$4.797B–$4.807B</div><div class="change up">Raised</div></div>
 </div>
 
-> 📌 **Basis note**: This historical quarter was backfilled in 2026/11. Financial data come from CrowdStrike's SEC Form 8-K press release filed on 2025/12/2 (US GAAP, in $ thousands); Q3 guidance is from the Q2 release on 2025/8/27. CrowdStrike's fiscal year ends in January, and FY26 Q3 ended 2025/10/31. The company completed a 4-for-1 stock split in 2026/7; all share prices and per-share figures here are on a pre-split basis (Yahoo split-adjusted price ×4). Management remarks are paraphrased from the press release.
+> 📌 **Basis note**: This historical quarter was backfilled in 2026/11. Financial data come from CrowdStrike's SEC Form 8-K press release filed on 2025/12/2 (US GAAP, in $ thousands); Q3 guidance is from the Q2 release on 2025/8/27. CrowdStrike's fiscal year ends in January, and FY26 Q3 ended 2025/10/31. The company completed a 4-for-1 stock split in 2026/7; all share prices and per-share figures here are on a pre-split basis (Yahoo split-adjusted price ×4). Management remarks are from the press release.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -81,17 +81,17 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Net New ARR Accelerates 73% YoY</h3>
-<p>Q3 net new ARR surged 73% YoY to a Q3 record of $265M, lifting ending ARR to $4.92B with growth accelerating to 23%. CEO Kurtz described <b>Q3 as one of the best quarters in the company's history</b>, noting accelerating ARR growth across endpoint, cloud security, next-gen identity, and SIEM. Year-ago comparisons also benefited from a low base following the July 2024 outage (our inference).</p>
+<p>Q3 net new ARR surged 73% YoY to a Q3 record of $265M, lifting ending ARR to $4.92B with growth accelerating to 23%. CEO Kurtz said: <b>"Q3 was one of our best quarters in company history,"</b> noting accelerating ARR growth across endpoint, cloud security, next-gen identity, and SIEM. Year-ago comparisons also benefited from a low base following the July 2024 outage (our inference).</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Falcon Flex Drives Consolidation</h3>
-<p>Ending ARR from customers on the Falcon Flex subscription model exceeded $1.35B, up more than 200% YoY. Flex lets customers commit budgets upfront and flexibly deploy modules, supporting 49% adoption of six or more modules. The company said its single platform combined with Flex enables vendor consolidation, positioning CrowdStrike as <b>the operating system for cybersecurity</b>.</p>
+<p>Ending ARR from customers on the Falcon Flex subscription model exceeded $1.35B, up more than 200% YoY. Flex lets customers commit budgets upfront and flexibly deploy modules, supporting 49% adoption of six or more modules. The company said its single platform combined with Flex enables vendor consolidation, <b>"positioning CrowdStrike as the operating system of cybersecurity."</b></p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 3: Profitability Metrics Top Guidance Across the Board</h3>
-<p>Revenue of $1.23B, Non-GAAP operating income of $265M, and Non-GAAP EPS of $0.96 all topped the upper end of guidance, implying a 21% Non-GAAP operating margin (our estimate). The CFO noted that <b>results exceeded guidance across all guided metrics</b>. However, GAAP operating loss widened YoY to $69.4M, mainly due to stock-based compensation and outage-related costs (our inference).</p>
+<p>Revenue of $1.23B, Non-GAAP operating income of $265M, and Non-GAAP EPS of $0.96 all topped the upper end of guidance, implying a 21% Non-GAAP operating margin (our estimate). The CFO said: <b>"We delivered outstanding third quarter results, exceeding expectations across all guided metrics."</b> However, GAAP operating loss widened YoY to $69.4M, mainly due to stock-based compensation and outage-related costs (our inference).</p>
 </div>
 
 <div class="sb">

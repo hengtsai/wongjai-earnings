@@ -87,7 +87,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Record revenue as royalties rise 27%</h3>
-<p>CEO Rene Haas said Arm <b>delivered a record revenue quarter as AI compute demand across its platform continues to accelerate</b>. Revenue grew 26% YoY to $1.242B—a fourth consecutive $1B+ quarter—while royalties hit a record $737M (+27% YoY), driven by higher-royalty-rate chips such as Armv9 and CSS alongside growing data center adoption.</p>
+<p>CEO Rene Haas said: <b>"Arm delivered a record revenue quarter as demand for AI computing on our platform continues to accelerate."</b> Revenue grew 26% YoY to $1.242B—a fourth consecutive $1B+ quarter—while royalties hit a record $737M (+27% YoY), driven by higher-royalty-rate chips such as Armv9 and CSS alongside growing data center adoption.</p>
 </div>
 
 <div class="sb">

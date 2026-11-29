@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Free Cash Flow</div><div class="value">$15.8B</div><div class="change dn">▼22% YoY</div></div>
 </div>
 
-> 📌 **Basis of figures**: This older article was refreshed in 2026/11 in the v3.0 format. Figures were re-verified line by line against Microsoft's Form 8-K press release filed with the SEC on 2026/4/29 (U.S. GAAP, in US$ millions; prior-year figures as recast by the company), correcting the old version's errors in prior-year revenue and EPS, prior-quarter revenue, gross margin and free cash flow growth, and removing unverified third-party estimates. Earnings call quotes come from the transcript on Microsoft's investor relations website. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: This older article was refreshed in 2026/11 in the v3.0 format. Figures were re-verified line by line against Microsoft's Form 8-K press release filed with the SEC on 2026/4/29 (U.S. GAAP, in US$ millions; prior-year figures as recast by the company), correcting the old version's errors in prior-year revenue and EPS, prior-quarter revenue, gross margin and free cash flow growth, and removing unverified third-party estimates. Earnings call quotes come from the Motley Fool transcript; the Chinese version was translated from the transcript on Microsoft's investor relations website. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -72,22 +72,22 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: AI run rate tops $37B, Azure up 40% YoY</h3>
-<p>CEO Satya Nadella said in the press release that <b>the AI business has passed a $37B annual revenue run rate, up 123% YoY</b>. Azure revenue grew 40% (39% in constant currency); CFO Amy Hood said this was above the company's estimate because <b>capacity was delivered earlier in the quarter</b>, lifting usage of both AI and non-AI services. She also noted that demand across workloads, customer segments and regions still exceeds available capacity.</p>
+<p>CEO Satya Nadella said in the press release: <b>"Our AI business surpassed an annual revenue run rate of $37 billion, up 123% year-over-year."</b> Azure revenue grew 40% (39% in constant currency); CFO Amy Hood said results were ahead of expectations <b>"as we delivered capacity earlier in the quarter, enabling increased consumption across both AI and non-AI services."</b> She also noted that demand across workloads, customer segments and regions still exceeds available capacity.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Calendar-year capex about $190B, roughly $25B from price increases</h3>
-<p>Hood projects calendar 2026 capex of about $190B, roughly $25B of it from higher component prices; Q4 will rise to over $40B, and about $5B of the sequential increase is also price-driven. When analysts estimated that about $120B must be spent in the second half, Hood replied that <b>she is quite confident in overcoming these physical constraints</b>, noting that most of the increase is CPUs, GPUs and storage that can be deployed quickly. She also said capacity will stay constrained at least through the end of 2026.</p>
+<p>Hood projects calendar 2026 capex of about $190B, roughly $25B of it from higher component prices; Q4 will rise to over $40B, and about $5B of the sequential increase is also price-driven. When analysts estimated that about $120B must be spent in the second half, Hood replied: <b>"I actually feel quite good about our ability to work through the physical limitations,"</b> noting that much of the increase is CPUs, GPUs and storage that can be deployed quickly. She also said capacity will stay constrained at least through the end of 2026.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 3: RPO of $627B, up 26% YoY excluding OpenAI</h3>
-<p>Commercial remaining performance obligation (RPO) was $627B, up 99% YoY, with a weighted average duration of about 2.5 years; excluding OpenAI it grew 26% YoY, in line with past seasonality. About 25% will be recognized within 12 months, up 39% YoY. Commercial bookings excluding OpenAI rose 7% YoY but fell 4% including OpenAI. Hood noted that <b>more than $600B of revenue is still waiting to be delivered</b>, so the key is converting capex into revenue as fast as possible.</p>
+<p>Commercial remaining performance obligation (RPO) was $627B, up 99% YoY, with a weighted average duration of about 2.5 years; excluding OpenAI it grew 26% YoY, in line with past seasonality. About 25% will be recognized within 12 months, up 39% YoY. Commercial bookings excluding OpenAI rose 7% YoY but fell 4% including OpenAI. Hood pointed to the book of business, <b>"over $600 billion of revenue that we still need to deliver,"</b> so the key is converting capex into revenue as fast as possible.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 4: Copilot passes 20M seats, pricing moves toward usage</h3>
-<p>M365 commercial cloud revenue grew 19% YoY, and paid Copilot seats passed 20M with net adds accelerating. Hood said the per-seat business will become <b>a licensing business plus a usage business</b>, so bookings may not reflect the full value. Nadella added that <b>any business priced per user will become priced per user plus usage</b>. GitHub Copilot moves to usage-based billing from June 1, and Q4 cloud gross margin is expected to fall to about 64% as GitHub usage rises.</p>
+<p>M365 commercial cloud revenue grew 19% YoY, and paid Copilot seats passed 20M with net adds accelerating. Hood described the model as <b>"a licensed business plus a consumption business,"</b> so bookings may not reflect the full value. Nadella added: <b>"The basic transformation of any per-user business of ours—whether it is productivity, coding, or security—will become a per-user and usage business."</b> GitHub Copilot moves to usage-based billing from June 1, and Q4 cloud gross margin is expected to fall to about 64% as GitHub usage rises.</p>
 </div>
 
 <div class="sb">
@@ -101,7 +101,7 @@ draft: false
 
 <div class="sb">
 <h3>🏰 Core moat: AI gross margins are better than in the cloud transition</h3>
-<p>Responding to concerns that AI burns too much cash, Hood said <b>AI gross margins have consistently been better than during the cloud transition</b>, because usage pricing reflects value, partner IP can be used royalty-free over the long term, and in-house hardware plus hardware-software efficiency gains help. Microsoft owns both the Azure platform and first-party apps such as Copilot and GitHub, can shift capacity between internal and external demand, and enterprise switching costs are high.</p>
+<p>Responding to concerns that AI burns too much cash, Hood said margins <b>"were actually better and have remained better in our AI business versus where we saw them in the cloud transition looking back,"</b> because usage pricing reflects value, partner IP can be used royalty-free over the long term, and in-house hardware plus hardware-software efficiency gains help. Microsoft owns both the Azure platform and first-party apps such as Copilot and GitHub, can shift capacity between internal and external demand, and enterprise switching costs are high.</p>
 </div>
 
 ### FY26 Q4 Official Guidance
@@ -196,5 +196,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: Microsoft FY2026 Q3 Form 8-K press release (2026-04-29); FY26 Q3 earnings call transcript on Microsoft's investor relations website (remarks by Satya Nadella and Amy Hood, paraphrased here); Microsoft FY26 Q4 Form 8-K and earnings call (2026-07-29, used only for the look-back); Yahoo Finance share prices (as of 2026-11-13).
+<b>Sources</b>: Microsoft FY2026 Q3 Form 8-K press release (2026-04-29); FY26 Q3 earnings call transcript (remarks by Satya Nadella and Amy Hood, quoted from the Motley Fool transcript); Microsoft FY26 Q4 Form 8-K and earnings call (2026-07-29, used only for the look-back); Yahoo Finance share prices (as of 2026-11-13).
 </div>

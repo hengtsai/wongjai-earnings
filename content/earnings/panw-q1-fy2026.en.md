@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY26 EPS Guidance</div><div class="value">$3.80–3.90</div><div class="change up">Raised</div></div>
 </div>
 
-> 📌 **Methodology**: This article was added in Nov 2026 to backfill historical quarters. Palo Alto's fiscal year ends in July, so FY26 Q1 covers Aug–Oct 2025. Financial data are sourced from the SEC Form 8-K earnings release filed on 2025/11/19 (US GAAP and company Non-GAAP, in $M) and Form 10-Q filed on 2025/11/20; Q1 and prior full-year guidance are from the FY25 Q4 release on 2025/8/18. Free cash flow equals operating cash flow minus CapEx (a 10-Q non-GAAP figure, distinct from the adjusted FCF used in company guidance). Management remarks are paraphrased from the press release. Stock prices are from Yahoo Finance.
+> 📌 **Methodology**: This article was added in Nov 2026 to backfill historical quarters. Palo Alto's fiscal year ends in July, so FY26 Q1 covers Aug–Oct 2025. Financial data are sourced from the SEC Form 8-K earnings release filed on 2025/11/19 (US GAAP and company Non-GAAP, in $M) and Form 10-Q filed on 2025/11/20; Q1 and prior full-year guidance are from the FY25 Q4 release on 2025/8/18. Free cash flow equals operating cash flow minus CapEx (a 10-Q non-GAAP figure, distinct from the adjusted FCF used in company guidance). Management remarks are from the press release. Stock prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -83,12 +83,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Beats Guidance Across All Metrics</h3>
-<p>CEO Nikesh Arora noted that <b>the company had a strong start to the fiscal year, delivering solid results across all metrics and securing major platformization wins</b>. Revenue of $2.47B (+16% YoY), NGS ARR of $5.9B (+29% YoY), RPO of $15.5B (+24% YoY), and Non-GAAP EPS of $0.93 all met or exceeded the top end of guidance.</p>
+<p>CEO Nikesh Arora said: <b>"Our strong start to the fiscal year was marked by excellent results across all metrics, and significant platformization wins."</b> Revenue of $2.47B (+16% YoY), NGS ARR of $5.9B (+29% YoY), RPO of $15.5B (+24% YoY), and Non-GAAP EPS of $0.93 all met or exceeded the top end of guidance.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Operating Margin Tops 30% for Second Straight Quarter</h3>
-<p>Non-GAAP operating income was $746M for a 30.2% operating margin, up 1.4pp from 28.8% a year ago. CFO Dipak Golechha highlighted that this marked <b>another quarter of operating margins above 30%</b>, reinforcing confidence in reaching an adjusted free cash flow margin of over 40% in FY28. GAAP net income fell 5% YoY to $334M due to higher income taxes.</p>
+<p>Non-GAAP operating income was $746M for a 30.2% operating margin, up 1.4pp from 28.8% a year ago. CFO Dipak Golechha said: "This sustained profitable growth was reflected by <b>another quarter of 30% plus operating margin</b> and reinforces our confidence in achieving 40% plus adjusted free cash flow margin in FY'28." GAAP net income fell 5% YoY to $334M due to higher income taxes.</p>
 </div>
 
 <div class="sb">

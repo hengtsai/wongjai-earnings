@@ -91,12 +91,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: New iPhones Sold for Just Two Weeks, Yet September Quarter Sets Record</h3>
-<p>iPhone revenue rose 6.1% YoY to $49.0B, setting a September-quarter record even though the iPhone 17 lineup and iPhone Air launched mid-September and contributed only about two weeks of sales. CEO Tim Cook described it as <b>the company's best iPhone lineup ever</b>, adding that alongside the M5 MacBook Pro and iPad Pro, Apple was <b>entering the holiday season with its strongest lineup ever</b>. Mac grew 12.7% YoY, making it the fastest-growing hardware category.</p>
+<p>iPhone revenue rose 6.1% YoY to $49.0B, setting a September-quarter record even though the iPhone 17 lineup and iPhone Air launched mid-September and contributed only about two weeks of sales. CEO Tim Cook said: "In September, we were thrilled to launch <b>our best iPhone lineup ever</b>," adding that with the M5 MacBook Pro and iPad Pro, "we are excited to be sharing <b>our most extraordinary lineup of products as we head into the holiday season</b>." Mac grew 12.7% YoY, making it the fastest-growing hardware category.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Services Hits Record $28.8B, Driving Nearly Half of Gross Profit</h3>
-<p>Services revenue climbed 15.1% YoY to an all-time high of $28.75B, with a 75.3% gross margin (vs. 74.0% a year ago). Services accounted for only 28% of revenue but generated 44.8% of total gross profit, lifting consolidated gross margin to 47.2%. CFO Kevan Parekh stated that high customer satisfaction and loyalty drove <b>the active installed base to a new all-time high across all product categories and geographic segments</b>, forming the foundation for continued Services growth.</p>
+<p>Services revenue climbed 15.1% YoY to an all-time high of $28.75B, with a 75.3% gross margin (vs. 74.0% a year ago). Services accounted for only 28% of revenue but generated 44.8% of total gross profit, lifting consolidated gross margin to 47.2%. CFO Kevan Parekh said: "And thanks to our very high levels of customer satisfaction and loyalty, <b>our installed base of active devices also reached a new all-time high across all product categories and geographic segments</b>," forming the foundation for continued Services growth.</p>
 </div>
 
 <div class="sb">

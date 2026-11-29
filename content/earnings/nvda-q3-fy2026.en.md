@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q4 Revenue Guide</div><div class="value">$65.0B</div><div class="change up">±2%, +14% QoQ</div></div>
 </div>
 
-> 📌 **Methodology**: This article was added in Nov 2026 to backfill historical quarters. Financial data are sourced from NVIDIA's SEC Form 8-K earnings release (Exhibit 99.1) and CFO Commentary (Exhibit 99.2) filed on 2025/11/19, prepared under US GAAP in $M for the fiscal quarter ended 2025/10/26. Earnings call transcripts were unavailable; management remarks are paraphrased from the press release and CFO Commentary.
+> 📌 **Methodology**: This article was added in Nov 2026 to backfill historical quarters. Financial data are sourced from NVIDIA's SEC Form 8-K earnings release (Exhibit 99.1) and CFO Commentary (Exhibit 99.2) filed on 2025/11/19, prepared under US GAAP in $M for the fiscal quarter ended 2025/10/26. Earnings call transcripts were unavailable; management remarks are from the press release and CFO Commentary.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -85,22 +85,22 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Blackwell Ultra Becomes Mainstream; Cloud GPUs Sold Out</h3>
-<p>Data Center revenue hit $51.2B (+25% QoQ), with Compute at $43.0B (+27% QoQ). Jensen Huang noted that <b>Blackwell sales are off the charts and cloud GPUs are sold out, with compute demand for both training and inference growing exponentially as the industry enters a virtuous cycle of AI</b>. The CFO stated that Blackwell Ultra is now the leading architecture across all customer categories, while demand for prior-generation Blackwell remains strong.</p>
+<p>Data Center revenue hit $51.2B (+25% QoQ), with Compute at $43.0B (+27% QoQ). Jensen Huang said: <b>"Blackwell sales are off the charts, and cloud GPUs are sold out,"</b> adding: "Compute demand keeps accelerating and compounding across training and inference — each growing exponentially. We've entered the virtuous cycle of AI." The CFO stated that Blackwell Ultra is now the leading architecture across all customer categories, while demand for prior-generation Blackwell remains strong.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Networking Surges 162% YoY as NVLink Becomes Second Engine</h3>
-<p>Networking revenue reached $8.2B (+162% YoY), accounting for 16% of Data Center revenue. The CFO attributed this primarily to <b>the introduction and continued ramp of the NVLink compute fabric in GB200 and GB300 systems</b>, alongside growth in XDR InfiniBand and AI Ethernet, though QoQ growth was 13% due to shipment timing and supply fluctuations. Meta, Microsoft, and Oracle announced adoption of Spectrum-X Ethernet switches.</p>
+<p>Networking revenue reached $8.2B (+162% YoY), accounting for 16% of Data Center revenue. The CFO attributed this primarily to <b>"the introduction and continued growth of NVLink compute fabric for GB200 and GB300 systems,"</b> alongside growth in XDR InfiniBand and AI Ethernet, though QoQ growth was 13% due to shipment timing and supply fluctuations. Meta, Microsoft, and Oracle announced adoption of Spectrum-X Ethernet switches.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 3: Gross Margin Rebounds, Q4 Guided Near 75%</h3>
-<p>GAAP gross margin rose 1.0pp QoQ to 73.4%, though down 1.2pp YoY. The CFO explained that the YoY decline reflected <b>the transition from Hopper HGX systems to full-rack Blackwell data center solutions</b>, while the QoQ rebound stemmed from improved mix and cost efficiency as Blackwell ramped. Q4 GAAP gross margin is guided at 74.8% ±0.5pp, up another 1.4pp.</p>
+<p>GAAP gross margin rose 1.0pp QoQ to 73.4%, though down 1.2pp YoY. The CFO said the YoY decline came "as <b>our business model transitioned from offering Hopper HGX™ systems to Blackwell full-scale datacenter solutions</b>," while the QoQ rebound stemmed from improved mix and cost efficiency as Blackwell ramped. Q4 GAAP gross margin is guided at 74.8% ±0.5pp, up another 1.4pp.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 4: Inventory & Commitments Surge to Lock In Long-Lead Components</h3>
-<p>Inventory climbed 32% QoQ from $15.0B to $19.8B—nearly double the late-January level—while supply-related commitments reached $50.3B. The CFO noted that <b>the company is placing orders to secure long-lead-time components to satisfy Blackwell demand and support upcoming architecture ramps</b>. Accounts receivable stood at $33.4B with DSO improving from 54 to 53 days, while operating cash flow still grew 35% YoY and FCF reached $22.1B.</p>
+<p>Inventory climbed 32% QoQ from $15.0B to $19.8B—nearly double the late-January level—while supply-related commitments reached $50.3B. The CFO said: <b>"We are ordering to secure long lead-time components, meet the demand for Blackwell, and support future architecture ramps."</b> Accounts receivable stood at $33.4B with DSO improving from 54 to 53 days, while operating cash flow still grew 35% YoY and FCF reached $22.1B.</p>
 </div>
 
 <div class="sb">
@@ -206,5 +206,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: NVIDIA FY26 Q3 Form 8-K earnings release (Exhibit 99.1) and CFO Commentary (Exhibit 99.2, 2025-11-19) for income statement, balance sheet, cash flow statement, market platform revenue, and Q4 guidance; NVIDIA FY2025 Form 10-K (XBRL, for TTM calculations); NVIDIA FY26 Q3 Form 10-Q cover page share count; Jensen Huang remarks and CFO Commentary paraphrased from the press release; NVIDIA FY26 Q4 Form 8-K release (2026-02-25, retrospective only); Yahoo Finance stock prices (through 2026-11-13).
+<b>Sources</b>: NVIDIA FY26 Q3 Form 8-K earnings release (Exhibit 99.1) and CFO Commentary (Exhibit 99.2, 2025-11-19) for income statement, balance sheet, cash flow statement, market platform revenue, and Q4 guidance; NVIDIA FY2025 Form 10-K (XBRL, for TTM calculations); NVIDIA FY26 Q3 Form 10-Q cover page share count; Jensen Huang remarks and CFO Commentary from the press release; NVIDIA FY26 Q4 Form 8-K release (2026-02-25, retrospective only); Yahoo Finance stock prices (through 2026-11-13).
 </div>

@@ -71,17 +71,17 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Networking up 263% YoY as NVLink lifts rack value</h3>
-<p>Data center compute revenue was $51.3B, up 58% YoY, and networking $11.0B, up 263%. The CFO Commentary attributes networking growth to <b>the ramp of NVLink compute fabric in GB200 and GB300 systems, along with growth in Ethernet and InfiniBand platforms</b>. Hyperscalers remain the largest customer group, slightly over half of data center revenue, but this quarter's growth came mainly from other customers.</p>
+<p>Data center compute revenue was $51.3B, up 58% YoY, and networking $11.0B, up 263%. The CFO Commentary attributes networking growth to <b>"the introduction and continued ramp of NVLink™ compute fabric for GB200 and GB300 systems and the growth of Ethernet and InfiniBand platforms."</b> Hyperscalers remain the largest customer group, slightly over half of data center revenue, but this quarter's growth came mainly from other customers.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Gross margin back to 75%; the H20 hit stays in Q1</h3>
-<p>Full-year gross margin of 71.1% was dragged down by Q1's $4.5B H20 charge, but Q4 was back at 75.0%, 1.6pp above the prior quarter. The CFO attributed this to <b>the continued Blackwell ramp, with improvements in product mix and cost structure</b>. Q1 FY27 gross margin guidance of 74.9% already includes 0.1pp of stock-based compensation, indicating that Blackwell-generation gross margins can hold around 75%.</p>
+<p>Full-year gross margin of 71.1% was dragged down by Q1's $4.5B H20 charge, but Q4 was back at 75.0%, 1.6pp above the prior quarter. The CFO said margins increased sequentially <b>"as Blackwell continued to ramp with an improved mix and cost structure."</b> Q1 FY27 gross margin guidance of 74.9% already includes 0.1pp of stock-based compensation, indicating that Blackwell-generation gross margins can hold around 75%.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 3: Inventory doubles in a year, which the company says is deliberate</h3>
-<p>Inventory was $21.4B, up 112% YoY, faster than revenue's 65%; based on Q4 cost of revenue, inventory days were about 114 (our estimate). Supply-related commitments were $95.2B. The company explained that <b>it has strategically secured inventory and capacity to meet demand beyond the next several quarters</b>. Receivable days fell from 53 last quarter to 51, so collections have not deteriorated.</p>
+<p>Inventory was $21.4B, up 112% YoY, faster than revenue's 65%; based on Q4 cost of revenue, inventory days were about 114 (our estimate). Supply-related commitments were $95.2B. The company said: <b>"We have strategically secured inventory and capacity to meet demand beyond the next several quarters."</b> Receivable days fell from 53 last quarter to 51, so collections have not deteriorated.</p>
 </div>
 
 <div class="sb">
@@ -91,7 +91,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 5: The agentic AI inflection point; Vera Rubin takes the baton</h3>
-<p>Jensen Huang said <b>computing demand is growing exponentially and the agentic AI inflection point has arrived; Grace Blackwell with NVLink is today's king of inference, delivering an order-of-magnitude lower cost per token, and Vera Rubin will extend that lead</b>. The Rubin platform consists of six new chips and cuts inference token costs by up to another 10x, with AWS, Google Cloud, Azure and OCI among the first to deploy; Meta also signed a multiyear partnership covering millions of Blackwell and Rubin GPUs.</p>
+<p>Jensen Huang said: <b>"Computing demand is growing exponentially — the agentic AI inflection point has arrived. Grace Blackwell with NVLink is the king of inference today — delivering an order-of-magnitude lower cost per token — and Vera Rubin will extend that leadership even further."</b> The Rubin platform consists of six new chips and cuts inference token costs by up to another 10x, with AWS, Google Cloud, Azure and OCI among the first to deploy; Meta also signed a multiyear partnership covering millions of Blackwell and Rubin GPUs.</p>
 </div>
 
 ---

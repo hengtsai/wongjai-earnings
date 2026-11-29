@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">GAAP EPS</div><div class="value">$3.72</div><div class="change wn">OpenAI -0.41</div></div>
 </div>
 
-> 📌 **Basis**: Historical quarter backfilled in 2026/11. Financials are sourced from Microsoft's SEC Form 8-K press release filed 2025/10/29 and FY26 Q1 Form 10-Q (SEC XBRL, U.S. GAAP, in $ millions), using the prior segment structure (Productivity and Business Processes / Intelligent Cloud / More Personal Computing). Earnings call remarks and guidance are drawn from the transcript published on Microsoft's Investor Relations website. Stock prices are from Yahoo Finance.
+> 📌 **Basis**: Historical quarter backfilled in 2026/11. Financials are sourced from Microsoft's SEC Form 8-K press release filed 2025/10/29 and FY26 Q1 Form 10-Q (SEC XBRL, U.S. GAAP, in $ millions), using the prior segment structure (Productivity and Business Processes / Intelligent Cloud / More Personal Computing). Earnings call remarks and guidance are drawn from the earnings call transcript; English quotes follow the Motley Fool transcript. Stock prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -71,12 +71,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Azure's 40% Growth Tops Guidance as Demand Still Outstrips Supply</h3>
-<p>Azure grew 40% YoY (39% in constant currency), above guidance, which CFO Amy Hood attributed primarily to core infrastructure demand from Microsoft's largest customers, while Azure AI services performed roughly in line with internal expectations. She noted that <b>demand continued to outpace supply across workloads even as more capacity was brought online</b>, and cautioned that <b>capacity would remain constrained at least through the end of the fiscal year</b>. Q2 Azure growth is guided at roughly 37% in constant currency.</p>
+<p>Azure grew 40% YoY (39% in constant currency), above guidance, which CFO Amy Hood attributed primarily to core infrastructure demand from Microsoft's largest customers, while Azure AI services performed roughly in line with internal expectations. She said <b>"demand again exceeded supply across workloads even as we brought more capacity online,"</b> and cautioned: <b>"we now expect to be capacity constrained through at least the end of our fiscal year."</b> Q2 Azure growth is guided at roughly 37% in constant currency.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: New OpenAI Agreement Adds $250B Azure Commitment</h3>
-<p>A day before earnings, Microsoft signed a new definitive agreement with OpenAI. CEO Satya Nadella said the investment had roughly <b>increased tenfold</b>, with OpenAI committing to purchase an incremental $250B of Azure services; revenue sharing, IP, and API exclusivity continue until AGI or 2030, while model and product IP rights extend to 2032. Hood emphasized that Q1 results were unaffected by the new agreement and that forward guidance excludes OpenAI investment gains or losses.</p>
+<p>A day before earnings, Microsoft signed a new definitive agreement with OpenAI. CEO Satya Nadella said: "Already, we have <b>roughly 10x'd our investment</b>," with OpenAI committing to purchase an incremental $250B of Azure services; revenue sharing, IP, and API exclusivity continue until AGI or 2030, while model and product IP rights extend to 2032. Hood emphasized that Q1 results were unaffected by the new agreement and that forward guidance excludes OpenAI investment gains or losses.</p>
 </div>
 
 <div class="sb">
@@ -91,7 +91,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 5: $34.9B Capex, Half in Short-Lived Equipment</h3>
-<p>Hood noted that roughly half of capex went to short-lived assets like GPUs and CPUs, with the rest in long-lived assets monetizable over 15+ years, including $11.1B of finance leases. Amid accelerating demand and RPO growth, she stated that <b>Microsoft is increasing its spending on GPUs and CPUs</b>, with Q2 capex set to rise sequentially and FY26 capex growth outpacing FY25. Gross margin dipped 0.3pp YoY to 69%, and Q2 cloud gross margin is expected to ease to ~66%.</p>
+<p>Hood noted that roughly half of capex went to short-lived assets like GPUs and CPUs, with the rest in long-lived assets monetizable over 15+ years, including $11.1B of finance leases. Amid accelerating demand and RPO growth, she said <b>"we're increasing our spend on GPUs and CPUs,"</b> with Q2 capex set to rise sequentially and FY26 capex growth outpacing FY25. Gross margin dipped 0.3pp YoY to 69%, and Q2 cloud gross margin is expected to ease to ~66%.</p>
 </div>
 
 ---
@@ -195,5 +195,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: Microsoft FY2026 Q1 Form 8-K press release (2025-10-29) and Form 10-Q (SEC XBRL); Microsoft Investor Relations FY26 Q1 earnings call transcript (remarks by Satya Nadella and Amy Hood); Microsoft FY26 Q2 Form 8-K (2026-01-28, used only for the retrospective); Yahoo Finance stock prices (through 2026-11-16).
+<b>Sources</b>: Microsoft FY2026 Q1 Form 8-K press release (2025-10-29) and Form 10-Q (SEC XBRL); FY26 Q1 earnings call transcript (remarks by Satya Nadella and Amy Hood, quoted from the Motley Fool transcript); Microsoft FY26 Q2 Form 8-K (2026-01-28, used only for the retrospective); Yahoo Finance stock prices (through 2026-11-16).
 </div>

@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q2 Revenue Guide</div><div class="value">+13–16%</div><div class="change wn">Memory weighs on margin</div></div>
 </div>
 
-> 📌 **Basis of figures**: This is an older article refreshed in 2026/11 in v3.0 format. Apple uses a 52/53-week fiscal year, with FY26 Q1 ended 2025/12/27 (roughly calendar 2025 Q4). Figures were re-verified against Apple's SEC Form 8-K press release filed on 2026/1/29 (US GAAP, in US$ millions), with unverified buyback figures and valuation inferences removed. Earnings call quotes are drawn from the Motley Fool transcript and paraphrased here; EPS YoY growth computes to 18.3% from 8-K figures, while the press release states 19%. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: This is an older article refreshed in 2026/11 in v3.0 format. Apple uses a 52/53-week fiscal year, with FY26 Q1 ended 2025/12/27 (roughly calendar 2025 Q4). Figures were re-verified against Apple's SEC Form 8-K press release filed on 2026/1/29 (US GAAP, in US$ millions), with unverified buyback figures and valuation inferences removed. Earnings call quotes are drawn from the Motley Fool transcript; EPS YoY growth computes to 18.3% from 8-K figures, while the press release states 19%. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -72,7 +72,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Extraordinary iPhone 17 Demand</h3>
-<p>iPhone revenue jumped 23% YoY to $85.3B, setting all-time records in every region with record upgraders and double-digit switcher growth. CEO Tim Cook said <b>demand for iPhone was simply extraordinary</b>. iPhone accounted for 59% of total revenue, and a Pro and Pro Max mix lifted product gross margin by 4.5pp QoQ to 40.7%, pushing total revenue above the company's own outlook.</p>
+<p>iPhone revenue jumped 23% YoY to $85.3B, setting all-time records in every region with record upgraders and double-digit switcher growth. CEO Tim Cook said: <b>"The demand for iPhone was simply staggering."</b> iPhone accounted for 59% of total revenue, and a Pro and Pro Max mix lifted product gross margin by 4.5pp QoQ to 40.7%, pushing total revenue above the company's own outlook.</p>
 </div>
 
 <div class="sb">
@@ -82,7 +82,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 3: Tight Supply & Rising Memory Costs</h3>
-<p>Cook said <b>Apple is currently supply-constrained and it is difficult at this stage to predict when supply and demand will balance</b>, citing bottlenecks in leading-edge nodes used for SoCs and tighter supply-chain flexibility than usual; AirPods Pro 3 shortages also weighed on Wearables (-2% YoY). Memory costs had minimal impact in Q1, though he said <b>he expects a somewhat larger impact on Q2 gross margin</b>, already reflected in the 48–49% guidance.</p>
+<p>Cook said: <b>"We are currently constrained, and at this point, it is difficult to predict when supply and demand will balance,"</b> citing bottlenecks in leading-edge nodes used for SoCs and tighter supply-chain flexibility than usual; AirPods Pro 3 shortages also weighed on Wearables (-2% YoY). Memory costs had minimal impact in Q1, though he said: <b>"We do expect it to be a bit more of an impact on the Q2 gross margin,"</b> already reflected in the 48–49% guidance.</p>
 </div>
 
 <div class="sb">
@@ -92,7 +92,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 5: Record Cash Flow as Active Devices Top 2.5B</h3>
-<p>Active installed devices surpassed 2.5B for the first time, hitting records across every product category and region. CFO Kevan Parekh said in the press release that <b>these exceptionally strong results generated nearly $54B in operating cash flow, enabling Apple to return nearly $32B to shareholders</b>. Net cash grew from $33.8B at September-end to $54.3B, with free cash flow up 91% YoY to $51.6B.</p>
+<p>Active installed devices surpassed 2.5B for the first time, hitting records across every product category and region. CFO Kevan Parekh said in the press release: <b>"These exceptionally strong results generated nearly $54 billion in operating cash flow, allowing us to return almost $32 billion to shareholders."</b> Net cash grew from $33.8B at September-end to $54.3B, with free cash flow up 91% YoY to $51.6B.</p>
 </div>
 
 ---
@@ -193,5 +193,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: Apple FY2026 Q1 Form 8-K press release (2026-01-29); Motley Fool earnings call transcript (remarks by Tim Cook and Kevan Parekh, paraphrased here); SEC XBRL quarterly data (FY25–FY26, for TTM and post-quarter review); Yahoo Finance share prices (through 2026-11-13).
+<b>Sources</b>: Apple FY2026 Q1 Form 8-K press release (2026-01-29); Motley Fool earnings call transcript (remarks by Tim Cook and Kevan Parekh); SEC XBRL quarterly data (FY25–FY26, for TTM and post-quarter review); Yahoo Finance share prices (through 2026-11-13).
 </div>

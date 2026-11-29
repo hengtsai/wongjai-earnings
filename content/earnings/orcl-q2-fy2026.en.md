@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">TTM Free Cash Flow</div><div class="value">-$13.18B</div><div class="change dn">Prior Q -$5.88B</div></div>
 </div>
 
-> 📌 **Basis note**: This historical quarter was backfilled in 2026/11. Financial data come from Oracle's SEC Form 8-K press release filed on 2025/12/10 (Exhibit 99.1, US GAAP, in $ millions). Oracle's fiscal year ends in May, and FY26 Q2 ended 2025/11/30. The release did not include quarterly or full-year guidance; outlook and commentary are paraphrased from management remarks in the release, which lists Clay Magouyrk and Mike Sicilia as CEOs and Doug Kehring as principal financial officer. Share prices are from Yahoo Finance.
+> 📌 **Basis note**: This historical quarter was backfilled in 2026/11. Financial data come from Oracle's SEC Form 8-K press release filed on 2025/12/10 (Exhibit 99.1, US GAAP, in $ millions). Oracle's fiscal year ends in May, and FY26 Q2 ended 2025/11/30. The release did not include quarterly or full-year guidance; outlook and commentary are from management remarks in the release, which lists Clay Magouyrk and Mike Sicilia as CEOs and Doug Kehring as principal financial officer. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -85,7 +85,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: RPO Jumps $68B QoQ to $523B</h3>
-<p>Principal financial officer Doug Kehring noted that <b>RPO rose by $68B, or 15% sequentially, in Q2 to $523B, driven by new commitments from Meta, NVIDIA, and others</b>. RPO surged 438% YoY to a new record above last quarter's $455B, fulfilling management's prior-quarter view that RPO could exceed $500B.</p>
+<p>Principal financial officer Doug Kehring said: <b>"Remaining Performance Obligations (RPO) increased by $68 billion in Q2—up 15% sequentially to $523 billion—highlighted by new commitments from Meta, NVIDIA, and others."</b> RPO surged 438% YoY to a new record above last quarter's $455B, fulfilling management's prior-quarter view that RPO could exceed $500B.</p>
 </div>
 
 <div class="sb">

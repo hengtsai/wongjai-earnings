@@ -89,12 +89,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Record $12.3B revenue, EPS hits top of guidance</h3>
-<p>CEO Cristiano Amon said Qualcomm <b>delivered strong quarterly results with record total revenue</b>. Revenue rose 5% YoY to $12.25B, Non-GAAP EPS of $3.50 hit the top end of guidance, and GAAP EPS of $2.78 came in above guidance. QCT revenue also hit a record $10.61B, while QTL licensing pre-tax margin rose to 77%.</p>
+<p>CEO Cristiano Amon said: <b>"We are pleased to deliver strong quarterly results, with record total company revenues."</b> Revenue rose 5% YoY to $12.25B, Non-GAAP EPS of $3.50 hit the top end of guidance, and GAAP EPS of $2.78 came in above guidance. QCT revenue also hit a record $10.61B, while QTL licensing pre-tax margin rose to 77%.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Memory shortage weighs on Q2 handset demand</h3>
-<p>Amon said the <b>near-term handsets outlook is being impacted by industry-wide memory supply constraints</b>, though consumer demand for premium and high-tier handsets remains encouraging. Q2 revenue guidance of $10.2B–$11.0B implies about a 3% YoY drop at the midpoint (QCT $8.8B–$9.4B, QTL $1.2B–$1.4B), explicitly factoring in memory constraints and related price increases at several handset customers.</p>
+<p>Amon said: "While our <b>near-term handsets outlook is impacted by industry-wide memory supply constraints</b>, we are encouraged by end-consumer demand for premium and high tier smartphones." Q2 revenue guidance of $10.2B–$11.0B implies about a 3% YoY drop at the midpoint (QCT $8.8B–$9.4B, QTL $1.2B–$1.4B), explicitly factoring in memory constraints and related price increases at several handset customers.</p>
 </div>
 
 <div class="sb">

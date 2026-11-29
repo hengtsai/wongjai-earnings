@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q3 Revenue Guide</div><div class="value">$1.225B</div><div class="change up">±$50M</div></div>
 </div>
 
-> 📌 **Basis**: This is a historical quarter backfilled in 2026/11. Financial figures are taken from Arm's SEC Form 6-K shareholder letter filed 2025/11/5 (Exhibit 99.2, U.S. GAAP, in $ millions); both Q2 and Q3 guidance come from the guidance table in the same letter. Arm's fiscal year ends March 31; FY26 Q2 ended 2025/9/30. Executive remarks are paraphrased from the shareholder letter. Share prices are from Yahoo Finance.
+> 📌 **Basis**: This is a historical quarter backfilled in 2026/11. Financial figures are taken from Arm's SEC Form 6-K shareholder letter filed 2025/11/5 (Exhibit 99.2, U.S. GAAP, in $ millions); both Q2 and Q3 guidance come from the guidance table in the same letter. Arm's fiscal year ends March 31; FY26 Q2 ended 2025/9/30. Executive remarks are from the shareholder letter. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -82,7 +82,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Third Straight Quarter Over $1B</h3>
-<p>Q2 revenue reached $1.135B (+34% YoY), topping the $1.01B–$1.11B guidance range for a third straight $1B+ quarter. CEO Haas noted that <b>record royalties reflected record demand for the Arm compute platform</b>. Licensing revenue rose 56% YoY, driven by the timing and scale of multiple high-value deals and backlog contributions, per the shareholder letter.</p>
+<p>Q2 revenue reached $1.135B (+34% YoY), topping the $1.01B–$1.11B guidance range for a third straight $1B+ quarter. CEO Haas said: "Arm's Q2 FYE26 revenue exceeded $1 billion for the third consecutive quarter, with <b>record royalties reflecting a new high in demand for the Arm compute platform</b>." Licensing revenue rose 56% YoY, driven by the timing and scale of multiple high-value deals and backlog contributions, per the shareholder letter.</p>
 </div>
 
 <div class="sb">

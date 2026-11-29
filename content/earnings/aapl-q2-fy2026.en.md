@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">New buyback authorization</div><div class="value">$100B</div><div class="change up">Dividend +4%</div></div>
 </div>
 
-> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Financial data come from Apple's SEC Form 8-K press release filed on 2026/4/30 (Exhibit 99.1, US GAAP, in US$ millions, fiscal quarter ended 2026/3/28). The press release only gives first-half cash flow, so quarterly figures are derived by subtracting the Q1 press release figures. We did not obtain the earnings call transcript; quotes are from the press release and paraphrased here.
+> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Financial data come from Apple's SEC Form 8-K press release filed on 2026/4/30 (Exhibit 99.1, US GAAP, in US$ millions, fiscal quarter ended 2026/3/28). The press release only gives first-half cash flow, so quarterly figures are derived by subtracting the Q1 press release figures. We did not obtain the earnings call transcript; quotes are from the press release.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -85,7 +85,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: iPhone 17 Drives a March-Quarter Record, Greater China Up 28%</h3>
-<p>iPhone revenue was $57.0B, up 22% YoY, or 51% of total revenue. Cook said <b>iPhone set a March-quarter revenue record on very strong demand for the iPhone 17 lineup</b>, and stressed double-digit growth in all five regions. Greater China was $20.5B, up 28%, the fastest-growing region; Rest of Asia Pacific rose 25%, Europe and Japan 15% each, and the Americas 12%.</p>
+<p>iPhone revenue was $57.0B, up 22% YoY, or 51% of total revenue. Cook said: <b>"iPhone achieved a March quarter revenue record, fueled by such extraordinary demand for the iPhone 17 lineup."</b> He also stressed double-digit growth in all five regions. Greater China was $20.5B, up 28%, the fastest-growing region; Rest of Asia Pacific rose 25%, Europe and Japan 15% each, and the Americas 12%.</p>
 </div>
 
 <div class="sb">
@@ -100,12 +100,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 4: Record March-Quarter Cash Flow, Another $100B Buyback Authorization</h3>
-<p>Parekh said <b>the March quarter generated more than $28B in operating cash flow, with both operating cash flow and EPS setting March-quarter records</b>. The board authorized another $100B in buybacks and raised the quarterly dividend 4% to $0.27. But actual Q2 buybacks were $12.3B, less than half the $25.9B a year ago; net cash rose from $33.8B in September to $61.9B, and debt fell $13.9B in six months.</p>
+<p>Parekh said: <b>"Our strong business performance during the March quarter generated over $28 billion in operating cash flow and drove new March quarter records for both operating cash flow and EPS."</b> The board authorized another $100B in buybacks and raised the quarterly dividend 4% to $0.27. But actual Q2 buybacks were $12.3B, less than half the $25.9B a year ago; net cash rose from $33.8B in September to $61.9B, and debt fell $13.9B in six months.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 5: Services Hit Another Record, New Products Widen the Installed Base</h3>
-<p>Services revenue was $31.0B, up 16% YoY, an all-time high. Parekh said <b>strong demand pushed the active installed base to new highs across every major product category and region</b> (the press release gave no figures). This quarter Apple launched the iPhone 17e, M4 iPad Air and MacBook Neo; Mac and iPad grew 6% and 8%, and Wearables, Home and Accessories returned to growth at 5%.</p>
+<p>Services revenue was $31.0B, up 16% YoY, an all-time high. Parekh said: <b>"Continued strong customer demand for our products and services once again helped us achieve a new all-time high for our installed base of active devices across all major product categories and geographic segments"</b> (the press release gave no figures). This quarter Apple launched the iPhone 17e, M4 iPad Air and MacBook Neo; Mac and iPad grew 6% and 8%, and Wearables, Home and Accessories returned to growth at 5%.</p>
 </div>
 
 ---
@@ -206,5 +206,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: Apple FY26 Q2 Form 8-K press release (Exhibit 99.1, 2026-04-30), including the income statement, balance sheet, first-half cash flow statement and revenue breakdown; Apple FY26 Q1 Form 8-K press release (2026-01-29, for deriving quarterly cash flow); Apple FY2025 Form 10-K (XBRL, for TTM calculations); shares outstanding from the cover of Apple's FY26 Q2 Form 10-Q; quotes from Tim Cook and Kevan Parekh in the press release, paraphrased here; Apple FY26 Q3 Form 8-K press release (2026-07-30, used only for looking back); Yahoo Finance share prices (as of 2026-11-13).
+<b>Sources</b>: Apple FY26 Q2 Form 8-K press release (Exhibit 99.1, 2026-04-30), including the income statement, balance sheet, first-half cash flow statement and revenue breakdown; Apple FY26 Q1 Form 8-K press release (2026-01-29, for deriving quarterly cash flow); Apple FY2025 Form 10-K (XBRL, for TTM calculations); shares outstanding from the cover of Apple's FY26 Q2 Form 10-Q; quotes from Tim Cook and Kevan Parekh in the press release; Apple FY26 Q3 Form 8-K press release (2026-07-30, used only for looking back); Yahoo Finance share prices (as of 2026-11-13).
 </div>

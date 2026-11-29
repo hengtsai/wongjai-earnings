@@ -97,7 +97,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 3: Record Full-Year QCT Revenue</h3>
-<p>FY25 revenue rose 14% YoY to $44.28B, with QCT reaching a record $38.37B (+16% YoY). CEO Cristiano Amon noted that <b>non-Apple QCT revenue grew 18% YoY and combined full-year automotive and IoT revenue increased 27%</b>. Full-year automotive reached $3.96B (+36% YoY) and IoT hit $6.62B (+22% YoY), together accounting for 28% of QCT (our estimate).</p>
+<p>FY25 revenue rose 14% YoY to $44.28B, with QCT reaching a record $38.37B (+16% YoY). CEO Cristiano Amon said: <b>"We delivered 18% year-over-year growth in total QCT non‑Apple revenues, with combined fiscal year Automotive and IoT revenue growth of 27%."</b> Full-year automotive reached $3.96B (+36% YoY) and IoT hit $6.62B (+22% YoY), together accounting for 28% of QCT (our estimate).</p>
 </div>
 
 <div class="sb">

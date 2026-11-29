@@ -89,17 +89,17 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: First time in 15 years that revenue and EPS both grew more than 20%</h3>
-<p>The company said this was <b>its first quarter in more than 15 years in which both organic total revenue and non-GAAP EPS grew more than 20% in US dollars</b>. Revenue was $17.19B, up 22% YoY, and non-GAAP EPS was $1.79, up 21%. Cloud was $8.91B, up 44% YoY and now 52% of revenue; traditional software grew only 3%.</p>
+<p>The company said: <b>"This Q3 was the first quarter in over 15 years where organic total revenue and non-GAAP earnings per share both grew at 20% or more in USD."</b> Revenue was $17.19B, up 22% YoY, and non-GAAP EPS was $1.79, up 21%. Cloud was $8.91B, up 44% YoY and now 52% of revenue; traditional software grew only 3%.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: OCI up 84% YoY, accelerating every quarter</h3>
-<p>Cloud infrastructure revenue was $4.89B, up 84% YoY, accelerating from $3.35B in Q1 and $4.08B in Q2. Oracle cloud database grew 35% YoY, and multicloud database offered on other clouds grew 531%. The company said cloud demand for AI training and inference <b>continues to grow faster than supply</b>. Cloud and software costs rose 66% YoY, reflecting investment in GPUs and data centers.</p>
+<p>Cloud infrastructure revenue was $4.89B, up 84% YoY, accelerating from $3.35B in Q1 and $4.08B in Q2. Oracle cloud database grew 35% YoY, and multicloud database offered on other clouds grew 531%. The company said: "The demand for cloud computing for AI training and inferencing <b>continues to grow faster than supply</b>." Cloud and software costs rose 66% YoY, reflecting investment in GPUs and data centers.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 3: RPO of $553B, with big customers bringing their own funding</h3>
-<p>RPO was $553B, up 325% YoY and $29B QoQ. The company said the increase came mainly from large AI contracts, with equipment largely funded by customer prepayments that let Oracle buy GPUs, or by customers buying GPUs themselves and handing them to Oracle, so <b>it does not expect to need additional funding for these contracts</b>. The company also said the finances of some of its largest AI cloud customers have strengthened significantly of late.</p>
+<p>RPO was $553B, up 325% YoY and $29B QoQ. The company said the increase came mainly from large AI contracts, with equipment largely funded by customer prepayments that let Oracle buy GPUs, or by customers buying GPUs themselves and handing them to Oracle, and that it <b>"does not expect to have to raise any incremental funds to support these contracts."</b> The company also said the finances of some of its largest AI cloud customers have strengthened significantly of late.</p>
 </div>
 
 <div class="sb">
@@ -109,7 +109,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 5: AI coding shrinks teams; FY27 revenue guidance raised to $90B</h3>
-<p>The company said AI code generation has become efficient enough for Oracle to reorganize product development into <b>smaller, more agile and more productive groups</b>, building more SaaS with fewer people. FY26 guidance of $67B in revenue and $50B in capex is unchanged, FY27 revenue guidance was raised to $90B, and the company said it can <b>comfortably meet and potentially exceed</b> its growth forecasts beyond FY27.</p>
+<p>The company said AI models for generating code have become so efficient that it is restructuring its product development teams into <b>"smaller, more agile and productive groups,"</b> building more SaaS with fewer people. FY26 guidance of $67B in revenue and $50B in capex is unchanged, FY27 revenue guidance was raised to $90B, and the company said market dynamics enable it to <b>"comfortably meet and likely exceed our revenue growth rate forecast for FY27 and beyond."</b></p>
 </div>
 
 ---

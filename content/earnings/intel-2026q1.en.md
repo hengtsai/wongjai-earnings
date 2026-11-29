@@ -90,12 +90,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Revenue tops the company's own forecast for the sixth straight quarter</h3>
-<p>Q1 revenue was $13.58B, $880M above the top of the $11.7–12.7B guidance given in January; non-GAAP gross margin of 41.0% was 6.5pp above the 34.5% guidance. CEO Lip-Bu Tan said <b>deliberate changes to how the company operates have driven revenue above its forecast for the sixth straight quarter</b>. CFO Zinsner had said in January that Q1 would be the tightest quarter for supply, yet revenue fell just 0.7% QoQ, mainly because the fabs squeezed out more usable capacity.</p>
+<p>Q1 revenue was $13.58B, $880M above the top of the $11.7–12.7B guidance given in January; non-GAAP gross margin of 41.0% was 6.5pp above the 34.5% guidance. CEO Lip-Bu Tan said: <b>"This deliberate reset to how we operate drove a sixth consecutive quarter of revenue above our expectations."</b> CFO Zinsner had said in January that Q1 would be the tightest quarter for supply, yet revenue fell just 0.7% QoQ, mainly because the fabs squeezed out more usable capacity.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: DCAI operating margin doubles as CPUs regain weight in AI inference</h3>
-<p>DCAI revenue was $5.05B, up 22% YoY, and operating income rose from $575M to $1.54B, taking operating margin from 13.9% to 30.5%. Tan said AI is moving from foundation models to inference and agents, <b>sharply increasing demand for Intel CPUs, wafers and advanced packaging</b>. This quarter Xeon 6 became the host CPU for NVIDIA DGX Rubin NVL8, and Google signed a multiyear deal to keep deploying Xeon and co-develop custom ASIC IPUs.</p>
+<p>DCAI revenue was $5.05B, up 22% YoY, and operating income rose from $575M to $1.54B, taking operating margin from 13.9% to 30.5%. Tan said AI is moving "from foundational models to inference to agentic," and: <b>"This shift is significantly increasing the need for Intel's CPUs and wafer and advanced packaging offerings."</b> This quarter Xeon 6 became the host CPU for NVIDIA DGX Rubin NVL8, and Google signed a multiyear deal to keep deploying Xeon and co-develop custom ASIC IPUs.</p>
 </div>
 
 <div class="sb">
@@ -110,7 +110,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 5: Cash down $4.6B in a quarter, capex shared with partners</h3>
-<p>Gross capex was $4.96B, down 20% YoY, with partner contributions of $1.96B, and adjusted free cash flow of -$2.02B improved from -$3.68B a year ago. Cash and short-term investments fell to $32.79B as the company repaid $1.5B of debt and bought back the 49% minority stake in the Ireland Fab 34 joint venture (amount not disclosed in the press release). Zinsner said Intel will keep <b>maximizing its factory network to increase available supply</b>.</p>
+<p>Gross capex was $4.96B, down 20% YoY, with partner contributions of $1.96B, and adjusted free cash flow of -$2.02B improved from -$3.68B a year ago. Cash and short-term investments fell to $32.79B as the company repaid $1.5B of debt and bought back the 49% minority stake in the Ireland Fab 34 joint venture (amount not disclosed in the press release). Zinsner said Intel remains focused on <b>"maximizing our factory network to improve available supply and meet our customers' needs throughout the year."</b></p>
 </div>
 
 ---

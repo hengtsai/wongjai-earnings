@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">M365 Copilot</div><div class="value">15M seats</div><div class="change up">Paid seats</div></div>
 </div>
 
-> 📌 **Basis & Notes**: Updated in 2026/11 to v3.0 format using Microsoft's SEC Form 8-K earnings release filed 2026/01/28 (US GAAP, in US$ millions), with segments reflecting the three-division structure in place at the time. A prior summary misstated Azure growth as 30%; the correct figure is 39% and has been fixed. Earnings call remarks are drawn from transcripts published on Microsoft Investor Relations. Share prices are from Yahoo Finance.
+> 📌 **Basis & Notes**: Updated in 2026/11 to v3.0 format using Microsoft's SEC Form 8-K earnings release filed 2026/01/28 (US GAAP, in US$ millions), with segments reflecting the three-division structure in place at the time. A prior summary misstated Azure growth as 30%; the correct figure is 39% and has been fixed. Earnings call remarks are drawn from the earnings call transcript; English quotes follow the Motley Fool transcript. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -72,27 +72,27 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Azure at 39% Slightly Above Guidance, but Capacity Remains Tight</h3>
-<p>Azure and other cloud services grew 39% YoY (38% in constant currency), which CFO Amy Hood noted came in slightly ahead of company expectations thanks to efficiency gains that freed up capacity for Azure, though she emphasized that <b>demand continues to outstrip available supply</b>. Q3 Azure guidance of 37–38% marks a slight deceleration as capacity is shared with first-party apps and R&D. Shares fell 10% the next day as investors had hoped for faster Azure growth.</p>
+<p>Azure and other cloud services grew 39% YoY (38% in constant currency), which CFO Amy Hood noted came in slightly ahead of company expectations thanks to efficiency gains that freed up capacity for Azure, though she emphasized that <b>"demand continues to exceed available supply."</b> Q3 Azure guidance of 37–38% marks a slight deceleration as capacity is shared with first-party apps and R&D. Shares fell 10% the next day as investors had hoped for faster Azure growth.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: $37.5B CapEx Split Between Azure and First-Party AI</h3>
-<p>Hood explained that constrained new capacity must be <b>balanced between meeting Azure customer demand and expanding first-party AI usage across M365 Copilot and GitHub Copilot</b>, alongside allocations to R&D teams and replacing aging servers. In other words, Azure's growth rate depends not just on demand, but on how many GPUs Microsoft keeps for itself. Q3 CapEx is expected to dip sequentially due to cloud buildout and finance-lease delivery timing, while the short-lived asset mix holds steady.</p>
+<p>Hood said: "we must balance the need to have <b>our incoming supply better meet growing Azure demand with expanding first-party AI usage</b>" across services like M365 Copilot and GitHub Copilot, alongside allocations to R&D teams and replacing end-of-life servers. In other words, Azure's growth rate depends not just on demand, but on how many GPUs Microsoft keeps for itself. Q3 CapEx is expected to dip sequentially due to cloud buildout and finance-lease delivery timing, while the short-lived asset mix holds steady.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 3: $625B RPO With 45% Tied to OpenAI</h3>
-<p>Commercial remaining performance obligations (RPO) jumped 110% YoY to $625B, with a weighted-average duration of roughly 2.5 years and about 25% to be recognized within 12 months. Commercial bookings surged 230% YoY on major Azure commitments from OpenAI and the Anthropic commitment announced in November. Hood disclosed that <b>roughly 45% of commercial RPO comes from OpenAI</b>, while the rest grew 28% YoY. The backlog is massive, but concentration is elevated.</p>
+<p>Commercial remaining performance obligations (RPO) jumped 110% YoY to $625B, with a weighted-average duration of roughly 2.5 years and about 25% to be recognized within 12 months. Commercial bookings surged 230% YoY on major Azure commitments from OpenAI and the Anthropic commitment announced in November. Hood disclosed: <b>"Approximately 45% of our commercial RPO balance is from OpenAI,"</b> while the rest grew 28% YoY. The backlog is massive, but concentration is elevated.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 4: Accounting Gain Post-OpenAI Restructuring Lifts GAAP EPS 60%</h3>
-<p>Hood noted that Microsoft still accounts for its OpenAI stake under the equity method, but following OpenAI's recapitalization, <b>Microsoft now recognizes its proportionate share of changes in OpenAI's net assets on the balance sheet rather than its operating profit or loss</b>. As a result, other income reached $10B, lifting GAAP EPS 60% YoY to $5.16; excluding OpenAI, EPS was $4.14 (+24% YoY). Core operating performance is best judged on the ex-OpenAI figure.</p>
+<p>Hood noted that Microsoft still accounts for its OpenAI stake under the equity method, but following OpenAI's recapitalization, <b>"we now record gains or losses based on our share of the change in their net assets on their balance sheet as opposed to our share of their operating profit or losses from their income statement."</b> As a result, other income reached $10B, lifting GAAP EPS 60% YoY to $5.16; excluding OpenAI, EPS was $4.14 (+24% YoY). Core operating performance is best judged on the ex-OpenAI figure.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 5: AI Franchise Already Tops Legacy Lines; Copilot Hits 15M Paid Seats</h3>
-<p>CEO Satya Nadella remarked that <b>even at an early stage, Microsoft has built an AI business larger than some of its biggest franchises that took decades to build</b>. M365 Copilot reached 15M paid seats with accelerating sequential additions, while paid M365 commercial seats topped 450M (+6% YoY). Microsoft added nearly 1 GW of total capacity in Q2, and its in-house Maia 200 improves TCO by over 30% versus current generation hardware.</p>
+<p>CEO Satya Nadella said: <b>"even in this early innings, we have built an AI business that is larger than some of our biggest franchises that took decades to build."</b> M365 Copilot reached 15M paid seats with accelerating sequential additions, while paid M365 commercial seats topped 450M (+6% YoY). Microsoft added nearly 1 GW of total capacity in Q2, and its in-house Maia 200 improves TCO by over 30% versus current generation hardware.</p>
 </div>
 
 ---
@@ -193,5 +193,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: Microsoft FY2026 Q2 Form 8-K earnings release (2026-01-28); SEC XBRL historical quarterly data (FY25 Q3–FY26 Q4); Microsoft Investor Relations FY26 Q2 earnings call transcript (remarks by Satya Nadella and Amy Hood, paraphrased in English); Yahoo Finance share prices (through 2026-11-11).
+<b>Sources</b>: Microsoft FY2026 Q2 Form 8-K earnings release (2026-01-28); SEC XBRL historical quarterly data (FY25 Q3–FY26 Q4); FY26 Q2 earnings call transcript (remarks by Satya Nadella and Amy Hood, quoted from the Motley Fool transcript); Yahoo Finance share prices (through 2026-11-11).
 </div>

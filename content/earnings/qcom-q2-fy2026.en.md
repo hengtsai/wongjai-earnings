@@ -83,7 +83,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Revenue In Line, EPS at the Top of Guidance</h3>
-<p>Q2 revenue was $10.6B, down 3% YoY, at the midpoint of the $10.2–11.0B guidance; non-GAAP EPS of $2.65 hit the top of guidance. President and CEO Cristiano Amon said the results <b>were in line with guidance, reflecting solid execution in a challenging memory environment</b>. Handset revenue fell 13% YoY, mainly because memory shortages and price increases hurt demand at some handset customers.</p>
+<p>Q2 revenue was $10.6B, down 3% YoY, at the midpoint of the $10.2–11.0B guidance; non-GAAP EPS of $2.65 hit the top of guidance. President and CEO Cristiano Amon said: <b>"We are pleased to deliver results in line with our guidance, reflecting solid execution as we navigate a challenging memory environment."</b> Handset revenue fell 13% YoY, mainly because memory shortages and price increases hurt demand at some handset customers.</p>
 </div>
 
 <div class="sb">
@@ -93,7 +93,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 3: Custom Data Center Chip Ships by Year-End</h3>
-<p>Amon said the custom data center chip developed with a large hyperscaler <b>is on track to begin initial shipments later this year</b>, and that the rise of AI agents is reshaping the product roadmap for every platform. The company will update its growth plans, including data center and physical AI, at its 6/24 investor day. Alphawave, consolidated this quarter, sits in the data center business.</p>
+<p>Amon said "a leading hyperscaler custom silicon engagement is <b>on track for initial shipments later this calendar year</b>," and that "the rise of AI agents is reshaping our roadmap across every platform we develop." The company will update its growth plans, including data center and physical AI, at its 6/24 investor day. Alphawave, consolidated this quarter, sits in the data center business.</p>
 </div>
 
 <div class="sb">

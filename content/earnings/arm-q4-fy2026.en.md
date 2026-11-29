@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q1 Revenue Guide</div><div class="value">$1.26B</div><div class="change dn">Down about 15% QoQ</div></div>
 </div>
 
-> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Arm's fiscal year ends in March, so FY26 Q4 = January–March 2026. Financial data come from the shareholder letter in Arm's SEC Form 6-K filed on 2026/5/6 (Exhibit 99.2, US GAAP, in US$ millions). Non-GAAP figures, ACV and free cash flow follow the company's definitions. Quotes are from the shareholder letter and paraphrased here. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Arm's fiscal year ends in March, so FY26 Q4 = January–March 2026. Financial data come from the shareholder letter in Arm's SEC Form 6-K filed on 2026/5/6 (Exhibit 99.2, US GAAP, in US$ millions). Non-GAAP figures, ACV and free cash flow follow the company's definitions. Quotes are from the shareholder letter. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -83,7 +83,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Record Revenue, Over 20% Growth for Three Straight Years</h3>
-<p>Q4 revenue was $1.49B, up 20% YoY and above the $1.47B guidance midpoint; FY26 revenue was $4.92B, up 23% YoY. CEO Rene Haas noted <b>this was the third straight year of revenue growth above 20%</b>. Licensing revenue rose 29% YoY to $819M, driven by demand for Arm IP and the timing of several high-value license deals; royalties rose 11% YoY.</p>
+<p>Q4 revenue was $1.49B, up 20% YoY and above the $1.47B guidance midpoint; FY26 revenue was $4.92B, up 23% YoY. CEO Rene Haas said: <b>"Arm delivered a third consecutive year of more than 20% revenue growth, driven by strong demand for the Arm compute platform."</b> Licensing revenue rose 29% YoY to $819M, driven by demand for Arm IP and the timing of several high-value license deals; royalties rose 11% YoY.</p>
 </div>
 
 <div class="sb">
@@ -93,7 +93,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 3: AGI CPU Demand Above $2B</h3>
-<p>The Arm AGI CPU, Arm's first in-house production chip, targets agentic AI, with Meta as the main partner. Haas said demand <b>has exceeded the company's original expectations</b>: customer demand for FY27–FY28 is above $2B, more than double the level at launch, as Arm works toward a $15B business target. The company estimates agentic AI will raise CPU demand per GW of data center capacity 4x, with a market of over $100B by 2030.</p>
+<p>The Arm AGI CPU, Arm's first in-house production chip, targets agentic AI, with Meta as the main partner. Haas said: <b>"As AI becomes more agentic, demand for Arm AGI CPU, Arm's first data center chip, has exceeded expectations, reinforcing Arm as the compute platform for the AI era."</b> Customer demand for FY27–FY28 is above $2B, more than double the level at launch, as Arm works toward a $15B business target. The company estimates agentic AI will raise CPU demand per GW of data center capacity 4x, with a market of over $100B by 2030.</p>
 </div>
 
 <div class="sb">

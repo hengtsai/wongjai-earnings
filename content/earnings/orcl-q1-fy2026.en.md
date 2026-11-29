@@ -85,7 +85,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: RPO surges to $455B</h3>
-<p>CEO Safra Catz said <b>Oracle signed four multi-billion-dollar contracts with three different customers in Q1</b>, pushing RPO up 359% YoY to $455B, about $317B above last quarter's $138B (our estimate). She added that the company expects to sign several additional multi-billion-dollar customers in the coming months and that RPO could exceed $500B.</p>
+<p>CEO Safra Catz said: <b>"We signed four multi-billion-dollar contracts with three different customers in Q1,"</b> pushing RPO up 359% YoY to $455B, about $317B above last quarter's $138B (our estimate). She added that the company expects to sign several additional multi-billion-dollar customers in the coming months and that RPO could exceed $500B.</p>
 </div>
 
 <div class="sb">
