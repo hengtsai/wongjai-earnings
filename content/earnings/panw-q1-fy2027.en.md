@@ -6,14 +6,14 @@ quarter: "FY2027 Q1"
 logo: "https://www.google.com/s2/favicons?domain=paloaltonetworks.com&sz=128"
 color: "#F05323"
 translationKey: "panw-q1-fy2027"
-summary: "FY27 Q1 revenue was $3.45B (+39%) and NGS ARR reached $9.73B (+66%), $170M above the top of guidance; full-year revenue guidance was raised to $14.52–14.57B. GAAP net income includes a $369M one-time tax benefit. The company also announced a $4.5B all-stock acquisition of Applied Compute, and the stock rose 6.4% on the first trading day after the report."
+summary: "FY27 Q1 revenue was $3.445B (+39%) and NGS ARR reached $9.73B (+66%), $170M above the top of guidance; full-year revenue guidance was raised to $14.52–14.57B. GAAP net income includes a $369M one-time tax benefit. The company also announced a $4.5B all-stock acquisition of Applied Compute, and the stock rose 6.4% on the first trading day after the report."
 tags: ["Cybersecurity", "PANW", "Palo Alto", "SaaS", "NGS", "Platformization", "CyberArk", "Applied Compute"]
 author: "Wongjai ⚡"
 draft: false
 ---
 
 <div class="kpi-grid">
-<div class="kpi-card"><div class="label">Q1 Revenue</div><div class="value">$3.45B</div><div class="change up">▲39% YoY</div></div>
+<div class="kpi-card"><div class="label">Q1 Revenue</div><div class="value">$3.445B</div><div class="change up">▲39% YoY</div></div>
 <div class="kpi-card"><div class="label">NGS ARR</div><div class="value">$9.73B</div><div class="change up">▲66% YoY</div></div>
 <div class="kpi-card"><div class="label">RPO</div><div class="value">$21.0B</div><div class="change up">▲35% YoY</div></div>
 <div class="kpi-card"><div class="label">Non-GAAP EPS</div><div class="value">$1.05</div><div class="change up">Guide $0.96–0.98</div></div>
@@ -196,7 +196,7 @@ draft: false
 
 ## 6. 📋 Key Takeaways
 
-- **Beat across the board**: Revenue $3.45B (+39%), NGS ARR $9.73B (+66%) and RPO $21.0B all exceeded guidance.
+- **Beat across the board**: Revenue $3.445B (+39%), NGS ARR $9.73B (+66%) and RPO $21.0B all exceeded guidance.
 - **Segments accelerating**: Network & AI Security +20%, Cortex +53%, and Idira contributed $353M.
 - **Watch the tax line**: $369M of the $482M GAAP net income is a one-time tax benefit; pretax income was only $25M.
 - **Guidance raised**: Full-year revenue raised to $14.52–14.57B and EPS to $4.26–4.30, with the second half raised as well.

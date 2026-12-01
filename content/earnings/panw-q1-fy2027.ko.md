@@ -6,14 +6,14 @@ quarter: "FY2027 Q1"
 logo: "https://www.google.com/s2/favicons?domain=paloaltonetworks.com&sz=128"
 color: "#F05323"
 translationKey: "panw-q1-fy2027"
-summary: "FY27 Q1 매출은 34.5억 달러(+39%), NGS ARR은 97.3억 달러(+66%)로 가이던스 상단을 1.7억 달러 웃돌았고, 연간 매출 가이던스는 145.2–145.7억 달러로 상향됐다. GAAP 순이익에는 3.69억 달러의 일회성 세금 혜택이 포함됐다. 회사는 Applied Compute를 45억 달러 규모의 주식 교환으로 인수한다고 함께 발표했으며, 주가는 실적 발표 후 첫 거래일에 6.4% 올랐다."
+summary: "FY27 Q1 매출은 34.45억 달러(+39%), NGS ARR은 97.3억 달러(+66%)로 가이던스 상단을 1.7억 달러 웃돌았고, 연간 매출 가이던스는 145.2–145.7억 달러로 상향됐다. GAAP 순이익에는 3.69억 달러의 일회성 세금 혜택이 포함됐다. 회사는 Applied Compute를 45억 달러 규모의 주식 교환으로 인수한다고 함께 발표했으며, 주가는 실적 발표 후 첫 거래일에 6.4% 올랐다."
 tags: ["사이버보안", "PANW", "Palo Alto", "SaaS", "NGS", "플랫폼화", "CyberArk", "Applied Compute"]
 author: "Wongjai ⚡"
 draft: false
 ---
 
 <div class="kpi-grid">
-<div class="kpi-card"><div class="label">Q1 매출</div><div class="value">US$34.5억</div><div class="change up">▲39% YoY</div></div>
+<div class="kpi-card"><div class="label">Q1 매출</div><div class="value">US$34.45억</div><div class="change up">▲39% YoY</div></div>
 <div class="kpi-card"><div class="label">NGS ARR</div><div class="value">US$97.3억</div><div class="change up">▲66% YoY</div></div>
 <div class="kpi-card"><div class="label">RPO</div><div class="value">US$210억</div><div class="change up">▲35% YoY</div></div>
 <div class="kpi-card"><div class="label">Non-GAAP EPS</div><div class="value">US$1.05</div><div class="change up">가이던스 $0.96–0.98</div></div>
@@ -196,7 +196,7 @@ draft: false
 
 ## 6. 📋 핵심 관찰
 
-- **전방위 가이던스 상회**: 매출 34.5억(+39%), NGS ARR 97.3억(+66%), RPO 210억 모두 가이던스를 웃돌았다.
+- **전방위 가이던스 상회**: 매출 34.45억(+39%), NGS ARR 97.3억(+66%), RPO 210억 모두 가이던스를 웃돌았다.
 - **부문 성장 가속**: 네트워크·AI 보안 +20%, Cortex +53%, Idira는 3.53억을 기여했다.
 - **GAAP는 세금 요인 주의**: 순이익 4.82억 중 3.69억이 일회성 세금 혜택이며, 세전이익은 0.25억에 불과하다.
 - **가이던스 상향**: 연간 매출은 145.2–145.7억, EPS는 4.26–4.30달러로 올랐고, 하반기 전망도 함께 상향됐다.

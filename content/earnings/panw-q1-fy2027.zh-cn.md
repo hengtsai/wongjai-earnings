@@ -6,14 +6,14 @@ quarter: "FY2027 Q1"
 logo: "https://www.google.com/s2/favicons?domain=paloaltonetworks.com&sz=128"
 color: "#F05323"
 translationKey: "panw-q1-fy2027"
-summary: "FY27 Q1 营收 34.5 亿美元（+39%）、NGS ARR 97.3 亿（+66%），比指引上限高出 1.7 亿，全年营收指引上调至 145.2–145.7 亿。GAAP 净利润包含 3.69 亿一次性税收收益；公司另宣布以 45 亿美元股票收购 Applied Compute，财报后首个交易日股价上涨 6.4%。"
+summary: "FY27 Q1 营收 34.45 亿美元（+39%）、NGS ARR 97.3 亿（+66%），比指引上限高出 1.7 亿，全年营收指引上调至 145.2–145.7 亿。GAAP 净利润包含 3.69 亿一次性税收收益；公司另宣布以 45 亿美元股票收购 Applied Compute，财报后首个交易日股价上涨 6.4%。"
 tags: ["网络安全", "PANW", "Palo Alto", "SaaS", "NGS", "平台化", "CyberArk", "Applied Compute"]
 author: "Wongjai ⚡"
 draft: false
 ---
 
 <div class="kpi-grid">
-<div class="kpi-card"><div class="label">Q1 营收</div><div class="value">US$34.5亿</div><div class="change up">▲39% YoY</div></div>
+<div class="kpi-card"><div class="label">Q1 营收</div><div class="value">US$34.45亿</div><div class="change up">▲39% YoY</div></div>
 <div class="kpi-card"><div class="label">NGS ARR</div><div class="value">US$97.3亿</div><div class="change up">▲66% YoY</div></div>
 <div class="kpi-card"><div class="label">RPO</div><div class="value">US$210亿</div><div class="change up">▲35% YoY</div></div>
 <div class="kpi-card"><div class="label">Non-GAAP EPS</div><div class="value">US$1.05</div><div class="change up">指引 $0.96–0.98</div></div>
@@ -196,7 +196,7 @@ draft: false
 
 ## 6. 📋 关键观察
 
-- **全面超出指引**：营收 34.5 亿（+39%）、NGS ARR 97.3 亿（+66%）、RPO 210 亿均高于指引。
+- **全面超出指引**：营收 34.45 亿（+39%）、NGS ARR 97.3 亿（+66%）、RPO 210 亿均高于指引。
 - **分部加速**：网络与 AI 安全 +20%、Cortex +53%，Idira 贡献 3.53 亿。
 - **GAAP 看税项**：净利润 4.82 亿中有 3.69 亿为一次性税收收益，税前仅 0.25 亿。
 - **指引上调**：全年营收上调至 145.2–145.7 亿、EPS 4.26–4.30 美元，下半年预测同步上调。

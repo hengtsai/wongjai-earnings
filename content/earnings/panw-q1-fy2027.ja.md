@@ -6,14 +6,14 @@ quarter: "FY2027 Q1"
 logo: "https://www.google.com/s2/favicons?domain=paloaltonetworks.com&sz=128"
 color: "#F05323"
 translationKey: "panw-q1-fy2027"
-summary: "FY27 Q1 の売上高は 34.5 億ドル（+39%）、NGS ARR は 97.3 億ドル（+66%）で、ガイダンス上限を 1.7 億ドル上回り、通期売上高ガイダンスは 145.2–145.7 億ドルに引き上げられた。GAAP 純利益には 3.69 億ドルの一時的な税務利益が含まれる。あわせて Applied Compute を 45 億ドルの株式交換で買収すると発表し、株価は決算発表後の初日に 6.4% 上昇した。"
+summary: "FY27 Q1 の売上高は 34.45 億ドル（+39%）、NGS ARR は 97.3 億ドル（+66%）で、ガイダンス上限を 1.7 億ドル上回り、通期売上高ガイダンスは 145.2–145.7 億ドルに引き上げられた。GAAP 純利益には 3.69 億ドルの一時的な税務利益が含まれる。あわせて Applied Compute を 45 億ドルの株式交換で買収すると発表し、株価は決算発表後の初日に 6.4% 上昇した。"
 tags: ["サイバーセキュリティ", "PANW", "Palo Alto", "SaaS", "NGS", "プラットフォーム化", "CyberArk", "Applied Compute"]
 author: "Wongjai ⚡"
 draft: false
 ---
 
 <div class="kpi-grid">
-<div class="kpi-card"><div class="label">Q1 売上高</div><div class="value">US$34.5億</div><div class="change up">▲39% YoY</div></div>
+<div class="kpi-card"><div class="label">Q1 売上高</div><div class="value">US$34.45億</div><div class="change up">▲39% YoY</div></div>
 <div class="kpi-card"><div class="label">NGS ARR</div><div class="value">US$97.3億</div><div class="change up">▲66% YoY</div></div>
 <div class="kpi-card"><div class="label">RPO</div><div class="value">US$210億</div><div class="change up">▲35% YoY</div></div>
 <div class="kpi-card"><div class="label">Non-GAAP EPS</div><div class="value">US$1.05</div><div class="change up">ガイダンス $0.96–0.98</div></div>
@@ -196,7 +196,7 @@ draft: false
 
 ## 6. 📋 主な注目点
 
-- **全面的にガイダンス超え**：売上高 34.5 億（+39%）、NGS ARR 97.3 億（+66%）、RPO 210 億がいずれもガイダンスを上回った。
+- **全面的にガイダンス超え**：売上高 34.45 億（+39%）、NGS ARR 97.3 億（+66%）、RPO 210 億がいずれもガイダンスを上回った。
 - **セグメントの加速**：ネットワーク・AI セキュリティ +20%、Cortex +53%、Idira は 3.53 億を計上。
 - **GAAP は税務要因に注意**：純利益 4.82 億のうち 3.69 億は一時的な税務利益で、税引前は 0.25 億のみ。
 - **ガイダンス引き上げ**：通期売上高は 145.2–145.7 億、EPS は 4.26–4.30 ドルに引き上げ、下期の見通しもあわせて上方修正。
