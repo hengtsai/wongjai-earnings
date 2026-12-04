@@ -38,7 +38,7 @@ draft: false
 <tr><td><b>GAAP / non-GAAP operating income</b></td><td><b>172／1,011</b></td><td>—</td><td>497／768</td><td>-65%／+32%</td><td>Gap of $840M</td></tr>
 <tr><td><b>Non-operating items</b></td><td><b>-441</b></td><td>—</td><td>95</td><td>—</td><td class="bad">🔴 Convertible-note revaluation</td></tr>
 <tr><td><b>GAAP net income</b></td><td><b>-282</b></td><td>—</td><td>254</td><td>Swung to loss</td><td class="bad">🔴 —</td></tr>
-<tr><td><b>EPS (GAAP / non-GAAP, $)</b></td><td><b>-0.35／1.02</b></td><td>— / 0.96–0.98</td><td>0.36／0.95</td><td>—／+7%</td><td class="good">🟢 Non-GAAP beat</td></tr>
+<tr><td><b>EPS (GAAP / non-GAAP, $)</b></td><td><b>-0.35／1.02</b></td><td>— / 0.96–0.98</td><td>0.36／0.95</td><td>—／+7%</td><td class="good">🟢 Non-GAAP above guidance</td></tr>
 </tbody></table></div>
 
 > 📌 **Other highlights**: The $839M gap between GAAP and non-GAAP operating income = share-based compensation $487M + amortization of acquired intangibles $281M (prior year $37M) + acquisition-related costs $68M + other $3M. Non-GAAP net income also excludes $524M, which the press-release footnote attributes to fair-value changes in the convertible notes and capped calls assumed from CyberArk. GAAP gross margin = gross profit ÷ revenue (our estimate).
@@ -83,7 +83,7 @@ draft: false
 ## 2. 🔍 Five Key Insights and Management Commentary
 
 <div class="sb">
-<h3>🎯 Insight 1: Beat across the board, nearly $1B of ARR added in one quarter</h3>
+<h3>🎯 Insight 1: Topped guidance across the board, nearly $1B of ARR added in one quarter</h3>
 <p>Q4 revenue of $3.41B, NGS ARR of $9.10B, RPO of $21.2B and non-GAAP EPS of $1.02 all beat guidance. CEO Nikesh Arora said the company <b>added nearly $1B of NGS ARR in the quarter</b>, and that AI has made security the top priority for CIOs.</p>
 </div>
 
@@ -182,19 +182,19 @@ draft: false
 <tbody>
 <tr><td><b>Growth</b></td><td>Revenue +34%</td><td>FY27 slowdown</td><td class="warn">🟡 +23–24%</td></tr>
 <tr><td><b>ARR</b></td><td>Nearly $1B added in the quarter</td><td>Includes acquisitions</td><td class="good">🟢 $9.1B</td></tr>
-<tr><td><b>Profitability</b></td><td>Non-GAAP beat</td><td>GAAP loss</td><td class="warn">🟡 EPS -0.35</td></tr>
+<tr><td><b>Profitability</b></td><td>Non-GAAP above guidance</td><td>GAAP loss</td><td class="warn">🟡 EPS -0.35</td></tr>
 <tr><td><b>Per-share value</b></td><td>Platformization</td><td>Share count jumps</td><td class="bad">🔴 EPS up only 7%</td></tr>
 <tr><td><b>Cash flow</b></td><td>Margin 38%</td><td>—</td><td class="good">🟢 FY28 target 40%</td></tr>
 <tr><td><b>Valuation</b></td><td>Cybersecurity leader</td><td>P/E near 80x</td><td class="bad">🔴 First day -9.3%</td></tr>
 </tbody></table></div>
 
-> 📅 **Look-back (added 2026/11)**: This article was written in November 2026, and the main text uses only information public as of 9/2. FY27 Q1 results had not yet been released. The stock closed at $316.09 on 2026/11/16, down about 3.8% from 2026/9/2.
+> 📅 **Look-back (added 2026/11, updated in December)**: This article was written in November 2026, and the main text uses only information public as of 9/2. FY27 Q1 results were released on 2026/11/18: revenue of $3.445B (+39%) was above the $3.30–3.31B guidance, NGS ARR of $9.73B (+66%) was above the $9.54–9.56B guidance, and full-year revenue guidance was raised from $14.1–14.2B to $14.52–14.57B. The company also announced it would acquire Applied Compute for $4.5B in stock. The stock closed at $366.76 on 2026/11/27, up about 11.7% from 2026/9/2.
 
 ---
 
 ## 6. 📋 Key Takeaways
 
-- **Beat across the board**: Q4 revenue of $3.41B (+34%), NGS ARR of $9.10B and RPO of $21.2B all topped guidance.
+- **Topped guidance across the board**: Q4 revenue of $3.41B (+34%), NGS ARR of $9.10B and RPO of $21.2B all topped guidance.
 - **GAAP loss**: CyberArk acquisition amortization and convertible-note revaluation led to a GAAP loss of $0.35 per share.
 - **EPS diluted**: non-GAAP operating income +32%, but a higher share count held EPS growth to 7%.
 - **Slowing growth**: FY27 revenue growth of 23–24% and non-GAAP EPS of about +9%.
@@ -204,5 +204,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: Palo Alto Networks FY2026 Q4 Form 8-K press release (2026-09-01); Palo Alto Networks FY2026 Q3 press release (Q4 and full-year guidance, acquisition contribution, 2026-06-02); Yahoo Finance share prices (through 2026-11-16).
+<b>Sources</b>: Palo Alto Networks FY2026 Q4 Form 8-K press release (2026-09-01); Palo Alto Networks FY2026 Q3 press release (Q4 and full-year guidance, acquisition contribution, 2026-06-02); Palo Alto Networks FY2027 Q1 Form 8-K press release (look-back, 2026-11-18); Yahoo Finance share prices (through 2026-11-27).
 </div>

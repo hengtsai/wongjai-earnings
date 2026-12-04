@@ -182,19 +182,19 @@ draft: false
 <tbody>
 <tr><td><b>增长</b></td><td>营收 +34%</td><td>FY27 放缓</td><td class="warn">🟡 +23–24%</td></tr>
 <tr><td><b>ARR</b></td><td>单季新增近 10 亿</td><td>含并购贡献</td><td class="good">🟢 91 亿</td></tr>
-<tr><td><b>盈利</b></td><td>Non-GAAP 超预期</td><td>GAAP 转亏</td><td class="warn">🟡 EPS -0.35</td></tr>
+<tr><td><b>盈利</b></td><td>Non-GAAP 高于指引</td><td>GAAP 转亏</td><td class="warn">🟡 EPS -0.35</td></tr>
 <tr><td><b>每股价值</b></td><td>平台化</td><td>股数大增</td><td class="bad">🔴 EPS 只增 7%</td></tr>
 <tr><td><b>现金流</b></td><td>利润率 38%</td><td>—</td><td class="good">🟢 FY28 目标 40%</td></tr>
 <tr><td><b>估值</b></td><td>网络安全龙头</td><td>市盈率近 80 倍</td><td class="bad">🔴 首日 -9.3%</td></tr>
 </tbody></table></div>
 
-> 📅 **事后回顾（2026/11 补记）**：本文于 2026 年 11 月补写，正文只使用 9/2 当时已公开的信息。FY27 Q1 财报尚未公布。股价到 2026/11/16 收于 316.09 美元，较 2026/9/2 下跌约 3.8%。
+> 📅 **事后回顾（2026/11 补记，12 月更新）**：本文于 2026 年 11 月补写，正文只使用 9/2 当时已公开的信息。FY27 Q1 财报已于 2026/11/18 公布：营收 34.45 亿（+39%），高于 33.0–33.1 亿的指引；NGS ARR 97.3 亿（+66%），高于 95.4–95.6 亿的指引；全年营收指引由 141–142 亿上调至 145.2–145.7 亿。公司同时宣布以 45 亿美元股票收购 Applied Compute。股价到 2026/11/27 收于 366.76 美元，较 2026/9/2 上涨约 11.7%。
 
 ---
 
 ## 6. 📋 关键观察
 
-- **全面超预期**：Q4 营收 34.1 亿（+34%）、NGS ARR 91.0 亿、RPO 212 亿均高于指引。
+- **全面超指引**：Q4 营收 34.1 亿（+34%）、NGS ARR 91.0 亿、RPO 212 亿均高于指引。
 - **GAAP 转亏**：CyberArk 并购摊销与可转债估值让 GAAP 每股亏损 0.35 美元。
 - **EPS 被摊薄**：Non-GAAP 营业利润 +32%，但股数增加使 EPS 只增 7%。
 - **增长放缓**：FY27 营收增长 23–24%、Non-GAAP EPS 约 +9%。
@@ -204,5 +204,5 @@ draft: false
 
 <div class="disc">
 <b>免责声明（Disclaimer）</b>：本报告仅为客观的财务数据整理与产业战略分析，不构成任何证券的买入、卖出或持有建议，也不提供目标价预测。投资者应独立判断并自负投资风险。<br><br>
-<b>资料来源（Sources）</b>：Palo Alto Networks FY2026 Q4 Form 8-K 新闻稿（2026-09-01）；Palo Alto Networks FY2026 Q3 新闻稿（Q4 与全年指引、并购贡献，2026-06-02）；Yahoo Finance 股价（截至 2026-11-16）。
+<b>资料来源（Sources）</b>：Palo Alto Networks FY2026 Q4 Form 8-K 新闻稿（2026-09-01）；Palo Alto Networks FY2026 Q3 新闻稿（Q4 与全年指引、并购贡献，2026-06-02）；Palo Alto Networks FY2027 Q1 Form 8-K 新闻稿（事后回顾，2026-11-18）；Yahoo Finance 股价（截至 2026-11-27）。
 </div>

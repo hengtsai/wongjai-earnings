@@ -176,7 +176,7 @@ draft: false
 <tr><td><b>Valuation</b></td><td>Annualized P/E 28.5x</td><td>Market cap $4.5T</td><td class="warn">🟡 -5.5% after results</td></tr>
 </tbody></table></div>
 
-> 📅 **Hindsight (added 2026/11)**: Actual Q1 FY27 revenue was $81.6B, above the top of the $78B ± 2% guidance; Q4 FY26 non-GAAP EPS was restated to $1.59 under the new basis (including stock-based compensation). On 2026/11/11 Jensen Huang resigned as president, CEO and director, and CFO Colette Kress also became acting CEO (SEC 8-K filed 11/12). The stock closed at $166.19 on 11/12, down about 10% from 2/26. In addition, Q4 non-GAAP EPS was restated to $1.59 in reports from FY27 onward; this article's valuation still uses the $1.62 reported at the time.
+> 📅 **Hindsight (added 2026/11, updated in December)**: Actual Q1 FY27 revenue was $81.6B, above the top of the $78B ± 2% guidance. On 2026/11/11 Jensen Huang resigned as president, CEO and director, and CFO Colette Kress also became acting CEO (SEC 8-K filed 11/12). On 11/22 the board reinstated Huang to all three roles, and Kress remains CFO (SEC 8-K filed 11/23). The stock closed at $150.49 on 11/27, down about 18.6% from 2/26. In addition, Q4 non-GAAP EPS was restated to $1.59 on the new basis (including stock-based compensation) in reports from FY27 onward; this article's valuation still uses the $1.62 reported at the time.
 
 ---
 
@@ -192,5 +192,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: NVIDIA FY26 Q4 Form 8-K press release and CFO Commentary (2026-02-25); hindsight from the FY27 Q1 Form 8-K press release (2026-05-20) and Form 8-K (2026-11-12, Item 5.02); quotes from Jensen Huang's remarks in the press release and the CFO Commentary (the Chinese versions are our translations); Yahoo Finance share prices (through 2026-11-12).
+<b>Sources</b>: NVIDIA FY26 Q4 Form 8-K press release and CFO Commentary (2026-02-25); hindsight from the FY27 Q1 Form 8-K press release (2026-05-20) and Form 8-K (2026-11-12 and 2026-11-23, Item 5.02); quotes from Jensen Huang's remarks in the press release and the CFO Commentary (the Chinese versions are our translations); Yahoo Finance share prices (as of 2026-11-27).
 </div>

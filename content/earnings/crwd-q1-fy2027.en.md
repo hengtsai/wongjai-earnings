@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Stock Split</div><div class="value">4-for-1</div><div class="change wn">Effective 7/2</div></div>
 </div>
 
-> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. CrowdStrike's fiscal year ends in late January, so FY27 Q1 = February–April 2026. Financial data come from the SEC Form 8-K press release filed on 2026/6/3 (US GAAP and company Non-GAAP, in US$ thousands), with exact revenue checked against SEC XBRL from the same quarter's 10-Q; Q1 guidance and the original full-year guidance come from the Q4 press release of 2026/3/3. Per-share figures and share prices are on a pre-split basis, before the 4-for-1 split took effect on 7/2. Quotes are from the press release and paraphrased here.
+> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. CrowdStrike's fiscal year ends in late January, so FY27 Q1 = February–April 2026. Financial data come from the SEC Form 8-K press release filed on 2026/6/3 (US GAAP and company Non-GAAP, in US$ thousands), with exact revenue checked against SEC XBRL from the same quarter's 10-Q, and the commission amortization change taken from that 10-Q (2026/6/4); Q1 guidance and the original full-year guidance come from the Q4 press release of 2026/3/3. Per-share figures and share prices are on a pre-split basis, before the 4-for-1 split took effect on 7/2. Quotes are from the press release.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -87,7 +87,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 2: Profit and Cash Flow Expand</h3>
-<p>Non-GAAP operating income was $326M, up 62% YoY, and operating margin rose from 18.2% to 23.5%; on a GAAP basis the company swung to a profit, with net income attributable of $27.8M. Operating cash flow of $591M and free cash flow of $468M were both records. CFO Burt Podbere said the company was <b>"exceeding expectations across all guided metrics while accelerating growth and expanding profitability and cash flow."</b></p>
+<p>Non-GAAP operating income was $326M, up 62% YoY, and operating margin rose from 18.2% to 23.5%, of which at least about 2.0pp came from extending the commission amortization period from four to five years: the 10-Q discloses that this cut sales commission expense by $27.9M in the quarter (calculated only on the balance as of January 31). On a GAAP basis the company swung to a profit, with net income attributable of $27.8M; the lower commission expense equals at least about 70% of pre-tax income of $39.1M, and without the change pre-tax income would have been at most about $11.2M (our estimate). Operating cash flow of $591M and free cash flow of $468M were both records. CFO Burt Podbere said the company was <b>"exceeding expectations across all guided metrics while accelerating growth and expanding profitability and cash flow."</b></p>
 </div>
 
 <div class="sb">
@@ -135,14 +135,14 @@ draft: false
 <h3 class="risk-red">🔴 High Risk</h3>
 <div class="sb rh"><ul>
 <li><b>Extremely high valuation</b>: Non-GAAP P/E of about 146x (FY27 guidance).</li>
-<li><b>Thin GAAP profit</b>: GAAP operating loss of $30.6M remains, with heavy stock-based compensation.</li>
+<li><b>Thin GAAP profit</b>: GAAP operating loss of $30.6M remains, with heavy stock-based compensation; without the longer commission amortization period, the operating loss would have been at least about $58.5M (our estimate).</li>
 </ul></div>
 
 <h3 class="risk-gold">🟡 Medium Risk</h3>
 <div class="sb rm"><ul>
 <li><b>Competition</b>: Platform competition from Microsoft, Palo Alto, and others.</li>
 <li><b>AI threats</b>: Frontier AI is changing attack and defense, so products must iterate quickly.</li>
-<li><b>Market reaction</b>: Beat across the board, yet the stock still fell on day one.</li>
+<li><b>Market reaction</b>: Topped guidance across the board, yet the stock still fell on day one.</li>
 </ul></div>
 
 <h3 class="risk-green">🟢 Low Risk / Opportunity</h3>
@@ -185,21 +185,21 @@ draft: false
 <tr><td><b>Valuation</b></td><td>Cybersecurity leader</td><td>P/E near 150x</td><td class="bad">🔴 First day -3.8%</td></tr>
 </tbody></table></div>
 
-> 📅 **Looking back (added 2026/11)**: This article was written in November 2026, and the main text uses only information public as of 2026/6/4. The 4-for-1 split was completed on 7/2; FY27 Q2 net new ARR was a record $333M, up 51% YoY, and the stock jumped 20% after earnings (this site's FY27 Q2 article). The stock closed at $223.21 (post-split) on 2026/11/16, equivalent to about $892.84 pre-split, up about 24.2% from 2026/6/4.
+> 📅 **Looking back (added 2026/12)**: This article was written in November 2026, and the main text uses only information public as of 2026/6/4. The 4-for-1 split was completed on 7/2; FY27 Q2 net new ARR was a record $333M, up 51% YoY, and the stock jumped 20% after earnings; FY27 Q3 net new ARR was $419M, up 58% YoY, and on the same day (11/23) the company announced an all-stock acquisition of Zscaler valued at about $43.9B (this site's FY27 Q2 and Q3 articles). The stock closed at $271.62 (post-split) on 2026/12/3, equivalent to about $1,086.48 pre-split, up about 51.1% from 2026/6/4.
 
 ---
 
 ## 6. 📋 Key Takeaways
 
 - **ARR acceleration**: Net new ARR of $256M (+32%), a Q1 record; ending ARR of $5.51B (+24%).
-- **Beat across the board**: Revenue of $1.386B, Non-GAAP operating income of $326M, and EPS of $1.10 all topped the high end of guidance.
+- **Topped guidance across the board**: Revenue of $1.386B, Non-GAAP operating income of $326M, and EPS of $1.10 all topped the high end of guidance.
 - **Record cash flow**: Operating cash flow of $591M; free cash flow of $468M.
 - **AI security push**: QuiltWorks partnership with OpenAI and Anthropic; launched Charlotte AI AgentWorks.
 - **Guidance and split**: Full-year guidance raised; 4-for-1 split announced.
 
-> 💡 **Bottom line**: CrowdStrike's FY27 Q1 delivered record net new ARR and cash flow, a raised full-year outlook, and AI security as a new growth story; but at a P/E near 150x, beating across the board still earned only a small drop in the stock, and what matters next is whether ARR acceleration can continue.
+> 💡 **Bottom line**: CrowdStrike's FY27 Q1 delivered record net new ARR and cash flow, a raised full-year outlook, and AI security as a new growth story; but at a P/E near 150x, topping guidance across the board still earned only a small drop in the stock, and what matters next is whether ARR acceleration can continue.
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: CrowdStrike FY27 Q1 Form 8-K press release (2026-06-03); CrowdStrike FY26 Q4 Form 8-K press release (Q1 guidance and original full-year guidance); SEC XBRL (quarterly revenue); this site's CrowdStrike FY26 Q4 and FY27 Q2 articles (comparisons and look-back); Yahoo Finance share prices (as of 2026-11-16).
+<b>Sources</b>: CrowdStrike FY27 Q1 Form 8-K press release (2026-06-03); CrowdStrike FY26 Q4 Form 8-K press release (Q1 guidance and original full-year guidance); CrowdStrike FY27 Q1 Form 10-Q (2026-06-04, commission amortization change); SEC XBRL (quarterly revenue); this site's CrowdStrike FY26 Q4, FY27 Q2 and Q3 articles (comparisons and look-back); Yahoo Finance share prices (as of 2026-12-03).
 </div>

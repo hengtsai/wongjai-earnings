@@ -194,7 +194,7 @@ draft: false
 <tr><td><b>Valuation</b></td><td>Long-term target $20B</td><td>P/S above 20x</td><td class="bad">🔴 Non-GAAP 109x</td></tr>
 </tbody></table></div>
 
-> 📅 **Hindsight (added 2026/11)**: This article was refreshed in November 2026, and the main text uses only information public as of 3/4. Actual FY27 Q1 revenue was $1.39B (+26%), above the $1.360–1.364B guidance; non-GAAP EPS of $1.10 was above the $1.06–1.07 guidance; net new ARR was $256M (+32%), and the company raised its FY27 net new ARR guidance again and announced a 4-for-1 stock split. The stock closed at $223.21 on 2026/11/16 (post-split), up about 119% from 2026/3/4 on a split-adjusted basis.
+> 📅 **Hindsight (added 2026/12)**: This article was refreshed in November 2026, and the main text uses only information public as of 3/4. Actual FY27 Q1 revenue was $1.39B (+26%), above the $1.360–1.364B guidance; non-GAAP EPS of $1.10 was above the $1.06–1.07 guidance; net new ARR was $256M (+32%), and the company raised its FY27 net new ARR guidance again and announced a 4-for-1 stock split. The 10-K filed on 3/5 disclosed that, after a February assessment, the company extended the amortization period for commissions on new contracts and upsells from four to five years, effective in FY27, and estimated this would improve FY27 income (loss) from operations by $85.0–95.0M. The change does not affect this article's FY26 Q4 figures; commission expense is not among the company's non-GAAP adjustments, and the amount equals about 6% of the $1.442B midpoint of the FY27 non-GAAP operating income guidance in Section 3 (our estimate). Calculated in each quarterly 10-Q on the balance as of January 31, the reductions in the first three quarters of FY27 were $27.9M, $25.5M and $22.8M (excluding commissions added in FY27). FY27 Q3 net new ARR was $419M, up 58% YoY, and on 11/23 the company announced an all-stock acquisition of Zscaler valued at about $43.9B. The stock closed at $271.62 on 2026/12/3 (post-split), up about 167% from 2026/3/4 on a split-adjusted basis.
 
 ---
 
@@ -210,5 +210,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: CrowdStrike FY2026 Q4 Form 8-K press release (2026-03-03); CrowdStrike FY2027 Q1 Form 8-K (2026-06, used only for hindsight); Yahoo Finance share prices and split data (through 2026-11-16).
+<b>Sources</b>: CrowdStrike FY2026 Q4 Form 8-K press release (2026-03-03); CrowdStrike FY2027 Q1 Form 8-K (2026-06, used only for hindsight); CrowdStrike FY2026 Form 10-K (2026-03-05) and FY2027 first-three-quarter Form 10-Qs (commission amortization, used only for hindsight); CrowdStrike FY2027 Q3 Form 8-K (2026-11-23, used only for hindsight); Yahoo Finance share prices and split data (through 2026-12-03).
 </div>

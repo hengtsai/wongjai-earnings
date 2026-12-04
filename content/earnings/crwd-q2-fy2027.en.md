@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY27 Revenue Guide</div><div class="value">$5.99–6.01B</div><div class="change up">Raised</div></div>
 </div>
 
-> 📌 **Basis of figures**: This historical quarter was added in 2026/11. Financial data come from CrowdStrike's Form 8-K press release filed with the SEC on 2026/8/26 (U.S. GAAP and company non-GAAP, in US$ thousands); Q2 guidance and the prior full-year guidance come from the Q1 press release of 2026/6/3. The company completed a four-for-one stock split on 2026/7/2, so per-share guidance from the Q1 release has been divided by 4 (our calculation). The fiscal year ends at the end of January. Quotes come from the press release. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: This historical quarter was added in 2026/11. Financial data come from CrowdStrike's Form 8-K press release filed with the SEC on 2026/8/26 (U.S. GAAP and company non-GAAP, in US$ thousands); Q2 guidance and the prior full-year guidance come from the Q1 press release of 2026/6/3. The company completed a four-for-one stock split on 2026/7/2, so per-share guidance from the Q1 release has been divided by 4 (our calculation). The fiscal year ends at the end of January. The commission amortization change comes from the 10-Q filed on 2026/8/27. Quotes come from the press release. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -41,7 +41,7 @@ draft: false
 <tr><td><b>EPS (GAAP / non-GAAP, $)</b></td><td><b>0.01 / 0.31</b></td><td>— / about 0.29</td><td>-0.07 / 0.23</td><td>— / +35%</td><td class="good">🟢 Above guidance</td></tr>
 </tbody></table></div>
 
-> 📌 **Other highlights**: Q2 non-GAAP EPS guidance was $1.16–1.17 pre-split, or about $0.29 after dividing by 4 (our estimate). Q2'25 EPS has been restated on a post-split basis in the press release. The gap between GAAP and non-GAAP operating income is mainly stock-based compensation of $399M, acquisition amortization of $13M and a $15M recovery of July 19 incident-related costs. Year-ago GAAP figures come from the FY27 Q2 press release; the company said stock compensation was corrected for immaterial prior-period adjustments, and the originally reported figures were an operating loss of -$113.0M, net loss of -$77.7M and EPS of -$0.31 (pre-split).
+> 📌 **Other highlights**: Q2 non-GAAP EPS guidance was $1.16–1.17 pre-split, or about $0.29 after dividing by 4 (our estimate). Q2'25 EPS has been restated on a post-split basis in the press release. The gap between GAAP and non-GAAP operating income is mainly stock-based compensation of $399M, acquisition amortization of $13M and a $15M recovery of July 19 incident-related costs. Year-ago GAAP figures come from the FY27 Q2 press release; the company said stock compensation was corrected for immaterial prior-period adjustments, and the originally reported figures were an operating loss of -$113.0M, net loss of -$77.7M and EPS of -$0.31 (pre-split). In addition, starting in FY27 the amortization period for commissions on new contracts and upsells was extended from 4 to 5 years (a change in accounting estimate), which cut commission expense by $25.5M this quarter (based only on balances as of the end of January) and is not excluded from non-GAAP results. Non-GAAP operating margin rose from 21.8% to 25.3%, of which about 1.7 percentage points came from this change; the expense reduction is also larger than pre-tax income of $3.9M (GAAP net income of $5.3M includes an income tax benefit of about $1.4M). Without this change, the quarter would have had a pre-tax loss of about $22M (share and comparison are our estimates).
 
 ---
 
@@ -99,7 +99,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 4: Profit and cash flow hit Q2 records</h3>
-<p>Non-GAAP operating income was $372M, a 25.3% operating margin versus 21.8% a year ago; non-GAAP EPS was $0.31, up 35% YoY. Operating cash flow of $530M and free cash flow of $377M were both Q2 records. GAAP net income was $5.3M, swinging to a profit.</p>
+<p>Non-GAAP operating income was $372M, a 25.3% operating margin versus 21.8% a year ago; non-GAAP EPS was $0.31, up 35% YoY. Operating cash flow of $530M and free cash flow of $377M were both Q2 records. GAAP net income was $5.3M, swinging to a profit, but commission expense was $25.5M lower because the amortization period was extended from 4 to 5 years; without this change there would still have been a pre-tax loss (our estimate).</p>
 </div>
 
 <div class="sb">
@@ -188,13 +188,13 @@ draft: false
 <tr><td><b>Valuation</b></td><td>Growth accelerating</td><td>P/E over 180x</td><td class="good">🟢 +20.5% on day one</td></tr>
 </tbody></table></div>
 
-> 📅 **Looking back (added 2026/11)**: This article was written in November 2026 and uses only information public as of 8/27. FY27 Q3 results have not yet been released. The stock closed at $223.21 on 2026/11/16, about 2.1% below 2026/8/27.
+> 📅 **Looking back (added 2026/11)**: This article was written in November 2026 and uses only information public as of 8/27. FY27 Q3 results were released on 2026/11/23, when the company also announced an all-stock deal of about $43.9B to acquire Zscaler. The stock closed at $217.20 on 2026/11/27, about 4.7% below 2026/8/27.
 
 ---
 
 ## 6. 📋 Key Takeaways
 
-- **Revenue beat**: Q2 revenue of $1.47B (+26%) beat guidance of $1.436–1.442B.
+- **Revenue tops guidance**: Q2 revenue of $1.47B (+26%) beat guidance of $1.436–1.442B.
 - **ARR accelerates**: Record net new ARR of $333M, up 51% YoY, with ending ARR of $5.84B.
 - **Flex takes off**: Falcon Flex customer ARR exceeded $2.29B, up 101% YoY.
 - **Profitability improves**: Non-GAAP operating margin of 25.3% and EPS of $0.31; GAAP turned profitable.
@@ -204,5 +204,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: CrowdStrike FY2027 Q2 Form 8-K press release (2026-08-26); CrowdStrike FY2027 Q1 press release (Q2 guidance, prior full-year guidance and four-for-one split announcement, 2026-06-03); Yahoo Finance share prices (split-adjusted, as of 2026-11-16).
+<b>Sources</b>: CrowdStrike FY2027 Q2 Form 8-K press release (2026-08-26); CrowdStrike FY2027 Q1 press release (Q2 guidance, prior full-year guidance and four-for-one split announcement, 2026-06-03); CrowdStrike FY2027 Q2 10-Q (commission amortization change, 2026-08-27); CrowdStrike FY2027 Q3 press release (looking back, 2026-11-23); Yahoo Finance share prices (split-adjusted, as of 2026-11-27).
 </div>

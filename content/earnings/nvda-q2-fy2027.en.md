@@ -177,7 +177,7 @@ draft: false
 <tr><td><b>Valuation</b></td><td>Annualized P/E 26x</td><td>Market cap $5.5T</td><td class="warn">🟡 High growth priced in</td></tr>
 </tbody></table></div>
 
-> 📅 **Look-back (added 2026/11)**: This article was written in November 2026, and the main text uses only information public as of 8/27. Later developments: on 2026/11/11 the board accepted Jensen Huang's resignation as president, CEO and director, effective immediately; CFO Colette Kress also became interim CEO, and director Harvey Jones became the company's first chair (SEC 8-K filed 11/12). The company said Q3 results would still be released as scheduled on 11/17. The stock closed at $173.73 on 11/11, down about 24% from 8/27.
+> 📅 **Look-back (added 2026/11, updated in December)**: This article was written in November 2026, and the main text uses only information public as of 8/27. Later developments: on 2026/11/11 the board accepted Jensen Huang's resignation as president, CEO and director, effective immediately; CFO Colette Kress also became interim CEO, and director Harvey Jones became the company's first chair (SEC 8-K filed 11/12). Q3 results released on 11/17 showed revenue of $115.8B, above the top of the $108B ±2% guidance range; supply commitments rose from $279B to $390B. On 11/22 the board reinstated Jensen Huang as president, CEO and director; Kress remains CFO and Jones remains chair, and the independent investigation the board announced on 11/8 continues (SEC 8-K filed 11/23). The stock closed at $150.49 on 11/27, down about 34.0% from 8/27.
 
 ---
 
@@ -193,5 +193,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: NVIDIA FY2027 Q2 Form 8-K press release and CFO Commentary (2026-08-26); SEC XBRL historical quarterly data (FY26 Q3–Q4); NVIDIA Form 8-K of 2026-11-12 (CEO change); quotes come from Jensen Huang's remarks in the press release and the CFO Commentary; Yahoo Finance share prices (through 2026-11-11).
+<b>Sources</b>: NVIDIA FY2027 Q2 Form 8-K press release and CFO Commentary (2026-08-26); SEC XBRL historical quarterly data (FY26 Q3–Q4); NVIDIA Form 8-K of 2026-11-12 (CEO change); NVIDIA FY2027 Q3 Form 8-K press release and CFO Commentary (2026-11-17), board statement (2026-11-08) and Form 8-K of 2026-11-23 (reinstatement of Jensen Huang), used only for the look-back; quotes come from Jensen Huang's remarks in the press release and the CFO Commentary; Yahoo Finance share prices (through 2026-11-27).
 </div>

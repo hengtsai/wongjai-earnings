@@ -1,12 +1,12 @@
 ---
-title: "NVIDIA (NVDA) FY27 Q3 Earnings: $115.8B Revenue Beat, $390B Supply Commitments, First Report Since Jensen Huang's Departure"
+title: "NVIDIA (NVDA) FY27 Q3 Earnings: $115.8B Revenue Tops Guidance, $390B Supply Commitments, First Report Since Jensen Huang's Departure"
 date: 2026-11-19T00:00:00+08:00
 ticker: "NVDA"
 quarter: "FY2027 Q3"
 logo: "https://www.google.com/s2/favicons?domain=nvidia.com&sz=128"
 color: "#76b900"
 translationKey: "nvda-q3-fy2027"
-summary: "Q3 revenue was $115.8B (+103%), $5.7B above the top of guidance, and Vera Rubin began shipping. Q4 revenue guidance is $130B, but gross margin guidance drops to 71–72%. Supply commitments rose another $111B in one quarter to $390B, and the guarantee cap rose to $118B. This is the first report since Jensen Huang resigned on 11/11."
+summary: "Q3 revenue was $115.8B (+103%), $5.7B above the top of guidance, and Vera Rubin began shipping. Q4 revenue guidance is $130B, but gross margin guidance drops to 71–72%. Supply commitments rose another $111B in one quarter to $390B, and the guarantee cap rose to $118B. This is the first report since Jensen Huang resigned on 11/11 (he was reinstated on 11/22)."
 tags: ["Semiconductors", "AI", "NVIDIA", "NVDA", "GPU", "Data Center", "Vera Rubin", "Blackwell", "OpenAI"]
 author: "Wongjai ⚡"
 draft: false
@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q4 Gross Margin Guide</div><div class="value">71–72%</div><div class="change dn">Q3: 74.8%</div></div>
 </div>
 
-> 📌 **Basis of figures**: Financial data come from NVIDIA's Form 8-K press release, CFO Commentary and supplemental financial information filed with the SEC on 2026/11/17 (U.S. GAAP, in US$ millions). Starting in FY27, non-GAAP results no longer exclude stock-based compensation. No earnings call transcript was available; quotes come from acting CEO Colette Kress's remarks in the press release and the written CFO Commentary. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: Financial data come from NVIDIA's Form 8-K press release, CFO Commentary and supplemental financial information filed with the SEC on 2026/11/17 (U.S. GAAP, in US$ millions). Starting in FY27, non-GAAP results no longer exclude stock-based compensation. No earnings call transcript was available; quotes come from acting CEO Colette Kress's remarks in the press release and the written CFO Commentary. Share prices are from Yahoo Finance. Huang was reinstated as CEO on 11/22; the main text is unchanged, see "Looking back" in Section 5.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -92,7 +92,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 5: First report since Jensen Huang resigned; governance becomes a new variable</h3>
-<p>On 11/11 the board accepted Jensen Huang's resignation as president, CEO and director. CFO Kress is also serving as acting CEO, director Harvey Jones became the first chairman, and the search for a permanent CEO is under way. The forward-looking statements in this quarter's press release added two items: the leadership transition and <b>"the ongoing investigation by an independent committee of NVIDIA's board of directors"</b>; the company did not describe the investigation. In the same quarter NVIDIA announced the acquisition of Hugging Face and recognized a $107M legal settlement charge. The stock fell from $173.73 on 11/11 to $150.96 on 11/18.</p>
+<p>On 11/11 the board accepted Jensen Huang's resignation as president, CEO and director. CFO Kress is also serving as acting CEO, director Harvey Jones became the first chairman, and the search for a permanent CEO is under way. The forward-looking statements in this quarter's press release added three governance and legal items: the leadership transition, <b>"the ongoing investigation by an independent committee of NVIDIA's board of directors"</b>, and litigation and government and regulatory inquiries. According to the board's statement of 11/8, the investigation was prompted by recent reporting that Huang "has been the target of a foreign intelligence effort"; the board said then that it "has no reason to believe that either national security or NVIDIA secrets were compromised". In the same quarter NVIDIA announced the acquisition of Hugging Face and recognized a $107M legal settlement charge. The stock fell from $173.73 on 11/11 to $150.96 on 11/18.</p>
 </div>
 
 ---
@@ -126,7 +126,7 @@ draft: false
 
 <h3 class="risk-red">🔴 High Risk</h3>
 <div class="sb rh"><ul>
-<li><b>Leadership and governance</b>: The founder has left, the CFO is doubling as acting CEO, and an independent board investigation remains undisclosed, leaving much unclear.</li>
+<li><b>Leadership and governance</b>: The founder has left, the CFO is doubling as acting CEO, and the independent board investigation has yet to reach a result, leaving much unclear.</li>
 <li><b>Falling gross margin</b>: Q4 guidance is 71–72%, about 3pp below Q3, and $390B of mostly memory commitments lock in costs.</li>
 </ul></div>
 
@@ -177,19 +177,21 @@ draft: false
 <tr><td><b>Valuation</b></td><td>Annualized P/E 14x</td><td>Higher risk premium</td><td class="good">🟢 Below Q2's 26x</td></tr>
 </tbody></table></div>
 
+> 📅 **Looking back (added 2026/12)**: The main text uses only information public as of 2026/11/18. On 11/22 the board voted unanimously to reinstate Jensen Huang as president, CEO and director, effective immediately; Kress remains CFO and Harvey Jones remains chair (SEC 8-K filed 11/23). The references in the main text to an acting CEO, the search for a permanent CEO and the CEO vacancy therefore no longer apply. The board said that, based on input from senior levels of the U.S. government, it is confident the reinstatement "poses no national security risk". The independent committee's investigation "will proceed to conclusion", and NVIDIA will continue to cooperate with ongoing government investigations and inquiries; the board recently formed a National Security and Export Control Committee, and the company began a search for a newly created Chief Compliance Officer position. The stock closed at $125.53 on 11/20, $165.05 on 11/23 and $150.49 on 11/27, about 0.3% below 11/18.
+
 ---
 
 ## 6. 📋 Key Takeaways
 
-- **Big revenue beat**: Revenue of $115.8B (+103%), $5.7B above the top of guidance, with hyperscalers up 23% QoQ.
+- **Revenue well above guidance**: Revenue of $115.8B (+103%), $5.7B above the top of guidance, with hyperscalers up 23% QoQ.
 - **Weaker gross margin**: Q3 dipped slightly to 74.8%, and Q4 guidance of 71–72% is about 3pp below Q3, with no reason given.
 - **Growing commitments**: Supply commitments of $390B, total commitments of $518B and a guarantee cap of $118B are all higher than last quarter.
 - **Better cash flow**: Operating cash flow of $48.3B and FCF of $43.8B, with record shareholder returns of $28.1B.
-- **Governance is a new variable**: Jensen Huang resigned and the independent board investigation is undisclosed; the valuation has fallen to 14x annualized earnings.
+- **Governance is a new variable**: Jensen Huang resigned and the independent board investigation has yet to reach a result; the valuation has fallen to 14x annualized earnings.
 
-> 💡 **Bottom line**: NVIDIA's operating numbers are still accelerating, but the lower Q4 gross margin, growing commitments and guarantees, the founder's departure and an undisclosed investigation have clearly compressed the multiple the market is willing to pay. Next to watch: the choice of a new CEO and the outcome of the investigation.
+> 💡 **Bottom line**: NVIDIA's operating numbers are still accelerating, but the lower Q4 gross margin, growing commitments and guarantees, the founder's departure and an ongoing investigation have clearly compressed the multiple the market is willing to pay. Next to watch: the choice of a new CEO and the outcome of the investigation.
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: NVIDIA FY2027 Q3 Form 8-K press release, CFO Commentary and supplemental financial information (2026-11-17); NVIDIA FY2026 Q4 press release (Q4 FY26 data); NVIDIA Form 8-K of 2026-11-12 (CEO change); quotes are from Colette Kress's remarks in the press release and the CFO Commentary; share prices from Yahoo Finance (as of 2026-11-18).
+<b>Sources</b>: NVIDIA FY2027 Q3 Form 8-K press release, CFO Commentary and supplemental financial information (2026-11-17); NVIDIA FY2026 Q4 press release (Q4 FY26 data); NVIDIA Form 8-K of 2026-11-12 (CEO change); NVIDIA board statement (2026-11-08); NVIDIA Form 8-K of 2026-11-23 (reinstatement of Jensen Huang, looking back); quotes are from Colette Kress's remarks in the press release and the CFO Commentary; share prices from Yahoo Finance (as of 2026-11-27).
 </div>
