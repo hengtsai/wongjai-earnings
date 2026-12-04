@@ -1,4 +1,4 @@
-# 35 家追蹤公司（2026-11-28 改版）。唯一的公司資料表：公司頁（content/companies/_content.gotmpl 自動產生）、
+# 37 家追蹤公司（2026-11-28 改版；2026-12-04 加 ANT、SPCX）。唯一的公司資料表：公司頁（content/companies/_content.gotmpl 自動產生）、
 # 首頁「公司速查」、列表篩選與搜尋都讀這裡；財報文章的 .md 不用加任何欄位（靠 front matter 的 ticker 對應）。
 # 名稱與產業的各語言文字一律用 LLM 翻譯（不可用 Google 翻譯／DeepL 等機器翻譯）。
 # 欄位：ticker（＝文章 front matter 的 ticker）、market（tw｜us）、industry（對應下面 industries 的 key）、
@@ -95,6 +95,11 @@ list:
     industry: bigtech
     name: {zh-tw: 亞馬遜, zh-cn: 亚马逊, en: Amazon, ja: アマゾン, ko: 아마존}
     aliases: [amazon, aws]
+  - ticker: ANT
+    market: us
+    industry: software
+    name: {zh-tw: Anthropic, zh-cn: Anthropic, en: Anthropic, ja: アンソロピック, ko: 앤트로픽}
+    aliases: [anthropic, claude, claude code]
   - ticker: ARM
     market: us
     industry: semi
@@ -224,6 +229,11 @@ list:
     industry: energy
     name: {zh-tw: NuScale Power, zh-cn: NuScale Power, en: NuScale Power, ja: ニュースケール・パワー, ko: 뉴스케일 파워}
     aliases: [nuscale]
+  - ticker: SPCX
+    market: us
+    industry: frontier
+    name: {zh-tw: SpaceX, zh-cn: SpaceX, en: SpaceX, ja: スペースX, ko: 스페이스X}
+    aliases: [spacex, starlink, 星鏈, 星链, xai, grok, cursor, 太空探索]
   - ticker: TEM
     market: us
     industry: software
