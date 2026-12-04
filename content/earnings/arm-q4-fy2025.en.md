@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q1 Revenue Guide</div><div class="value">US$1.0–1.1B</div><div class="change dn">Down QoQ</div></div>
 </div>
 
-> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Financial figures are sourced from Arm's SEC Form 6-K Shareholder Letter filed May 7, 2025 (Exhibit 99.2, US GAAP, in $ millions); Q4, full-year, and Q1 guidance are all from the guidance comparison table in the same letter. Arm's fiscal year ends in March, with FY25 Q4 ending Mar 31, 2025. Management remarks are paraphrased from the shareholder letter. Share prices are from Yahoo Finance.
+> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Financial figures are sourced from Arm's SEC Form 6-K Shareholder Letter filed May 7, 2025 (Exhibit 99.2, US GAAP, in $ millions); Q4, full-year, and Q1 guidance are all from the guidance comparison table in the same letter. Arm's fiscal year ends in March, with FY25 Q4 ending Mar 31, 2025. Management quotes are from the shareholder letter. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -82,7 +82,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: First $1B+ Quarter</h3>
-<p>Q4 revenue rose 34% YoY to $1.241B—Arm's first $1B+ quarter—as both royalties and licensing set records. Management noted in the shareholder letter that <b>royalties surpassed $600M, underscoring rising royalty per chip</b>. Full-year revenue climbed 24% YoY to $4.007B with royalties exceeding $2B for the first time across all four major end markets.</p>
+<p>Q4 revenue rose 34% YoY to $1.241B—Arm's first $1B+ quarter—as both royalties and licensing set records. The shareholder letter said Arm "delivered record royalty revenue exceeding $600 million," calling it <b>"a clear signal that we are increasing royalty per chip."</b> Full-year revenue climbed 24% YoY to $4.007B with royalties exceeding $2B for the first time across all four major end markets.</p>
 </div>
 
 <div class="sb">

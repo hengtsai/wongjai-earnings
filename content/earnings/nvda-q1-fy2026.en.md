@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q2 Revenue Guide</div><div class="value">US$45.0B</div><div class="change wn">Incl. $8B H20 loss</div></div>
 </div>
 
-> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. NVIDIA's fiscal year runs roughly from February of the prior calendar year through January, with FY26 Q1 ending Apr 27, 2025. Financial figures are sourced from NVIDIA's SEC Form 8-K press release and CFO Commentary filed May 28, 2025 (US GAAP, in $ millions). Management remarks are paraphrased from the press release without using earnings call transcripts. Share prices are from Yahoo Finance.
+> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. NVIDIA's fiscal year runs roughly from February of the prior calendar year through January, with FY26 Q1 ending Apr 27, 2025. Financial figures are sourced from NVIDIA's SEC Form 8-K press release and CFO Commentary filed May 28, 2025 (US GAAP, in $ millions). Management quotes are from the press release; no earnings call transcript was used. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -94,7 +94,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 2: Blackwell NVL72 Enters Full Production</h3>
-<p>Data Center revenue surged 73% YoY to $39.1B. CEO Jensen Huang noted that <b>the Blackwell NVL72 AI supercomputer—a thinking machine built for reasoning—is now in full production across system makers and cloud providers</b>, adding that <b>AI inference token generation has surged tenfold in a single year</b>. Blackwell reached all customer categories, with large cloud providers representing just under 50% of Data Center revenue.</p>
+<p>Data Center revenue surged 73% YoY to $39.1B. CEO Jensen Huang said: <b>"Our breakthrough Blackwell NVL72 AI supercomputer — a 'thinking machine' designed for reasoning — is now in full-scale production across system makers and cloud service providers,"</b> adding: <b>"AI inference token generation has surged tenfold in just one year."</b> Blackwell reached all customer categories, with large cloud providers representing just under 50% of Data Center revenue.</p>
 </div>
 
 <div class="sb">
@@ -104,7 +104,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 4: Nations Treat AI as Core Infrastructure</h3>
-<p>Huang emphasized that <b>global demand for NVIDIA's AI infrastructure remains extraordinarily strong</b> and compute demand will accelerate as AI agents proliferate, noting that <b>nations are treating AI as essential infrastructure akin to electricity and the internet</b>. Operating expenses jumped 44% YoY on headcount growth plus compute and engineering costs for new product development, with full-year OpEx growth projected in the mid-30s%.</p>
+<p>Huang said: <b>"Global demand for NVIDIA's AI infrastructure is incredibly strong,"</b> and compute demand will accelerate as AI agents become mainstream, adding: <b>"Countries around the world are recognizing AI as essential infrastructure — just like electricity and the internet."</b> Operating expenses jumped 44% YoY on headcount growth plus compute and engineering costs for new product development, with full-year OpEx growth projected in the mid-30s%.</p>
 </div>
 
 <div class="sb">

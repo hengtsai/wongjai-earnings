@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q2 Capital Return</div><div class="value">US$29.0B</div><div class="change up">Operating cash flow $24.0B</div></div>
 </div>
 
-> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Apple uses a 52/53-week fiscal calendar; FY25 Q2 ended March 29, 2025 (calendar Q1). Financial figures are from Apple's SEC Form 8-K press release filed May 1, 2025 (US GAAP, in $ millions); quarterly cash flow is derived from 1H minus Q1 (SEC XBRL). Management remarks are paraphrased from the press release without using an earnings call transcript. Share prices are from Yahoo Finance.
+> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Apple uses a 52/53-week fiscal calendar; FY25 Q2 ended March 29, 2025 (calendar Q1). Financial figures are from Apple's SEC Form 8-K press release filed May 1, 2025 (US GAAP, in $ millions); quarterly cash flow is derived from 1H minus Q1 (SEC XBRL). Management quotes are from the press release; no earnings call transcript was used. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -90,12 +90,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Record $26.6B Services Lifts Gross Margin</h3>
-<p>Services revenue hit an all-time record of $26.65B (+11.6% YoY), with gross margin rising from 74.6% to 75.7%. CEO Tim Cook highlighted <b>double-digit growth in Services</b>. Representing 28% of revenue yet 45% of gross profit, Services lifted overall gross margin to 47.1% despite a 0.7pp YoY dip in Products margin.</p>
+<p>Services revenue hit an all-time record of $26.65B (+11.6% YoY), with gross margin rising from 74.6% to 75.7%. CEO Tim Cook said: <b>"Today Apple is reporting strong quarterly results, including double-digit growth in Services."</b> Representing 28% of revenue yet 45% of gross profit, Services lifted overall gross margin to 47.1% despite a 0.7pp YoY dip in Products margin.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: iPhone Up Just 1.9%, 16e Newly Launched</h3>
-<p>iPhone revenue grew just 1.9% YoY to $46.84B, one of the softer hardware lines this quarter. Cook noted Apple was pleased <b>to welcome iPhone 16e to the lineup</b>; the lower-priced model launched in late February and contributed for only about a month. iPad rose 15.2% YoY and Mac 6.7% on Apple-silicon refreshes, while Wearables fell 4.9% YoY.</p>
+<p>iPhone revenue grew just 1.9% YoY to $46.84B, one of the softer hardware lines this quarter. Cook said: <b>"We were happy to welcome iPhone 16e to our lineup"</b>; the lower-priced model launched in late February and contributed for only about a month. iPad rose 15.2% YoY and Mac 6.7% on Apple-silicon refreshes, while Wearables fell 4.9% YoY.</p>
 </div>
 
 <div class="sb">
@@ -105,12 +105,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 4: Additional $100B Buyback Authorized, Dividend Up 4%</h3>
-<p>The board authorized up to $100B in additional share repurchases and raised the quarterly dividend by 4% to $0.26. CFO Kevan Parekh noted that <b>$24.0B in operating cash flow enabled $29.0B in capital returns to shareholders</b>. Quarterly buybacks of $25.9B exceeded FCF of $20.9B, continuing a pattern of returning more than quarterly cash generation.</p>
+<p>The board authorized up to $100B in additional share repurchases and raised the quarterly dividend by 4% to $0.26. CFO Kevan Parekh cited <b>"$24 billion in operating cash flow, allowing us to return $29 billion to shareholders."</b> Quarterly buybacks of $25.9B exceeded FCF of $20.9B, continuing a pattern of returning more than quarterly cash generation.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 5: EPS Up 8%, Share Reduction Adds 3 Points</h3>
-<p>Net income grew 4.8% YoY to $24.78B while EPS rose 7.8% YoY to a March-quarter record of $1.65, boosted by a 2.6% YoY decline in diluted shares. Operating income rose 6.1% YoY to $29.59B (31.0% margin). Parekh noted the active installed base <b>reached a new all-time high across all product categories and geographic segments</b>.</p>
+<p>Net income grew 4.8% YoY to $24.78B while EPS rose 7.8% YoY to a March-quarter record of $1.65, boosted by a 2.6% YoY decline in diluted shares. Operating income rose 6.1% YoY to $29.59B (31.0% margin). Parekh said: <b>"our installed base of active devices once again reached a new all-time high across all product categories and geographic segments."</b></p>
 </div>
 
 ---

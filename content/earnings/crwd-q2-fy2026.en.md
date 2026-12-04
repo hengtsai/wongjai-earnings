@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY26 EPS Guidance</div><div class="value">$3.60–$3.72</div><div class="change up">Prior $3.44–$3.56</div></div>
 </div>
 
-> 📌 **Basis of Presentation**: This is a historical quarter backfilled in 2026/11. Financial data are sourced from CrowdStrike's SEC Form 8-K earnings release filed 2025/8/27 (U.S. GAAP, in USD thousands); Q2 and prior full-year guidance come from the Q1 release on 2025/6/3. CrowdStrike's fiscal year ends January 31; FY26 Q2 ended 2025/7/31. Following the 4-for-1 stock split in July 2026, share prices and per-share figures here are on a pre-split basis (Yahoo split-adjusted price × 4). Management remarks from the press release are paraphrased here.
+> 📌 **Basis of Presentation**: This is a historical quarter backfilled in 2026/11. Financial data are sourced from CrowdStrike's SEC Form 8-K earnings release filed 2025/8/27 (U.S. GAAP, in USD thousands); Q2 and prior full-year guidance come from the Q1 release on 2025/6/3. CrowdStrike's fiscal year ends January 31; FY26 Q2 ended 2025/7/31. Following the 4-for-1 stock split in July 2026, share prices and per-share figures here are on a pre-split basis (Yahoo split-adjusted price × 4). Management quotes are from the press release.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -81,12 +81,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: ARR Re-Accelerates Ahead of Schedule</h3>
-<p>Q2 net new ARR hit a Q2 record of $221M, lifting ending ARR to $4.66B (+20% YoY). CEO Kurtz noted that <b>re-acceleration arrived one quarter ahead of prior expectations</b>, with over 1,000 Flex customers and more than 100 re-Flex expansions. Falcon Flex helps customers consolidate vendors and drives multi-module adoption (author inference).</p>
+<p>Q2 net new ARR hit a Q2 record of $221M, lifting ending ARR to $4.66B (+20% YoY). CEO Kurtz said: <b>"With reacceleration a quarter ahead of our expectations, CrowdStrike delivered an exceptional Q2,"</b> citing over 1,000 Flex customers and more than 100 re-flexes. Falcon Flex helps customers consolidate vendors and drives multi-module adoption (author inference).</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Outperformance Across All Guidance Metrics</h3>
-<p>Revenue of $1.17B (+21% YoY) beat the $1.145B–$1.152B guidance ceiling, Non-GAAP operating income of $255M topped $227M–$233M guidance, and Non-GAAP EPS of $0.93 exceeded $0.82–$0.84 guidance. The CFO stated that <b>CrowdStrike outperformed all guided metrics</b> and expressed growing confidence in continued net new ARR acceleration in 2H.</p>
+<p>Revenue of $1.17B (+21% YoY) beat the $1.145B–$1.152B guidance ceiling, Non-GAAP operating income of $255M topped $227M–$233M guidance, and Non-GAAP EPS of $0.93 exceeded $0.82–$0.84 guidance. The CFO said: <b>"We exceeded our expectations across all guided metrics in the second quarter,"</b> adding that momentum "further bolsters our conviction in continued net new ARR acceleration for the back half of fiscal year 2026."</p>
 </div>
 
 <div class="sb">

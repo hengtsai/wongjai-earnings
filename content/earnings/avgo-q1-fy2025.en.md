@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q2 AI Guide</div><div class="value">$4.4B</div><div class="change up">Rev. guide $14.9B</div></div>
 </div>
 
-> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Broadcom's fiscal year ends in early November, with FY25 Q1 ending 2025/2/2. Financial data come from Broadcom's SEC Form 8-K press release filed 2025/3/6 (U.S. GAAP, in $ millions). Management remarks are paraphrased from the press release without using earnings call transcripts. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Broadcom's fiscal year ends in early November, with FY25 Q1 ending 2025/2/2. Financial data come from Broadcom's SEC Form 8-K press release filed 2025/3/6 (U.S. GAAP, in $ millions). Management quotes are from the press release; no earnings call transcript was used. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -88,12 +88,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: AI Revenue Hits $4.1B, Up 77% YoY</h3>
-<p>CEO Hock Tan noted record Q1 revenue and adjusted EBITDA were driven by AI semiconductors and infrastructure software, with Q1 AI revenue surging 77% YoY to $4.1B<b></b>. AI accounted for ~27% of total revenue and half of semiconductor sales. Non-AI semiconductors were ~$4.1B, leaving total semiconductor growth at 11% and nearly all growth coming from AI.</p>
+<p>CEO Hock Tan noted record Q1 revenue and adjusted EBITDA were driven by AI semiconductors and infrastructure software, saying: <b>"Q1 AI revenue grew 77% year-over-year to $4.1 billion."</b> AI accounted for ~27% of total revenue and half of semiconductor sales. Non-AI semiconductors were ~$4.1B, leaving total semiconductor growth at 11% and nearly all growth coming from AI.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Q2 AI Guided to $4.4B on Hyperscaler Spend</h3>
-<p>Tan projected continued strength in AI semiconductor revenue to $4.4B in Q2<b></b> as hyperscale partners keep investing in AI XPUs and connectivity for AI data centers. Total Q2 revenue is guided at ~$14.9B (+19% YoY) with an ~66% adjusted EBITDA margin, implying ~7% QoQ AI growth.</p>
+<p>Tan said: <b>"We expect continued strength in AI semiconductor revenue of $4.4 billion in Q2, as hyperscale partners continue to invest in AI XPUs and connectivity solutions for AI data centers."</b> Total Q2 revenue is guided at ~$14.9B (+19% YoY) with an ~66% adjusted EBITDA margin, implying ~7% QoQ AI growth.</p>
 </div>
 
 <div class="sb">

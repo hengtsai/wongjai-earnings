@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY26 Revenue Guidance</div><div class="value">$10.5B</div><div class="change up">▲14% YoY</div></div>
 </div>
 
-> 📌 **Methodology note**: This historical quarter was backfilled in 2026/11. Palo Alto's fiscal year ends in July, so FY25 Q4 covers May–July 2025. Financial figures come from the SEC Form 8-K earnings release filed 2025/8/18 (US GAAP and company Non-GAAP, in $ millions) and Form 10-K filed 2025/8/29; Q4 guidance and prior full-year guidance come from the 2025/5/20 Q3 release. In this quarter's release, the NGS ARR definition was updated to cover all products, subscriptions, and support while excluding hardware and legacy attached subscriptions, support, and professional services, differing from the Q3 release wording. The earnings release omitted a cash flow statement, so quarterly cash flows and CyberArk transaction details come from the 8/29 Form 10-K (10 days after earnings). Management remarks are paraphrased from the press release. Share prices are from Yahoo Finance.
+> 📌 **Methodology note**: This historical quarter was backfilled in 2026/11. Palo Alto's fiscal year ends in July, so FY25 Q4 covers May–July 2025. Financial figures come from the SEC Form 8-K earnings release filed 2025/8/18 (US GAAP and company Non-GAAP, in $ millions) and Form 10-K filed 2025/8/29; Q4 guidance and prior full-year guidance come from the 2025/5/20 Q3 release. In this quarter's release, the NGS ARR definition was updated to cover all products, subscriptions, and support while excluding hardware and legacy attached subscriptions, support, and professional services, differing from the Q3 release wording. The earnings release omitted a cash flow statement, so quarterly cash flows and CyberArk transaction details come from the 8/29 Form 10-K (10 days after earnings). Management quotes are from the press release. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -84,17 +84,17 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Above Guidance Across the Board, RPO Accelerating</h3>
-<p>Q4 revenue of $2.54B (+16% YoY), NGS ARR of $5.6B, RPO of $15.8B, and Non-GAAP EPS of $0.95 all topped the high end of guidance. RPO growth accelerated to 24% YoY from 19% in Q3. CEO Nikesh Arora noted that the company closed FY25 with <b>accelerating RPO momentum</b> and crossed a $10B annualized revenue run rate.</p>
+<p>Q4 revenue of $2.54B (+16% YoY), NGS ARR of $5.6B, RPO of $15.8B, and Non-GAAP EPS of $0.95 all topped the high end of guidance. RPO growth accelerated to 24% YoY from 19% in Q3. CEO Nikesh Arora said: <b>"We exited fiscal year 2025 with an acceleration in RPO, and surpassed the $10 billion revenue run-rate milestone."</b></p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Platformization Drives Consolidation Demand</h3>
-<p>Arora remarked that <b>customers recognize fragmented defenses do not constitute real defense</b>, choosing Palo Alto because its platforms operate in concert to deliver near real-time outcomes and efficiency. NGS ARR rose 32% YoY, subscription and support revenue reached $1.96B (+15% YoY), and product revenue was $570M (+19% YoY, our estimate).</p>
+<p>Arora said the quarter <b>"reflects a fundamental market shift in which customers understand that a fragmented defense is no defense at all against modern threats,"</b> and that customers choose Palo Alto because its platforms are designed to work in concert to deliver near real-time outcomes and efficiency. NGS ARR rose 32% YoY, subscription and support revenue reached $1.96B (+15% YoY), and product revenue was $570M (+19% YoY, our estimate).</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 3: Non-GAAP Operating Margin Tops 30%</h3>
-<p>Q4 Non-GAAP operating income was ~$770M for a 30.3% margin, bringing full-year margin to 28.8%, above the 28.2–28.5% guidance (our estimate). CFO Dipak Golechha noted this marks the company's fifth consecutive year as a <b>Rule-of-50</b> company. GAAP net income fell 29% YoY to $254M due to a one-time deferred tax adjustment from the new tax legislation.</p>
+<p>Q4 Non-GAAP operating income was ~$770M for a 30.3% margin, bringing full-year margin to 28.8%, above the 28.2–28.5% guidance (our estimate). CFO Dipak Golechha said the results made the company <b>"a 'Rule-of-50' company for the fifth consecutive year."</b> GAAP net income fell 29% YoY to $254M due to a one-time deferred tax adjustment from the new tax legislation.</p>
 </div>
 
 <div class="sb">

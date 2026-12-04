@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q1 Revenue Guide</div><div class="value">$43.0B</div><div class="change up">Midpoint +9% QoQ</div></div>
 </div>
 
-> 📌 **Basis of figures**: Refreshed to v3.0 format in 2026/11 (formerly "FY2025 Deep Dive RAG-Assisted"), rewritten as a FY25 Q4 and full-year analysis with figures re-verified against NVIDIA's SEC Form 8-K press release and CFO Commentary filed 2025/2/26 (U.S. GAAP, in $ millions); unverified claims from the earlier version such as an imminent Rubin handoff were removed. FY25 ended 2025/1/26, and per-share figures reflect the June 2024 10-for-1 stock split. Management remarks are paraphrased from the press release. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: Refreshed to v3.0 format in 2026/11 (formerly "FY2025 Deep Dive RAG-Assisted"), rewritten as a FY25 Q4 and full-year analysis with figures re-verified against NVIDIA's SEC Form 8-K press release and CFO Commentary filed 2025/2/26 (U.S. GAAP, in $ millions); unverified claims from the earlier version such as an imminent Rubin handoff were removed. FY25 ended 2025/1/26, and per-share figures reflect the June 2024 10-for-1 stock split. Management quotes are from the press release and CFO Commentary. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -88,12 +88,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Blackwell Hits $11B in Q4, Fastest Ramp Ever</h3>
-<p>CFO Commentary noted $11.0B of Blackwell revenue delivered in Q4 marked the fastest product ramp in company history<b></b>, led by large cloud service providers representing ~50% of data center revenue. CEO Jensen Huang added NVIDIA had successfully ramped large-scale production of Blackwell AI supercomputers, reaching billions of dollars in first-quarter sales<b></b>.</p>
+<p>CFO Commentary said NVIDIA delivered $11.0B of Blackwell revenue in Q4, <b>"the fastest product ramp in our company's history,"</b> led by large cloud service providers representing ~50% of data center revenue. CEO Jensen Huang added: <b>"We've successfully ramped up the massive-scale production of Blackwell AI supercomputers, achieving billions of dollars in sales in its first quarter."</b></p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Reasoning AI Introduces a New Scaling Law</h3>
-<p>Huang noted demand for Blackwell is extraordinary as reasoning AI adds another scaling law—more compute for training makes models smarter, and more compute for long thinking makes answers smarter<b></b>—while predicting agentic AI and physical AI will drive the next wave. Data center compute revenue reached $32.6B, up 116% YoY.</p>
+<p>Huang said: <b>"Demand for Blackwell is amazing as reasoning AI adds another scaling law — increasing compute for training makes models smarter and increasing compute for long thinking makes the answer smarter,"</b> while predicting agentic AI and physical AI will drive the next wave. Data center compute revenue reached $32.6B, up 116% YoY.</p>
 </div>
 
 <div class="sb">

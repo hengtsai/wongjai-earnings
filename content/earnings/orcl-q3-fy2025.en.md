@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Quarterly Dividend</div><div class="value">$0.50</div><div class="change up">▲25%</div></div>
 </div>
 
-> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Financial data come from Oracle's SEC Form 8-K press release filed 2025/3/10 (Exhibit 99.1, U.S. GAAP, in $ millions). Oracle's fiscal year ends May 31, with FY25 Q3 ending 2025/2/28. Cloud, IaaS, SaaS, and ERP revenues are reported only in rounded $ billions in the press release without $ million breakdowns. The release provided no quarterly guidance; outlook items reflect CEO remarks. Management remarks are paraphrased from the press release. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Financial data come from Oracle's SEC Form 8-K press release filed 2025/3/10 (Exhibit 99.1, U.S. GAAP, in $ millions). Oracle's fiscal year ends May 31, with FY25 Q3 ending 2025/2/28. Cloud, IaaS, SaaS, and ERP revenues are reported only in rounded $ billions in the press release without $ million breakdowns. The release provided no quarterly guidance; outlook items reflect CEO remarks. Management quotes are from the press release. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -86,7 +86,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Over $48B Signed in Q3, RPO Hits $130B</h3>
-<p>CEO Safra Catz noted Oracle signed over $48B in sales contracts during Q3<b></b>, lifting RPO 63% YoY (constant currency) above $130B. She said Oracle has signed cloud agreements with tech leaders including OpenAI, xAI, Meta, NVIDIA, and AMD, and expects to sign its first Stargate contract.</p>
+<p>CEO Safra Catz said: <b>"Oracle signed sales contracts for more than $48 billion in Q3,"</b> lifting RPO 63% YoY (constant currency) above $130B. She said Oracle has signed cloud agreements with tech leaders including OpenAI, xAI, Meta, NVIDIA, and AMD, and expects to sign its first Stargate contract.</p>
 </div>
 
 <div class="sb">

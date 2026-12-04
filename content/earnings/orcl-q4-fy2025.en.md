@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY26 Cloud Growth</div><div class="value">>40%</div><div class="change up">FY25 was 24%</div></div>
 </div>
 
-> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Financial figures are sourced from Oracle's SEC Form 8-K press release (Exhibit 99.1, filed Jun 11, 2025, US GAAP, in $ millions). Oracle's fiscal year ends in May, with FY25 Q4 ending May 31, 2025. Total cloud, IaaS, SaaS, and ERP revenues are reported only in rounded $100M increments in the release. The release provides no quarterly guidance table; outlook relies on CEO and Chairman commentary. Management remarks are paraphrased from the press release. Share prices are from Yahoo Finance.
+> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Financial figures are sourced from Oracle's SEC Form 8-K press release (Exhibit 99.1, filed Jun 11, 2025, US GAAP, in $ millions). Oracle's fiscal year ends in May, with FY25 Q4 ending May 31, 2025. Total cloud, IaaS, SaaS, and ERP revenues are reported only in rounded $100M increments in the release. The release provides no quarterly guidance table; outlook relies on CEO and Chairman commentary. Management quotes are from the press release. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -85,12 +85,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: CEO Signals Sharp FY26 Growth Acceleration</h3>
-<p>CEO Safra Catz noted that <b>FY25 was a very good year and expressed confidence that FY26 will be even better as revenue growth rates accelerate dramatically</b>. She projected total cloud (applications plus infrastructure) growth accelerating from 24% in FY25 to over 40% in FY26, cloud infrastructure from 50% to over 70%, and RPO potentially growing over 100% in FY26.</p>
+<p>CEO Safra Catz said: <b>"FY25 was a very good year—but we believe FY26 will be even better as our revenue growth rates will be dramatically higher."</b> She projected total cloud (applications plus infrastructure) growth accelerating from 24% in FY25 to over 40% in FY26, cloud infrastructure from 50% to over 70%, and RPO potentially growing over 100% in FY26.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: OCI Surges 52% YoY</h3>
-<p>Cloud infrastructure revenue rose 52% YoY to ~$3.0B and total cloud climbed 27% YoY to ~$6.7B, accelerating from 49% and 23% in Q3. Chairman Larry Ellison noted OCI consumption revenue grew 62% in Q4 and Cloud@Customer jumped 104% YoY, adding that <b>OCI revenue growth rates and demand are skyrocketing</b>.</p>
+<p>Cloud infrastructure revenue rose 52% YoY to ~$3.0B and total cloud climbed 27% YoY to ~$6.7B, accelerating from 49% and 23% in Q3. Chairman Larry Ellison noted OCI consumption revenue grew 62% in Q4 and Cloud@Customer jumped 104% YoY, adding: <b>"OCI revenue growth rates are skyrocketing—so is demand."</b></p>
 </div>
 
 <div class="sb">

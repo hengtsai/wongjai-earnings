@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q4 Revenue Guide</div><div class="value">$10.3–11.1B</div><div class="change">Midpoint $10.7B</div></div>
 </div>
 
-> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Financial data come from Qualcomm's SEC Form 8-K press release and Form 10-Q filed 2025/7/30 (U.S. GAAP, in $ millions); Q3 guidance comes from the FY25 Q2 release on 2025/4/30. Qualcomm's fiscal year ends in late September; FY25 Q3 ended 2025/6/29. Non-GAAP excludes QSI strategic investments, stock-based compensation, and acquisition-related items. Management remarks are paraphrased from the press release. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Financial data come from Qualcomm's SEC Form 8-K press release and Form 10-Q filed 2025/7/30 (U.S. GAAP, in $ millions); Q3 guidance comes from the FY25 Q2 release on 2025/4/30. Qualcomm's fiscal year ends in late September; FY25 Q3 ended 2025/6/29. Non-GAAP excludes QSI strategic investments, stock-based compensation, and acquisition-related items. Management quotes are from the press release. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -92,7 +92,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 2: Record Automotive and +24% YoY IoT</h3>
-<p>CEO Cristiano Amon noted that <b>another quarter of strong QCT Automotive and IoT revenue growth further validated the company's diversification strategy</b>. Automotive hit a quarterly record of $980M (+21% YoY) and IoT grew 24% YoY to $1.68B, rising 23% combined; non-handset segments now account for ~30% of QCT (our calculation).</p>
+<p>CEO Cristiano Amon said: <b>"Another quarter of strong growth in QCT Automotive and IoT revenues further validates our diversification strategy."</b> Automotive hit a quarterly record of $980M (+21% YoY) and IoT grew 24% YoY to $1.68B, rising 23% combined; non-handset segments now account for ~30% of QCT (our calculation).</p>
 </div>
 
 <div class="sb">

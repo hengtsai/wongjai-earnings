@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q3 Revenue Guide</div><div class="value">$54.0B</div><div class="change up">Midpoint +16% QoQ</div></div>
 </div>
 
-> 📌 **Basis of Presentation**: This is a historical quarter backfilled in 2026/11. NVIDIA's fiscal year runs roughly February through January; FY26 Q2 ended 2025/7/27. Financial data are sourced from NVIDIA's SEC Form 8-K earnings release and CFO Commentary filed 2025/8/27 (U.S. GAAP, in USD millions); management remarks from the release and CFO Commentary are paraphrased here without using an earnings call transcript. Share prices are from Yahoo Finance.
+> 📌 **Basis of Presentation**: This is a historical quarter backfilled in 2026/11. NVIDIA's fiscal year runs roughly February through January; FY26 Q2 ended 2025/7/27. Financial data are sourced from NVIDIA's SEC Form 8-K earnings release and CFO Commentary filed 2025/8/27 (U.S. GAAP, in USD millions); management quotes are from the release and CFO Commentary; no earnings call transcript was used. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -89,12 +89,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Blackwell Up 17% QoQ as Ultra Ramps at Full Speed</h3>
-<p>Data Center revenue reached $41.1B (+56% YoY), with Blackwell Data Center revenue up 17% QoQ. CEO Jensen Huang stated that <b>Blackwell Ultra is ramping at full speed with extraordinary demand</b>, noting that reasoning AI models are driving surging compute needs for both training and inference and calling <b>Blackwell the core platform of the AI race</b>. The CFO noted large cloud providers accounted for roughly half of Data Center revenue.</p>
+<p>Data Center revenue reached $41.1B (+56% YoY), with Blackwell Data Center revenue up 17% QoQ. CEO Jensen Huang said: <b>"production of Blackwell Ultra is ramping at full speed, and demand is extraordinary,"</b> noting that reasoning AI models are driving orders-of-magnitude increases in training and inference performance, and added: <b>"The AI race is on, and Blackwell is the platform at its center."</b> The CFO noted large cloud providers accounted for roughly half of Data Center revenue.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: China H20 Drops to Zero, Pulling Compute Down 1% QoQ</h3>
-<p>Following April's U.S. export licensing requirement on H20 shipments to China, Q2 H20 revenue to China-based customers was zero. The $4.0B QoQ drop in H20 sales pulled Data Center compute down 1% QoQ to $33.8B, with only ~$650M of H20 sold to non-China customers alongside a $180M inventory reserve release. Management noted its $54.0B Q3 revenue guidance <b>assumes no H20 shipments to China</b>.</p>
+<p>Following April's U.S. export licensing requirement on H20 shipments to China, Q2 H20 revenue to China-based customers was zero. The $4.0B QoQ drop in H20 sales pulled Data Center compute down 1% QoQ to $33.8B, with only ~$650M of H20 sold to non-China customers alongside a $180M inventory reserve release. For its $54.0B Q3 revenue guidance, the company said: <b>"We have not assumed any H20 shipments to China in our outlook"</b>.</p>
 </div>
 
 <div class="sb">

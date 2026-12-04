@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q3 Free Cash Flow</div><div class="value">$24.4B</div><div class="change up">$21.1B buybacks</div></div>
 </div>
 
-> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Apple uses a 52/53-week fiscal calendar; FY25 Q3 ended 2025/6/28 (roughly calendar Q2). Financial data come from Apple's SEC Form 8-K press release filed 2025/7/31 (U.S. GAAP, in $ millions); quarterly cash flows are derived by subtracting 1H from 9M figures (SEC XBRL). Management remarks are paraphrased from the press release without using earnings call transcripts. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Apple uses a 52/53-week fiscal calendar; FY25 Q3 ended 2025/6/28 (roughly calendar Q2). Financial data come from Apple's SEC Form 8-K press release filed 2025/7/31 (U.S. GAAP, in $ millions); quarterly cash flows are derived by subtracting 1H from 9M figures (SEC XBRL). Management quotes are from the press release; no earnings call transcript was used. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -90,7 +90,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Record June-Quarter Revenue with Growth Across All Regions</h3>
-<p>Revenue grew 9.6% YoY to $94.0B, setting June-quarter records for revenue, iPhone, and EPS. CEO Tim Cook noted the quarter featured <b>double-digit growth in iPhone, Mac, and Services alongside growth in every geographic segment worldwide</b>. All five regions grew, led by Rest of Asia Pacific (+20% YoY) and Japan (+13%), while Greater China returned to +4.4% growth.</p>
+<p>Revenue grew 9.6% YoY to $94.0B, setting June-quarter records for revenue, iPhone, and EPS. CEO Tim Cook said the quarter delivered a June quarter revenue record <b>"with double-digit growth in iPhone, Mac and Services and growth around the world, in every geographic segment."</b> All five regions grew, led by Rest of Asia Pacific (+20% YoY) and Japan (+13%), while Greater China returned to +4.4% growth.</p>
 </div>
 
 <div class="sb">
@@ -100,7 +100,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 3: Services Hits Record $27.4B at 75.6% Margin</h3>
-<p>Services revenue climbed 13.3% YoY to an all-time record of $27.42B, with gross margin rising from 74.0% to 75.6%. CFO Kevan Parekh noted that the installed base of active devices <b>reached new all-time highs across all product categories and geographic segments</b>, supporting continued Services expansion. Services accounted for 29% of revenue, while its $20.7B gross profit represented 47% of company gross profit.</p>
+<p>Services revenue climbed 13.3% YoY to an all-time record of $27.42B, with gross margin rising from 74.0% to 75.6%. CFO Kevan Parekh said: <b>"Our installed base of active devices also reached a new all-time high across all product categories and geographic segments,"</b> supporting continued Services expansion. Services accounted for 29% of revenue, while its $20.7B gross profit represented 47% of company gross profit.</p>
 </div>
 
 <div class="sb">

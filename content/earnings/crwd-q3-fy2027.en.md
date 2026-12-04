@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Purchase Commitments</div><div class="value">$7.10B</div><div class="change wn">▲71% QoQ</div></div>
 </div>
 
-> 📌 **Basis of Presentation**: Financial data are sourced from CrowdStrike's SEC Form 8-K earnings release and Form 10-Q filed on 2026/11/23 (U.S. GAAP and company Non-GAAP); Q3 and prior full-year guidance come from the Q2 earnings release on 2026/8/26, with net new ARR guidance from a third-party transcript of the August call. The fiscal year ends January 31; FY27 Q3 covers August–October 2026. All per-share figures reflect the 4-for-1 stock split, and prior-year figures reflect the company's revised stock-based compensation presentation. Management remarks from the press release and the call transcript filed on Form 425 are paraphrased here. Share prices are from Yahoo Finance.
+> 📌 **Basis of Presentation**: Financial data are sourced from CrowdStrike's SEC Form 8-K earnings release and Form 10-Q filed on 2026/11/23 (U.S. GAAP and company Non-GAAP); Q3 and prior full-year guidance come from the Q2 earnings release on 2026/8/26, with net new ARR guidance from a third-party transcript of the August call. The fiscal year ends January 31; FY27 Q3 covers August–October 2026. All per-share figures reflect the 4-for-1 stock split, and prior-year figures reflect the company's revised stock-based compensation presentation. Management quotes are from the press release and the call transcript filed on Form 425. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -89,27 +89,27 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Net New ARR Hits $419M, Second Straight Record Quarter</h3>
-<p>Net new ARR rose 58% YoY, up from 51% in Q2, lifting ending ARR to $6.26B (+27% YoY) for a fifth straight quarter of acceleration. CEO George Kurtz called Q3 <b>CrowdStrike's best quarter in company history</b>, while CFO Burt Podbere noted momentum spanned customer sizes, geographies, and products with a record pipeline entering Q4.</p>
+<p>Net new ARR rose 58% YoY, up from 51% in Q2, lifting ending ARR to $6.26B (+27% YoY) for a fifth straight quarter of acceleration. CEO George Kurtz said: <b>"Q3 was the best quarter in CrowdStrike's history,"</b> while CFO Burt Podbere noted momentum spanned customer sizes, geographies, and products with a record pipeline entering Q4.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Flex Customers Top 4,000 With Strong Re-Flex Expansion</h3>
-<p>Flex customer ARR exceeded $2.79B, up 100% YoY. Nearly 900 customers—over 20% of the Flex base—have already re-Flexed after exhausting initial pools, with the first expansion occurring an average of 8 months after signing; customers who re-Flexed twice or more held ending ARR 64% above their initial commitment on average. Kurtz noted that <b>Flex drives larger initial deals, bigger expansions, more modules per customer, and faster time to value</b>.</p>
+<p>Flex customer ARR exceeded $2.79B, up 100% YoY. Nearly 900 customers—over 20% of the Flex base—have already re-Flexed after exhausting initial pools, with the first expansion occurring an average of 8 months after signing; customers who re-Flexed twice or more held ending ARR 64% above their initial commitment on average. Kurtz said: <b>"Flex delivers larger lands, larger expansions, more products per customer, and faster time to value."</b></p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 3: AI Agent Security Emerges as a New Product Line</h3>
-<p>Falcon Guardian ending ARR more than doubled QoQ and crossed $100M post-quarter, with Kurtz calling it <b>the fastest-growing product CrowdStrike has ever shipped</b>. He argued security has shifted <b>from a brake to an accelerator</b> because enterprises must verify AI agent safety before deploying them. Still, $100M represents under 2% of total ARR, so current growth remains driven primarily by Flex and existing modules (author view).</p>
+<p>Falcon Guardian ending ARR more than doubled QoQ and crossed $100M post-quarter, with Kurtz saying: <b>"Guardian is the fastest growing product we've ever shipped."</b> He also said <b>"Security has gone from the brakes to the gas"</b> because enterprises must verify AI agent safety before deploying them. Still, $100M represents under 2% of total ARR, so current growth remains driven primarily by Flex and existing modules (author view).</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 4: $43.9B Zscaler Acquisition Relies on Synergies for Growth Accretion</h3>
-<p>Each Zscaler share converts into 1.135 CrowdStrike shares, leaving CrowdStrike holders with 84.1% of the combined company. Pressed by analysts on how a slower-growing Zscaler would lift growth, Podbere responded that <b>it wouldn't take much revenue synergy to hit the target growth rate</b>; management stated the deal is immediately accretive to FCF per share before synergies, whereas revenue growth and operating margin require synergies to turn accretive.</p>
+<p>Each Zscaler share converts into 1.135 CrowdStrike shares, leaving CrowdStrike holders with 84.1% of the combined company. Pressed by analysts on how a slower-growing Zscaler would lift growth, Podbere responded: <b>"you're not going to need a lot of revenue synergies to get to that growth rate"</b>; management stated the deal is immediately accretive to FCF per share before synergies, whereas revenue growth and operating margin require synergies to turn accretive.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 5: Full-Year Net New ARR Growth Guidance Raised to 45%</h3>
-<p>The midpoint was raised by 1,060 bps from 34% to 45%, implying ~$1.461B in full-year net new ARR. Podbere noted the outlook <b>targets a third consecutive record quarter of net new ARR while remaining prudent</b>, and excluding Zscaler, FY28 net new ARR is still projected to grow at least 20%.</p>
+<p>The midpoint was raised by 1,060 bps from 34% to 45%, implying ~$1.461B in full-year net new ARR. Podbere said the outlook includes <b>"guiding to a third consecutive quarter of all-time record net new ARR while maintaining a prudent approach,"</b> and excluding Zscaler, FY28 net new ARR is still projected to grow at least 20%.</p>
 </div>
 
 ---

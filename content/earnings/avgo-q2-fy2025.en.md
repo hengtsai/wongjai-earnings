@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q3 AI Guide</div><div class="value">US$5.1B</div><div class="change up">10th straight qtr growth</div></div>
 </div>
 
-> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Broadcom's fiscal year ends in early November, with FY25 Q2 ending May 4, 2025. Financial figures are sourced from Broadcom's SEC Form 8-K press release filed Jun 5, 2025 (US GAAP, in $ millions). Management remarks are paraphrased from the press release without using earnings call transcripts. Share prices are from Yahoo Finance.
+> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Broadcom's fiscal year ends in early November, with FY25 Q2 ending May 4, 2025. Financial figures are sourced from Broadcom's SEC Form 8-K press release filed Jun 5, 2025 (US GAAP, in $ millions). Management quotes are from the press release; no earnings call transcript was used. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -89,22 +89,22 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: AI Tops $4.4B on Strong AI Networking Demand</h3>
-<p>CEO Hock Tan stated that record Q2 revenue was driven by AI semiconductors and VMware momentum, with <b>Q2 AI revenue rising 46% YoY to over $4.4B on strong AI networking demand</b>. AI revenue met Q1's $4.4B guidance (~29% of revenue). Overall semiconductors grew 17% YoY—slower than AI—showing non-AI chips remain sluggish.</p>
+<p>CEO Hock Tan stated that record Q2 revenue was driven by AI semiconductors and VMware momentum, saying: <b>"Q2 AI revenue grew 46% year-over-year to over $4.4 billion driven by robust demand for AI networking."</b> AI revenue met Q1's $4.4B guidance (~29% of revenue). Overall semiconductors grew 17% YoY—slower than AI—showing non-AI chips remain sluggish.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Q3 AI Projected to Accelerate to $5.1B</h3>
-<p>Hock Tan projected that <b>Q3 AI semiconductor revenue will accelerate to $5.1B, marking 10 consecutive quarters of growth</b> as hyperscale partners continue investing. Total Q3 revenue is guided to $15.8B (+21% YoY) with an adjusted EBITDA margin of at least 66%, implying ~16% QoQ AI growth (our calculation).</p>
+<p>Hock Tan said: <b>"We expect growth in AI semiconductor revenue to accelerate to $5.1 billion in Q3, delivering ten consecutive quarters of growth, as our hyperscale partners continue to invest."</b> Total Q3 revenue is guided to $15.8B (+21% YoY) with an adjusted EBITDA margin of at least 66%, implying ~16% QoQ AI growth (our calculation).</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 3: Operating Margin Jumps to 39%</h3>
-<p>GAAP operating income surged 97% YoY to $5.83B, lifting operating margin from 23.7% to 38.8% as SG&A fell 15% YoY, intangibles amortization dropped from $830M to $510M, and restructuring shrank sharply. CFO Kirsten Spears noted adjusted EBITDA rose 35% YoY to $10.0B, <b>reflecting the strength of the business model</b>.</p>
+<p>GAAP operating income surged 97% YoY to $5.83B, lifting operating margin from 23.7% to 38.8% as SG&A fell 15% YoY, intangibles amortization dropped from $830M to $510M, and restructuring shrank sharply. CFO Kirsten Spears noted adjusted EBITDA rose 35% YoY to $10.0B, <b>"reflecting our strong business model"</b>.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 4: $7.0B Returned to Shareholders, $4.2B in Buybacks</h3>
-<p>Spears noted record free cash flow of $6.4B (+44% YoY), fulfilling commitments to return excess cash as <b>Broadcom returned $7.0B in Q2 via $2.8B in cash dividends and $4.2B in share buybacks</b>, retiring 25.3M shares. Returns slightly exceeded FCF, nudging short-term debt to $5.5B.</p>
+<p>Spears noted record free cash flow of $6.4B (+44% YoY), fulfilling commitments to return excess cash as <b>"we returned $7.0 billion to shareholders in the second quarter through $2.8 billion of cash dividends and $4.2 billion of stock repurchases"</b>, retiring 25.3M shares. Returns slightly exceeded FCF, nudging short-term debt to $5.5B.</p>
 </div>
 
 <div class="sb">

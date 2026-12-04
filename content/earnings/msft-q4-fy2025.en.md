@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY25 Revenue</div><div class="value">$281.7B</div><div class="change up">▲15% YoY</div></div>
 </div>
 
-> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Financial data come from Microsoft's SEC Form 8-K press release filed 2025/7/30; quarterly income and cash flows are derived by subtracting 9M Q3 10-Q figures from full-year FY25 10-K figures (SEC XBRL, U.S. GAAP, in $ millions), using the legacy three-segment structure. Call remarks and guidance are paraphrased from transcripts on Microsoft's Investor Relations website. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Financial data come from Microsoft's SEC Form 8-K press release filed 2025/7/30; quarterly income and cash flows are derived by subtracting 9M Q3 10-Q figures from full-year FY25 10-K figures (SEC XBRL, U.S. GAAP, in $ millions), using the legacy three-segment structure. Call quotes and guidance are from the transcript on Microsoft's Investor Relations website. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -71,12 +71,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Azure Up 39% Well Ahead of Estimates, Tops $75B for FY25</h3>
-<p>Azure grew 39% YoY, which CFO Amy Hood noted was <b>significantly ahead of expectations</b>, driven by acceleration in core infrastructure among its largest customers while Azure AI services performed roughly in line; she added that <b>demand continued to outpace supply even as more data center capacity came online during the quarter</b>. CEO Satya Nadella highlighted that full-year Azure revenue surpassed $75B (+34% YoY) and Microsoft Cloud topped $168B.</p>
+<p>Azure grew 39% YoY, which CFO Amy Hood said was <b>"significantly ahead of expectations"</b>, driven by acceleration in core infrastructure among its largest customers while Azure AI services performed roughly in line; she added: <b>"while we brought additional datacenter capacity online this quarter, demand remains higher than supply."</b> CEO Satya Nadella highlighted that full-year Azure revenue surpassed $75B (+34% YoY) and Microsoft Cloud topped $168B.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Bookings Top $100B for the First Time, RPO Hits $368B</h3>
-<p>Hood noted commercial bookings <b>surpassed $100B for the first time</b> (+37% YoY), driven by renewals and growth in $10M+ and $100M+ Azure and M365 commitments. Commercial RPO rose 37% YoY to $368B, with ~35% expected to be recognized within 12 months, and annuity mix reached 98%. Bookings include large long-term Azure deals that create quarterly lumpiness.</p>
+<p>Hood said: <b>"For the first time, commercial bookings were over $100 billion"</b> (+37% YoY), driven by renewals and growth in $10M+ and $100M+ Azure and M365 commitments. Commercial RPO rose 37% YoY to $368B, with ~35% expected to be recognized within 12 months, and annuity mix reached 98%. Bookings include large long-term Azure deals that create quarterly lumpiness.</p>
 </div>
 
 <div class="sb">

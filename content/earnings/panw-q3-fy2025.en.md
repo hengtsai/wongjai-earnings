@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY25 EPS Guide</div><div class="value">US$3.26–3.28</div><div class="change up">Raised</div></div>
 </div>
 
-> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Palo Alto's fiscal year ends in July, making FY25 Q3 Feb–Apr 2025. Financial figures are sourced from the SEC Form 8-K release filed May 20, 2025 (US GAAP and company Non-GAAP, in $ millions) and Form 10-Q filed May 21, 2025; Q3 and original full-year guidance are from the Feb 13, 2025 Q2 release. Per-share figures reflect the Dec 2024 2-for-1 stock split. NGS ARR (Next-Generation Security ARR) follows company definitions. Management remarks are paraphrased from the press release. Share prices are from Yahoo Finance.
+> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Palo Alto's fiscal year ends in July, making FY25 Q3 Feb–Apr 2025. Financial figures are sourced from the SEC Form 8-K release filed May 20, 2025 (US GAAP and company Non-GAAP, in $ millions) and Form 10-Q filed May 21, 2025; Q3 and original full-year guidance are from the Feb 13, 2025 Q2 release. Per-share figures reflect the Dec 2024 2-for-1 stock split. NGS ARR (Next-Generation Security ARR) follows company definitions. Management quotes are from the press release. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -83,7 +83,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: NGS ARR Tops $5.0B</h3>
-<p>Chairman & CEO Nikesh Arora noted that <b>in Q3 Palo Alto continued executing on its platformization strategy, crossing the $5B milestone in Next-Generation Security ARR</b>. NGS ARR jumped 34% YoY to $5.1B (above guidance), while RPO grew 19% YoY to $13.5B (at the guidance floor). Arora highlighted the company's scale and platform breadth as making it a top choice for security consolidation.</p>
+<p>Chairman & CEO Nikesh Arora said: <b>"In Q3, we continued to make progress on our platformization strategy and achieved an important milestone in crossing $5 billion in Next-Gen Security ARR."</b> NGS ARR jumped 34% YoY to $5.1B (above guidance), while RPO grew 19% YoY to $13.5B (at the guidance floor). Arora highlighted the company's scale and platform breadth as making it a top choice for security consolidation.</p>
 </div>
 
 <div class="sb">

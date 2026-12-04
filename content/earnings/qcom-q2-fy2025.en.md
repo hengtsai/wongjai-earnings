@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q3 Revenue Guide</div><div class="value">US$9.9–10.7B</div><div class="change dn">Midpoint -~5% QoQ</div></div>
 </div>
 
-> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Financial figures are from Qualcomm's SEC Form 8-K press release filed April 30, 2025 (US GAAP, in $ millions); Q2 guidance is from the FY25 Q1 release on Feb 5, 2025. Qualcomm's fiscal year ends in September; FY25 Q2 ended March 30, 2025. GAAP revenue includes $143M from a licensing dispute settlement, which Non-GAAP revenue ($10.84B) excludes; Q2 revenue guidance was stated on a Non-GAAP basis. Quarterly cash flow is derived from 6M minus Q1. Management remarks are paraphrased from the press release. Share prices are from Yahoo Finance.
+> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Financial figures are from Qualcomm's SEC Form 8-K press release filed April 30, 2025 (US GAAP, in $ millions); Q2 guidance is from the FY25 Q1 release on Feb 5, 2025. Qualcomm's fiscal year ends in September; FY25 Q2 ended March 30, 2025. GAAP revenue includes $143M from a licensing dispute settlement, which Non-GAAP revenue ($10.84B) excludes; Q2 revenue guidance was stated on a Non-GAAP basis. Quarterly cash flow is derived from 6M minus Q1. Management quotes are from the press release. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -101,7 +101,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 4: Tariff and Macro Uncertainty</h3>
-<p>CEO Cristiano Amon noted that <b>in navigating the current macroeconomic and trade environment, Qualcomm remains focused on controllable factors</b> including its technology roadmap, product portfolio, customer relationships, and operational efficiency, with diversification as a top priority. Q2 operating cash flow fell 28% YoY to $2.55B as 1H cash taxes exceeded accrued tax expense.</p>
+<p>CEO Cristiano Amon said: <b>"As we navigate the current macroeconomic and trade environment, we remain focused on the critical factors we can control – our leading technology roadmap, best-in-class product portfolio, strong customer relationships and operational efficiencies,"</b> with executing the diversification strategy as a top priority. Q2 operating cash flow fell 28% YoY to $2.55B as 1H cash taxes exceeded accrued tax expense.</p>
 </div>
 
 <div class="sb">

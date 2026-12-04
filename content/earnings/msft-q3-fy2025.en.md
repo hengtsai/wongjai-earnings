@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Operating Expenses</div><div class="value">US$16.1B</div><div class="change up">Only ▲2.4%</div></div>
 </div>
 
-> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Financial figures are from Microsoft's SEC Form 8-K press release and FY25 Q3 Form 10-Q filed April 30, 2025 (SEC XBRL, US GAAP, in $ millions), using the three reporting segments then in effect (prior-year figures recast per the release). Earnings call remarks and guidance are paraphrased from transcripts published on Microsoft's Investor Relations website. Share prices are from Yahoo Finance.
+> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Financial figures are from Microsoft's SEC Form 8-K press release and FY25 Q3 Form 10-Q filed April 30, 2025 (SEC XBRL, US GAAP, in $ millions), using the three reporting segments then in effect (prior-year figures recast per the release). Earnings call quotes and guidance are from the transcript published on Microsoft's Investor Relations website. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -71,17 +71,17 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: Azure Up 33% as AI Services Contribute 16 Points</h3>
-<p>Azure grew 33% YoY (+35% constant currency), with CFO Amy Hood noting <b>16 percentage points came from AI services</b> as AI capacity came online faster than expected alongside accelerating enterprise non-AI demand. Still, she cautioned that faster-than-expected AI demand growth means <b>Microsoft expects to remain AI capacity constrained beyond June</b>. Q4 Azure guidance is 34%–35% (CC).</p>
+<p>Azure grew 33% YoY (+35% constant currency), with CFO Amy Hood saying the growth was <b>"including 16 points from AI services"</b> as AI capacity came online faster than expected alongside accelerating enterprise non-AI demand. Still, she said that with demand growing a bit faster, <b>"we now expect to have some AI capacity constraints beyond June."</b> Q4 Azure guidance is 34%–35% (CC).</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 2: Expenses Up Just 2%, Operating Margin Hits 46%</h3>
-<p>Operating expenses rose 2.4% YoY, below expectations due to cost efficiency and some spend shifting into Q4 as Microsoft continues <b>reducing layers and streamlining management roles</b>. While gross margin slipped 1.4pp YoY to 68.7% on AI infrastructure scaling, operating margin expanded 1pp to 45.7% and operating income grew 16% YoY. Q4 opex is guided at $18.0B–$18.1B, with FY25 operating margin still expected to tick up YoY.</p>
+<p>Operating expenses rose 2.4% YoY, below expectations due to cost efficiency and some spend shifting into Q4 as Microsoft keeps increasing agility <b>"by reducing layers with fewer managers."</b> While gross margin slipped 1.4pp YoY to 68.7% on AI infrastructure scaling, operating margin expanded 1pp to 45.7% and operating income grew 16% YoY. Q4 opex is guided at $18.0B–$18.1B, with FY25 operating margin still expected to tick up YoY.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 3: Cost Per Token Cut by More Than Half</h3>
-<p>CEO Satya Nadella noted model capabilities are doubling every six months, prompting end-to-end optimization across data center design, silicon, system software, and models: new GPU dock-to-live time dropped nearly 20% and AI performance per watt rose nearly 30%, <b>cutting cost per token by more than half</b>. Data centers opened across 10 countries on four continents this quarter.</p>
+<p>CEO Satya Nadella noted model capabilities are doubling every six months, prompting end-to-end optimization across data center design, silicon, system software, and models: new GPU dock-to-live time dropped nearly 20% and AI performance per watt rose nearly 30%, and said <b>"our cost per token, which has more than halved."</b> Data centers opened across 10 countries on four continents this quarter.</p>
 </div>
 
 <div class="sb">
@@ -91,7 +91,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 5: Cash Capex Up 53% YoY, FCF Dips Slightly</h3>
-<p>Cash capex surged 53% YoY to $16.7B, trimming FCF by 3.2% YoY to $20.3B. Hood noted Q4 capex will rise sequentially, keeping 2H total unchanged from January guidance; FY26 capex will still grow, though slower than FY25, with a higher mix of shorter-lived assets <b>more directly tied to revenue</b>. Property and equipment rose $48.3B over nine months.</p>
+<p>Cash capex surged 53% YoY to $16.7B, trimming FCF by 3.2% YoY to $20.3B. Hood noted Q4 capex will rise sequentially, keeping 2H total unchanged from January guidance; FY26 capex will still grow, though slower than FY25, with a greater mix of short-lived assets <b>"more directly correlated to revenue than long-lived assets."</b> Property and equipment rose $48.3B over nine months.</p>
 </div>
 
 ---

@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Buyback Auth.</div><div class="value">US$1.0B</div><div class="change up">First ever</div></div>
 </div>
 
-> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Financial figures are sourced from CrowdStrike's SEC Form 8-K press release filed Jun 3, 2025 (US GAAP, in $ thousands); Q1 and original full-year guidance are from the Mar 4, 2025 Q4 FY25 release. CrowdStrike's fiscal year ends in January, with FY26 Q1 ending Apr 30, 2025. The company executed a 4-for-1 stock split in Jul 2026; share prices and per-share figures here are pre-split (Yahoo adjusted price × 4). Management remarks are paraphrased from the press release.
+> 📌 **Basis & Notes**: Historical quarter backfilled in Nov 2026. Financial figures are sourced from CrowdStrike's SEC Form 8-K press release filed Jun 3, 2025 (US GAAP, in $ thousands); Q1 and original full-year guidance are from the Mar 4, 2025 Q4 FY25 release. CrowdStrike's fiscal year ends in January, with FY26 Q1 ending Apr 30, 2025. The company executed a 4-for-1 stock split in Jul 2026; share prices and per-share figures here are pre-split (Yahoo adjusted price × 4). Management quotes are from the press release.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -82,7 +82,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: ARR Grows 22% YoY as Flex Surges</h3>
-<p>Q1 ending ARR grew 22% YoY to $4.44B, with $194M in net new ARR. Total deal value across Falcon Flex accounts surpassed $3.2B, up over 6x YoY. CEO George Kurtz highlighted <b>record Q1 large-deal and MSSP momentum</b> alongside 97% gross retention, adding that Flex demand and innovation pace keep the company marching toward its $10B ending ARR goal.</p>
+<p>Q1 ending ARR grew 22% YoY to $4.44B, with $194M in net new ARR. Total deal value across Falcon Flex accounts surpassed $3.2B, up over 6x YoY. CEO George Kurtz said: <b>"We started the fiscal year with record Q1 large deal and MSSP momentum alongside sustained 97% gross retention,"</b> adding that Flex demand and innovation pace keep the company marching toward its $10B ending ARR goal.</p>
 </div>
 
 <div class="sb">
