@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q3 Revenue Guide</div><div class="value">$29.4B</div><div class="change up">Up 84% YoY</div></div>
 </div>
 
-> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Financial data come from Broadcom's SEC Form 8-K press release filed on 2026/06/03 (Exhibit 99.1, US GAAP, in US$ millions; FY26 Q2 ended 2026/5/3); TTM is estimated from SEC XBRL data for the FY25 annual report and the first half. Non-GAAP excludes amortization of intangibles, stock-based compensation, and restructuring charges. The earnings call transcript was not obtained; quotes are from Hock Tan and CFO Kirsten Spears in the press release and are paraphrased here. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Financial data come from Broadcom's SEC Form 8-K press release filed on 2026/06/03 (Exhibit 99.1, US GAAP, in US$ millions; FY26 Q2 ended 2026/5/3); TTM is estimated from SEC XBRL data for the FY25 annual report and the first half. Non-GAAP excludes amortization of intangibles, stock-based compensation, and restructuring charges. The earnings call transcript was not obtained; quotes are original English from Hock Tan and CFO Kirsten Spears in the press release. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -192,5 +192,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: Broadcom FY26 Q2 Form 8-K press release (Exhibit 99.1, 2026-06-03); SEC XBRL FY25 annual report, first-half data, and 10-Q cover shares outstanding (for TTM and market cap); FY26 Q3 Form 8-K press release (2026-09-02, used only for the look-back); quotes from Hock Tan and Kirsten Spears in the press release, paraphrased here; Yahoo Finance share prices (as of 2026-11-13).
+<b>Sources</b>: Broadcom FY26 Q2 Form 8-K press release (Exhibit 99.1, 2026-06-03); SEC XBRL FY25 annual report, first-half data, and 10-Q cover shares outstanding (for TTM and market cap); FY26 Q3 Form 8-K press release (2026-09-02, used only for the look-back); quotes from Hock Tan and Kirsten Spears in the press release (original English); Yahoo Finance share prices (as of 2026-11-13).
 </div>
