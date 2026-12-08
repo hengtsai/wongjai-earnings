@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY27 Revenue Guide</div><div class="value">$90B</div><div class="change up">EPS raised to 8.05</div></div>
 </div>
 
-> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Oracle's fiscal year ends in late May, so FY26 Q4 = March–May 2026. Financial data come from the SEC Form 8-K press release filed on 2026/6/10 (US GAAP and company Non-GAAP, in US$ millions); Q4 guidance comes from the Q3 press release of 2026/3/10 (this site's FY26 Q3 article). The press release does not provide quarterly cash flow. Quotes are from the press release and paraphrased here. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Oracle's fiscal year ends in late May, so FY26 Q4 = March–May 2026. Financial data come from the SEC Form 8-K press release filed on 2026/6/10 (US GAAP and company Non-GAAP, in US$ millions); Q4 guidance comes from the Q3 press release of 2026/3/10 (this site's FY26 Q3 article). The press release does not provide quarterly cash flow. Quotes are taken verbatim from the press release. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 

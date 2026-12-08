@@ -24,7 +24,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q2 Revenue Guide</div><div class="value">$13.8–14.8B</div><div class="change up">Midpoint +5% QoQ</div></div>
 </div>
 
-> 📌 **Basis**: This article merges and rewrites the former intel-2026q1 and intel-q1-fy2026 articles; the old URLs redirect here. Financials are from Intel's SEC Form 8-K press release filed 2026/4/23 (U.S. GAAP, in $ millions); remarks come from the same press release and are paraphrased here, with no earnings call transcript used. Share prices are from Yahoo Finance.
+> 📌 **Basis**: This article merges and rewrites the former intel-2026q1 and intel-q1-fy2026 articles; the old URLs redirect here. Financials are from Intel's SEC Form 8-K press release filed 2026/4/23 (U.S. GAAP, in $ millions); remarks are quoted verbatim from the same press release; no earnings call transcript was used. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -82,7 +82,7 @@ draft: false
 <tr><td><b>Q1 adjusted free cash flow</b></td><td><b>-2,016</b></td><td>-3,680 a year ago</td><td class="warn">🟡 Still negative</td></tr>
 </tbody></table></div>
 
-> 📌 **Financial quality**: Adjusted free cash flow = operating cash flow $1.096B − gross capex $4.963B + government incentives $107M + partner contributions $1.959B − finance leases $215M = -$2.016B. Days of inventory were about 137 (our estimate; about 121 in Q4), and the rise in work in process is consistent with the company's stated aim of "expanding available supply." Headcount was 83,200, down 19,400 in a year.
+> 📌 **Financial quality**: Adjusted free cash flow = operating cash flow $1.096B − gross capex $4.963B + government incentives $107M + partner contributions $1.959B − finance leases $215M = -$2.016B. Days of inventory were about 137 (our estimate; about 121 in Q4), and the rise in work in process is consistent with the company's stated aim to "expand available supply." Headcount was 83,200, down 19,400 in a year.
 
 ---
 

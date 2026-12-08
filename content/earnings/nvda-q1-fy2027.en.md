@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q2 Revenue Guide</div><div class="value">$91B</div><div class="change up">±2%｜+95% YoY</div></div>
 </div>
 
-> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Financial data come from NVIDIA's SEC Form 8-K press release and CFO Commentary filed on 2026/05/20 (US GAAP, in US$ millions). Starting in FY27, Non-GAAP no longer excludes stock-based compensation, and the company has recast year-ago figures. The earnings call transcript was not obtained; quotes are from Jensen Huang in the press release and the written CFO Commentary, paraphrased here. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Financial data come from NVIDIA's SEC Form 8-K press release and CFO Commentary filed on 2026/05/20 (US GAAP, in US$ millions). Starting in FY27, Non-GAAP no longer excludes stock-based compensation, and the company has recast year-ago figures. The earnings call transcript was not used; quotes are taken verbatim from Jensen Huang's remarks in the press release and from the written CFO Commentary. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -191,5 +191,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: NVIDIA FY27 Q1 Form 8-K press release and CFO Commentary (2026-05-20); FY26 Q4 Form 8-K press release (2026-02-25); the look-back draws on the FY27 Q2 CFO Commentary (2026-08-26) and Form 8-K (2026-11-12 and 2026-11-23, Item 5.02); quotes from Jensen Huang in the press release and the CFO Commentary, paraphrased here; Yahoo Finance share prices (as of 2026-11-27).
+<b>Sources</b>: NVIDIA FY27 Q1 Form 8-K press release and CFO Commentary (2026-05-20); FY26 Q4 Form 8-K press release (2026-02-25); the look-back draws on the FY27 Q2 CFO Commentary (2026-08-26) and Form 8-K (2026-11-12 and 2026-11-23, Item 5.02); quotes taken verbatim from the press release (Jensen Huang) and the CFO Commentary; Yahoo Finance share prices (as of 2026-11-27).
 </div>
