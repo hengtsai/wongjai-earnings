@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY26 Revenue Guidance</div><div class="value">$11.42B</div><div class="change up">Raised</div></div>
 </div>
 
-> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Palo Alto's fiscal year ends in late July, so FY26 Q3 = February–April 2026. Financial data come from the SEC Form 8-K press release filed on 2026/6/2 (US GAAP and company Non-GAAP, in US$ millions); Q3 guidance and the original full-year guidance come from the Q2 press release of 2026/2/17. NGS ARR (Next-Generation Security annual recurring revenue) and adjusted free cash flow follow the company's definitions. Quotes are from the press release and paraphrased here. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Palo Alto's fiscal year ends in late July, so FY26 Q3 = February–April 2026. Financial data come from the SEC Form 8-K press release filed on 2026/6/2 (US GAAP and company Non-GAAP, in US$ millions); Q3 guidance and the original full-year guidance come from the Q2 press release of 2026/2/17. NGS ARR (Next-Generation Security annual recurring revenue) and adjusted free cash flow follow the company's definitions. Quotes are taken verbatim from the press release. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 

@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q3 Revenue Guide</div><div class="value">$9.2–10.0B</div><div class="change dn">Handsets bottoming</div></div>
 </div>
 
-> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Qualcomm's fiscal FY26 Q2 ended 2026/3/29. Financial data come from the SEC Form 8-K press release filed on 2026/4/29 (US GAAP and company non-GAAP, in US$ millions); Q2 guidance comes from the Q1 press release dated 2026/2/4. QCT = chip business, QTL = technology licensing business. Quotes are from the press release and paraphrased here. Share prices are from Yahoo Finance.
+> 📌 **Basis of figures**: This is a historical quarter backfilled in 2026/11. Qualcomm's fiscal FY26 Q2 ended 2026/3/29. Financial data come from the SEC Form 8-K press release filed on 2026/4/29 (US GAAP and company non-GAAP, in US$ millions); Q2 guidance comes from the Q1 press release dated 2026/2/4. QCT = chip business, QTL = technology licensing business. Quotes are taken verbatim from the press release. Share prices are from Yahoo Finance.
 
 ## 1. 📈 Key Figures at a Glance
 
