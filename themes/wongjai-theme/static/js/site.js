@@ -72,7 +72,7 @@
      前面緊接中日韓文字或全形符號時（-$0.67／-$0.10、約-$105M），Safari 不理會 U+2060；在正負號前再放一個
      U+200B（可換行點），正負號就會和數字一起換到下一行。開括號後面不放，免得括號落單在行尾。
      複製時兩種都先拿掉、複製完放回，貼到試算表的數字才不會夾著看不見的字元。 */
-  var WJ = '\u2060', ZW = '\u200B', HIDDEN = /[\u2060\u200B]/;
+  var WJ = '\u2060', ZW = '\u200B', HIDDEN = /[\u2060\u200B\u00AD]/;
   var WIDE = /[\u2E80-\u9FFF\uAC00-\uD7AF\uF900-\uFAFF\uFF00-\uFFEF]/, OPENER = /[\u3008\u300A\u300C\u300E\u3010\u3014\uFF08\uFF3B]/;
   var SIGN = /(^|[^0-9A-Za-z%.,)）\]])([-\u2212\u2013+\u00B1\u25B2\u25BC])(?=(?:NT|US|HK|RMB|CN|C|A)?[$\u20AC\u00A3\u00A5\u20A9]|\.?\d)/g;
   var wjNodes = [];
@@ -82,6 +82,40 @@
       var v = n.nodeValue.replace(SIGN, function (m, pre, sign) { return pre + (WIDE.test(pre) && !OPENER.test(pre) ? ZW : '') + sign + WJ; });
       if (v !== n.nodeValue) { n.nodeValue = v; wjNodes.push(n); }
     }
+  }
+  /* ---------- 第 1 欄的英文長字用連字號斷開（驗收第六輪，2026-12-17）----------
+     手機欄窄時 Consolidated 會被硬切成「Consolidat／ed」。縮字之後還跨行的字，才照這張表插入 U+00AD（斷在這裡時會顯示「-」）。
+     不用 hyphens: auto：實測被拆開的字反而變多。重量寬度前先用 unHyphen 拿掉。 */
+  var SHY = '\u00AD', SPLIT = {};
+  ('Consoli-dated Stock-holders Share-holders Subscrip-tions Subscrip-tion expendi-tures Inter-segment adminis-trative prepay-ments ' +
+   'infra-structure semi-conductors semi-conductor Inter-national Connec-tivity amorti-zation partner-ships Manage-ment perfor-mance ' +
+   'inter-connection radio-chemistry moneti-zation Accumu-lated develop-ment Super-charger market-able Inven-tories Elimina-tions di-luted ' +
+   'ad-justed Deprecia-tion Auto-motive Produc-tion Diagnos-tics Mobil-eye')
+    .split(' ').forEach(function (x) { SPLIT[x.replace('-', '').toLowerCase()] = x.indexOf('-'); });
+  function unHyphen(nodes) {
+    nodes.forEach(function (n) { for (var i = n.data.length - 1; i >= 0; i--) if (n.data[i] === SHY) n.deleteData(i, 1); });
+    nodes.length = 0;
+  }
+  function hyphenate(t, nodes) {
+    var r = doc.createRange(), hits = [];
+    $$('.c0', t).forEach(function (c) {
+      var w = doc.createTreeWalker(c, NodeFilter.SHOW_TEXT), n, m, re = /[A-Za-z]{4,}/g;
+      while ((n = w.nextNode())) {
+        re.lastIndex = 0;
+        while ((m = re.exec(n.data))) {
+          var at = SPLIT[m[0].toLowerCase()];
+          if (!at) continue;
+          r.setStart(n, m.index); r.setEnd(n, m.index + m[0].length);
+          var y = Array.prototype.filter.call(r.getClientRects(), function (q) { return q.width > 0.5; }).map(function (q) { return q.top; });
+          if (y.length > 1 && Math.max.apply(null, y) - Math.min.apply(null, y) > 4) hits.push([n, m.index + at]);
+        }
+      }
+    });
+    hits.reverse().forEach(function (h) {   // 先量完再一起改；由後往前插，前面的位置才不會跑掉
+      h[0].insertData(h[1], SHY);
+      if (nodes.indexOf(h[0]) === -1) nodes.push(h[0]);
+      if (wjNodes.indexOf(h[0]) === -1) wjNodes.push(h[0]);
+    });
   }
   doc.addEventListener('copy', function () {
     var sel = window.getSelection && window.getSelection();
@@ -114,16 +148,22 @@
       wrap.setAttribute('role', 'region');
       var h = wrap.previousElementSibling;
       if (h && /^H[2-4]$/.test(h.tagName)) wrap.setAttribute('aria-label', h.textContent.trim());
+      var shy = [], fitW = 0;
       var fit = function () {
         if (!t.classList.contains('has-notes')) return;
-        t.classList.remove('tight', 'tighter', 'tightest');
-        var small = window.matchMedia && window.matchMedia('(max-width: 600px)').matches;
+        fitW = window.innerWidth;
+        unHyphen(shy);
+        t.classList.remove('tight', 'tighter', 'tightest', 'desk-fit');
+        var mm = function (q) { return !!window.matchMedia && window.matchMedia(q).matches; };
+        var small = mm('(max-width: 600px)');
         var over = function () { return t.getBoundingClientRect().width > wrap.clientWidth + 1; };
         if (small) ['tight', 'tighter', 'tightest'].some(function (c) { if (!over()) return true; t.classList.add(c); return false; });
+        else if (mm('(min-width: 1101px)') && over()) t.classList.add('desk-fit');   // 桌機超寬：縮一級、數字格可換行
+        hyphenate(t, shy);
       };
       fit();
-      window.addEventListener('resize', fit);
-      try { if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(fit); } catch (e) {}   // 網頁字型載入後寬度會變，再量一次
+      window.addEventListener('resize', function () { if (window.innerWidth !== fitW) fit(); });   // 手機捲動時網址列收合也會觸發 resize，寬度沒變就不重算
+      try { if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(function () { fit(); upd(); }); } catch (e) {}   // 網頁字型載入後寬度會變，再量一次
       var upd = function () { wrap.classList.toggle('more-right', wrap.scrollWidth - wrap.clientWidth - wrap.scrollLeft > 16); };
       wrap.addEventListener('scroll', upd, { passive: true });
       window.addEventListener('resize', upd);

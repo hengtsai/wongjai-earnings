@@ -425,6 +425,12 @@ button { font: inherit; color: inherit; }
 .article-content th.span { text-align: center; }
 .article-content td.txt-col, .article-content td.txt { text-wrap: pretty; }
 .article-content td.txt-col { min-width: 10.5em; }
+/* 桌機：點評表超出內文寬度時 site.js 加 .desk-fit，縮一級並讓數字格、表頭可換行；只用在螢幕，列印不變（驗收第六輪）*/
+@media screen and (min-width: 1101px) {
+  .article-content table.has-notes.desk-fit { font-size: 13px; }
+  .article-content table.has-notes.desk-fit th, .article-content table.has-notes.desk-fit td { padding-left: 8px; padding-right: 8px; }
+  .article-content table.has-notes.desk-fit th, .article-content table.has-notes.desk-fit td.num { white-space: normal; }
+}
 /* 財報好壞只標在點評格：柔和底色＋文字色（表格數字本身維持中性色）*/
 .article-content td.good { color: var(--pos-fg); background: var(--pos-bg); font-weight: 600; }
 .article-content td.warn { color: var(--warn-fg); background: var(--warn-bg); font-weight: 600; }
