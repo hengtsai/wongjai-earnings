@@ -182,6 +182,12 @@ draft: false
 
 > 📌 FY27 dividends of about $14B plus up to $20B of buybacks total about $34B, about 2.2% of the 12/10 market cap; FY26 actual returns were $22.7B (ratio is our estimate). In the week before results the stock fell from $344.08 on 12/3 to $316.37 on 12/9; neither the press release nor the call addressed why.
 
+> 📅 **Looking back (added 2026/12)**: Broadcom filed its 10-K on 12/16. Full-year income and year-end balance sheet figures match this article, and the filing spells out the terms of the two residual value guarantees. The one signed in June is capped at $29B and expected to peak at $28B by FY27 Q3; exposure was $1.5B at 11/1. The one signed in October is capped at $43B and expected to peak at $40B in FY28 Q2; no racks had been deployed at 11/1, so there was no guarantee liability. The two caps add up to $72B (our sum), but the peaks fall at different times, so this is not simultaneous exposure. If a lessee defaults, Broadcom's liability is based on 85% of the outstanding lease amounts for the June guarantee and 72.5% for the October one, less the value recovered by re-leasing or selling the racks.
+>
+> The 10-K also lists financing commitments beyond the guarantees. In October Broadcom signed a secured loan agreement of up to $15.7B with a customer to fund its AI rack purchases; nothing had been drawn at 11/1. It also provided a loan facility of up to $1.5B to the special purpose entity behind the October guarantee and guaranteed that entity's interest rate swaps, with maximum exposure of $5.5B. If needed, the lessee in that deal may also issue Broadcom up to $42B of convertible promissory notes, solely to fund its lease payments; none had been issued at 11/1. The amount matches the one in Anthropic's prospectus cited in Insight 4, but the 10-K does not name the lessee. On the call the company mentioned only "limited direct loans and leasing arrangements" and gave no amount; the CFO's "neither a lender nor a borrower" remark referred to the residual value guarantee transactions, not to these loans.
+>
+> Other disclosures: remaining performance obligations were $186.0B ($179.2B at the end of Q3), about 35% of which the company expects to recognize over the next 12 months, versus about 25% as of the end of Q3; unconditional purchase commitments were $130.5B (excluding those with one year or less remaining), of which $96.5B falls in FY28; and the top five end customers accounted for about 50% of full-year revenue, up from about 40%. The stock closed at $360.68 on 12/16, up about 11.8% from 12/10.
+
 ---
 
 ## 6. 📋 Key Takeaways
@@ -196,5 +202,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: Broadcom FY2026 Q4 Form 8-K and press release (Exhibit 99.1, 2026-12-09); FY2026 Q3 press release (Q4 guidance, 2026-09-02); FY2026 Q1 press release (Q1 FY26 revenue and AI revenue comparison); Motley Fool transcript of the FY2026 Q4 earnings call (third party, call held 2026-12-09); Anthropic prospectus (Form 424B4, 2026-11, Broadcom note facility); Yahoo Finance share prices (as of 2026-12-10).
+<b>Sources</b>: Broadcom FY2026 Q4 Form 8-K and press release (Exhibit 99.1, 2026-12-09); FY2026 Q3 press release (Q4 guidance, 2026-09-02); FY2026 Q1 press release (Q1 FY26 revenue and AI revenue comparison); Motley Fool transcript of the FY2026 Q4 earnings call (third party, call held 2026-12-09); Anthropic prospectus (Form 424B4, 2026-11, Broadcom note facility); FY2026 Form 10-K (2026-12-16) and FY2026 Q3 Form 10-Q (2026-09-10), used only for the look-back note; Yahoo Finance share prices (as of 2026-12-16).
 </div>
