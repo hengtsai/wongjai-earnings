@@ -155,13 +155,13 @@ draft: false
 <h3 class="risk-gold">🟡 Medium Risk</h3>
 <div class="sb rm"><ul>
 <li><b>Cost growth</b>: Q4 operating expenses rose 8.0% QoQ against 5.7% for revenue, and the Q1 expense ratio is still guided at 31%.</li>
-<li><b>ASIC execution</b>: The 2027 revenue target depends on a small number of projects ramping on time.</li>
+<li><b>ASIC execution</b>: The scale of 2027 revenue depends on a small number of projects ramping on time.</li>
 </ul></div>
 
 <h3 class="risk-green">🟢 Low Risk / Opportunity</h3>
 <div class="sb rl"><ul>
 <li><b>Ample cash</b>: NT$247.7B of cash and current financial assets against NT$0.94B of short-term loans.</li>
-<li><b>Non-phone business</b>: The company expects Smart Edge to grow healthily in 2026 even without ASICs.</li>
+<li><b>Non-phone business</b>: The company estimates Smart Edge will grow healthily in 2026 even without ASICs.</li>
 </ul></div>
 
 ---

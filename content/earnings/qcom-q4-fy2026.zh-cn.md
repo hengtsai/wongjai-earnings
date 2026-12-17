@@ -41,12 +41,12 @@ draft: false
 <tr><td><b>Non-GAAP 净利润</b></td><td><b>2,332</b></td><td>2,356</td><td class="bad">-1.0%</td><td>3,257</td><td class="bad">-28.4%</td><td>—</td></tr>
 <tr><td><b>Non-GAAP 稀释 EPS（美元）</b></td><td><b>2.17</b></td><td>2.21</td><td class="bad">-1.8%</td><td>3.00</td><td class="bad">-27.7%</td><td>指引 2.05 至 2.25 美元</td></tr>
 <tr><td><b>GAAP 营业利润</b></td><td><b>1,356</b></td><td>1,626</td><td class="bad">-16.6%</td><td>2,918</td><td class="bad">-53.5%</td><td>含股权激励 8.73 亿</td></tr>
-<tr><td><b>GAAP 稀释 EPS（美元）</b></td><td><b>1.17</b></td><td>1.87</td><td class="bad">-37.4%</td><td>-2.89</td><td class="good">转正</td><td>去年同期计提税务准备</td></tr>
+<tr><td><b>GAAP 稀释 EPS（美元）</b></td><td><b>1.17</b></td><td>1.87</td><td class="bad">-37.4%</td><td>-2.89</td><td class="good">转正</td><td>去年同期计提估值备抵</td></tr>
 <tr><td><b>FY26 全年 Non-GAAP 营收</b></td><td><b>43,240</b></td><td>—</td><td>—</td><td>44,141</td><td class="bad">-2.0%</td><td>对比期为 FY25 全年</td></tr>
 <tr><td><b>FY26 全年 Non-GAAP EPS（美元）</b></td><td><b>10.54</b></td><td>—</td><td>—</td><td>12.03</td><td class="bad">-12.4%</td><td>对比期为 FY25 全年</td></tr>
 </tbody></table></div>
 
-> 📌 **税率与 GAAP**：Q4 的 GAAP 与 Non-GAAP EPS 差距，主要是股权激励每股 0.72 美元与其他项目 0.20 美元。FY26 全年 GAAP 营收 431.2 亿美元、GAAP EPS 12.70 美元，其中 Q2 转回税务准备带来 57 亿美元所得税收益，约每股 5.32 美元。Non-GAAP 有效税率 Q4 为 12.5%，全年约 13%。
+> 📌 **税率与 GAAP**：Q4 的 GAAP 与 Non-GAAP EPS 差距，主要是股权激励每股 0.72 美元与其他项目 0.20 美元。FY26 全年 GAAP 营收 431.2 亿美元、GAAP EPS 12.70 美元，其中 Q2 转回估值备抵带来 57 亿美元所得税收益，约每股 5.32 美元。Non-GAAP 有效税率 Q4 为 12.5%，全年约 13%。
 
 ---
 
@@ -158,7 +158,7 @@ draft: false
 <h3 class="risk-green">🟢 低风险／潜在机会</h3>
 <div class="sb rl"><ul>
 <li><b>汽车营收基础</b>：年化营收约 80 亿美元，第五代 Snapdragon Digital Chassis 已在 9 月当季开始出货。</li>
-<li><b>授权收入能见度</b>：三家客户已续约，公司说未来几年没有大型手机客户的合同到期。</li>
+<li><b>授权收入可见度</b>：三家客户已续约，公司说未来几年没有大型手机客户的合同到期。</li>
 </ul></div>
 
 ---
@@ -181,7 +181,7 @@ draft: false
 <tr><td><b>自由现金流收益率</b></td><td>5.15%</td><td>—</td></tr>
 </tbody></table></div>
 
-> 📌 倍数都以 FY26 全年数字计算（本文推算）。市值＝股价 × 期末流通股数；EV＝市值＋债务 151.1 亿美元－现金与有价证券 76.8 亿美元。股价取自 Yahoo Finance，未复权。
+> 📌 倍数都以 FY26 全年数字计算（本文推算）。市值＝股价 × 期末已发行股数；EV＝市值＋债务 151.1 亿美元－现金与有价证券 76.8 亿美元。股价取自 Yahoo Finance，未复权。
 
 ---
 

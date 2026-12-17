@@ -88,7 +88,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 2: First AI accelerator shipped in September, US$2.5B targeted for Q4</h3>
-<p>CEO Rick Tsai said the first AI accelerator began initial shipments in September and that the company is confident of US$2.5B of revenue in Q4. At the guided exchange rate of 31.7 that is about NT$79.3B, roughly 37% of the Q4 guidance midpoint; the remaining business would be about NT$136.7B, about 19% below total Q3 revenue (our calculation). For 2027 the company expects the program to reach the high end of its target range, about US$16B, or around 20% of the AI accelerator ASIC market. These are company targets, not booked revenue.</p>
+<p>CEO Rick Tsai said the first AI accelerator began initial shipments in September and that the company is confident of US$2.5B of revenue in Q4. At the guided exchange rate of 31.7 that is about NT$79.3B, roughly 37% of the Q4 guidance midpoint; the remaining business would be about NT$136.7B, about 19% below total Q3 revenue (our calculation). For 2027 the company estimates the program will reach the high end of its target range, about US$16B, or around 20% of the AI accelerator ASIC market. These are company targets, not booked revenue.</p>
 </div>
 
 <div class="sb">
@@ -140,7 +140,7 @@ draft: false
 <h3 class="risk-gold">🟡 Medium Risk</h3>
 <div class="sb rm"><ul>
 <li><b>Lower gross margin</b>: The Q4 midpoint of 45% is 1.3pp below Q3, and a larger data center mix adds pressure.</li>
-<li><b>Phone demand</b>: Mobile revenue fell 17% YoY. On the Q2 call the company expected global smartphone shipments to fall about 15% this year.</li>
+<li><b>Phone demand</b>: Mobile revenue fell 17% YoY. On the Q2 call the company projected that global smartphone shipments would fall about 15% this year.</li>
 </ul></div>
 
 <h3 class="risk-green">🟢 Low Risk / Opportunity</h3>

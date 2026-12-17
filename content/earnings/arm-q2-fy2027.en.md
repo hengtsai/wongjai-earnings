@@ -59,7 +59,7 @@ draft: false
 <tr><td><b>Of which: related parties</b></td><td><b>424</b></td><td>422</td><td class="good">+0.5%</td><td>29.4%</td><td>Overlaps with the two rows above</td></tr>
 </tbody></table></div>
 
-> 🌍 **End markets**: The company says Arm-based server share at the top hyperscalers rose from 15% in 2024 to more than 50% in 2025 and expects it to exceed 60% by the end of 2026. Arm-based PCs are about 20% of global shipments. It does not disclose revenue by end market.
+> 🌍 **End markets**: The company says Arm-based server share at the top hyperscalers rose from 15% in 2024 to more than 50% in 2025 and estimates it will exceed 60% by the end of 2026. Arm-based PCs are about 20% of global shipments. It does not disclose revenue by end market.
 
 ---
 
@@ -135,7 +135,7 @@ draft: false
 
 <h3 class="risk-red">🔴 High Risk</h3>
 <div class="sb rh"><ul>
-<li><b>AGI CPU ramp and supply</b>: First commercial deliveries are not due until FY27 Q4, so there is no revenue record yet, and the company says it is still expanding capacity. The interim report discloses that Arm expects to pay $200M in advance to reserve manufacturing capacity for 2027 to 2029, with shortfall payments if minimum volumes are not met. In October it also signed $672M of non-cancellable chip purchase commitments.</li>
+<li><b>AGI CPU ramp and supply</b>: First commercial deliveries are not due until FY27 Q4, so there is no revenue record yet, and the company says it is still expanding capacity. The interim report discloses that Arm estimates it will pay $200M in advance to reserve manufacturing capacity for 2027 to 2029, with shortfall payments if minimum volumes are not met. In October it also signed $672M of non-cancellable chip purchase commitments.</li>
 <li><b>Own chips and customer relationships</b>: By selling CPUs directly, Arm may compete with customers that build their own server chips on Arm IP (our inference).</li>
 </ul></div>
 

@@ -105,12 +105,12 @@ draft: false
 </div>
 
 <div class="sb">
-<h3>🎯 Insight 2: Operating income up 147%, helped by both gross margin and costs</h3>
+<h3>🎯 Insight 2: Operating income up 147%, helped by gross margin and a lower expense ratio</h3>
 <p>Operating margin rose from 9.4% to 16.3%, about 7.0pp: 3.8pp from gross margin and 3.2pp from a lower expense ratio (our calculation). R&D was NT$13.1B, up 17%, less than half the pace of revenue. Against Q3, revenue grew another 7.5%, but gross margin slipped 0.3pp and operating margin 0.2pp, so the sequential profit gain came mainly from scale.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 Insight 3: Core profit rose QoQ, yet EPS fell 6.8%</h3>
+<h3>🎯 Insight 3: Operating income rose QoQ, yet EPS fell 6.8%</h3>
 <p>Operating income rose 6.5% QoQ, but non-operating items swung from a NT$2.17B gain in Q3 to a NT$0.77B loss, and net income attributable to the parent fell 6.9%. On 2/25 the company announced an asset impairment of about NT$1.3B, worth about NT$0.52 of EPS, with no effect on cash flow. If all of it was booked in Q4, EPS before the charge would be about NT$7.19, in line with NT$7.16 in Q3 (our calculation).</p>
 </div>
 

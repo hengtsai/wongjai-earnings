@@ -96,12 +96,12 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 2: Handset revenue down 26% YoY as Apple product revenue keeps falling</h3>
-<p>Q4 handset revenue was $5.14B, which the company said reflected the impact of industry-wide memory conditions on the global smartphone market. FY26 handset revenue was $24.07B, down 13%; the 10-K attributes this mainly to certain major customers adjusting build plans to reduce inventory. The 10-K also says Apple already uses its own modem in certain phones, and Qualcomm expects Apple to primarily use its own products going forward. For Q1 FY27, the company guides handset revenue down by a mid-single-digit percentage QoQ, with Android growth offset by falling Apple product revenue. Its planning assumes global handset units are flat to down in 2027.</p>
+<p>Q4 handset revenue was $5.14B, which the company said reflected the impact of industry-wide memory conditions on the global smartphone market. FY26 handset revenue was $24.07B, down 13%; the 10-K attributes this mainly to certain major customers adjusting build plans to reduce inventory. The 10-K also says Apple already uses its own modem in certain phones, and Qualcomm estimates Apple will primarily use its own products going forward. For Q1 FY27, the company guides handset revenue down by a mid-single-digit percentage QoQ, with Android growth offset by falling Apple product revenue. Its planning assumes global handset units are flat to down in 2027.</p>
 </div>
 
 <div class="sb">
 <h3>🎯 Insight 3: Data Center moves into QCT from FY27, with a $5B revenue target</h3>
-<p>Data Center was a nonreportable segment in FY26. From Q1 FY27 it is included in QCT as a revenue stream alongside handsets, automotive and IoT, which lowers the Q1 QCT EBT margin guidance by about 3 points. The company said it begins shipping custom silicon to two hyperscaler customers in Q1 FY27 and expects Data Center revenue above $650M. It targets $5B for FY27 and an annualized rate of about $7B at year-end. The Amazon agreement covers multiple generations of custom silicon and optical connectivity, with warrants tied to up to $60B of potential purchases over ten years.</p>
+<p>Data Center was a nonreportable segment in FY26. From Q1 FY27 it is included in QCT as a revenue stream alongside handsets, automotive and IoT, which lowers the Q1 QCT EBT margin guidance by about 3 points. The company said it begins shipping custom silicon to two hyperscaler customers in Q1 FY27 and projects Data Center revenue above $650M. It targets $5B for FY27 and an annualized rate of about $7B at year-end. The Amazon agreement covers multiple generations of custom silicon and optical connectivity, with warrants tied to up to $60B of potential purchases over ten years.</p>
 </div>
 
 <div class="sb">
@@ -137,7 +137,7 @@ draft: false
 <tr><td><b>Non-GAAP tax rate</b></td><td>12.5%</td><td>—</td><td>—</td><td>Same for full-year FY27</td></tr>
 </tbody></table></div>
 
-> 📌 YoY compares guidance midpoints with Q1 FY26 actuals; the QoQ change uses Q4 non-GAAP revenue as the base (our calculation). The company also expects handset revenue to fall by a mid-single-digit percentage QoQ, automotive plus IoT to be about flat, a QCT EBT margin of 20% to 22% and non-GAAP operating expenses of about $2.8B.
+> 📌 YoY compares guidance midpoints with Q1 FY26 actuals; the QoQ change uses Q4 non-GAAP revenue as the base (our calculation). The company also projects handset revenue to fall by a mid-single-digit percentage QoQ, automotive plus IoT to be about flat, a QCT EBT margin of 20% to 22% and non-GAAP operating expenses of about $2.8B.
 
 ---
 
@@ -152,7 +152,7 @@ draft: false
 <h3 class="risk-gold">🟡 Medium Risk</h3>
 <div class="sb rm"><ul>
 <li><b>Rising input costs</b>: Price increases take full effect only in H2 FY27, so gross margin stays under pressure until then.</li>
-<li><b>Memory supply and prices</b>: The 10-K expects current supply constraints and price increases to hurt demand from several phone makers. Qualcomm's own year-end inventories rose 32.4%.</li>
+<li><b>Memory supply and prices</b>: The 10-K projects that current supply constraints and price increases will hurt demand from several phone makers. Qualcomm's own year-end inventories rose 32.4%.</li>
 </ul></div>
 
 <h3 class="risk-green">🟢 Low Risk / Opportunity</h3>
