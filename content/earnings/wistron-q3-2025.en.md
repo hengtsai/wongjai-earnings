@@ -188,7 +188,7 @@ draft: false
 <tr><td><b>Valuation</b></td><td>17x P/E</td><td>Net debt NT$240.7B</td><td class="bad">🔴 First day -3.8%</td></tr>
 </tbody></table></div>
 
-> 📅 **Retrospective (Added Nov 2026)**: Written in Nov 2026, the main body relies strictly on information available as of 2025/11/12. In Q4, revenue reached NT$720.94B with EPS of NT$2.61, bringing FY2025 EPS to NT$9.04; in 2026 Q1, revenue hit NT$846.30B with EPS of NT$3.06, while inventory climbed further to NT$611.6B (per MOPS). Shares closed at NT$159.0 on 2026/11/16, up roughly 14.4% from 2025/11/12.
+> 📅 **Retrospective (Added Nov 2026)**: Written in Nov 2026, the main body relies strictly on information available as of 2025/11/12. In Q4, revenue reached NT$720.94B with EPS of NT$2.60, bringing FY2025 EPS to NT$9.04; in 2026 Q1, revenue hit NT$846.30B with EPS of NT$3.06, while inventory climbed further to NT$611.6B (per MOPS). Shares closed at NT$159.0 on 2026/11/16, up roughly 14.4% from 2025/11/12.
 
 ---
 

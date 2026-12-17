@@ -76,7 +76,7 @@ draft: false
 <tr><td><b>9M capex</b></td><td><b>44,878.0</b></td><td>Last year 29,523.2</td><td>Capacity Expansion</td></tr>
 </tbody></table></div>
 
-> 📌 **Financial quality**: Nine-month free cash flow = operating cash flow − purchases of property, plant and equipment = about NT$45.28B (our estimate). Inventory rose NT$66.6B and contract liabilities NT$7.7B over the nine months, showing the company stocking up heavily for upcoming shipments. Borrowings + corporate bonds = short-term borrowings of NT$12.78B + corporate bonds of NT$48.8B + long-term borrowings of NT$22.59B.
+> 📌 **Financial quality**: Nine-month free cash flow = operating cash flow − purchases of property, plant and equipment = about NT$45.28B (our estimate). Inventory rose NT$66.6B and contract liabilities NT$7.7B over the nine months. Borrowings + corporate bonds = short-term borrowings of NT$12.78B + corporate bonds of NT$48.8B + long-term borrowings of NT$22.59B.
 
 ---
 
@@ -98,7 +98,7 @@ draft: false
 </div>
 
 <div class="sb">
-<h3>🎯 Insight 4: Inventory up 66% as the company stocks up for shipments</h3>
+<h3>🎯 Insight 4: Inventory up 66%, outpacing revenue</h3>
 <p>Inventory rose from NT$101.5B at the start of the year to NT$168.2B, with a NT$66.6B increase in inventory on the nine-month cash flow statement; over the same period contract liabilities (customer prepayments) rose NT$7.7B to NT$18.2B. Inventory is growing far faster than revenue, which could lead to write-down risk if demand falls short.</p>
 </div>
 
@@ -183,7 +183,7 @@ draft: false
 <tr><td><b>Growth</b></td><td>Revenue +31%</td><td>Sequential growth slowing</td><td class="good">🟢 +7.5% QoQ</td></tr>
 <tr><td><b>Margins</b></td><td>Lower expense ratio</td><td>Gross margin falling</td><td class="warn">🟡 Down 1.6pp QoQ</td></tr>
 <tr><td><b>EPS</b></td><td>Nine months above last full year</td><td>Down QoQ in Q3</td><td class="warn">🟡 NT$9.04</td></tr>
-<tr><td><b>Inventory</b></td><td>Stocking for shipments</td><td>Write-down risk</td><td class="warn">🟡 +66%</td></tr>
+<tr><td><b>Inventory</b></td><td>Contract liabilities up</td><td>Write-down risk</td><td class="warn">🟡 +66%</td></tr>
 <tr><td><b>Cash</b></td><td>Net cash NT$124.9B</td><td>Capex rising</td><td class="good">🟢 FCF NT$45.3B</td></tr>
 <tr><td><b>Valuation</b></td><td>Revenue up 31% YoY</td><td>P/E 44x</td><td class="bad">🔴 -4.5% on day one</td></tr>
 </tbody></table></div>

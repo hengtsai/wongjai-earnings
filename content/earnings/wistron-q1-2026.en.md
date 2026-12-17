@@ -38,7 +38,7 @@ draft: false
 <tr><td><b>Operating income</b></td><td><b>29,137.3</b></td><td>25,473.7</td><td>15,149.9</td><td>+92.3%</td><td class="good">🟢 Operating margin 3.4%</td></tr>
 <tr><td><b>Non-operating income (expense)</b></td><td><b>-5,629.8</b></td><td>—</td><td>-343.1</td><td>Widening</td><td class="bad">🔴 Non-operating loss</td></tr>
 <tr><td><b>Net income attributable to parent</b></td><td><b>9,630.7</b></td><td>—</td><td>5,331.5</td><td>+80.6%</td><td>Minorities take 47%</td></tr>
-<tr><td><b>EPS (basic / diluted, NT$)</b></td><td><b>3.06 / 2.91</b></td><td>2.61 / —</td><td>1.85 / 1.82</td><td>+65.4%</td><td class="good">🟢 Up 17% QoQ</td></tr>
+<tr><td><b>EPS (basic / diluted, NT$)</b></td><td><b>3.06 / 2.91</b></td><td>2.60 / —</td><td>1.85 / 1.82</td><td>+65.4%</td><td class="good">🟢 Up 18% QoQ</td></tr>
 </tbody></table></div>
 
 > 📌 **Other highlights**: Q4'25 figures = full-year 2025 − first three quarters (estimated in this site's Q2 article). Net income after tax was NT$18.02B, of which non-controlling interests took NT$8.39B, or 47% (our estimate). Tax rate = income tax of NT$5.49B ÷ pre-tax income of NT$23.51B = 23.3% (our estimate). EPS grew 65% YoY, less than net income's 81%, because share capital was about 10% larger than a year ago.
@@ -123,7 +123,7 @@ draft: false
 <tbody>
 <tr><td><b>Revenue</b></td><td><b>NT$846.30B</b></td><td>NT$720.94B</td><td>NT$346.49B</td><td class="good">🟢 Up 17% QoQ</td></tr>
 <tr><td><b>Operating margin</b></td><td><b>3.44%</b></td><td>3.53%</td><td>4.37%</td><td class="warn">🟡 Slightly lower</td></tr>
-<tr><td><b>EPS</b></td><td><b>NT$3.06</b></td><td>NT$2.61</td><td>NT$1.85</td><td class="good">🟢 Up 17% QoQ</td></tr>
+<tr><td><b>EPS</b></td><td><b>NT$3.06</b></td><td>NT$2.60</td><td>NT$1.85</td><td class="good">🟢 Up 18% QoQ</td></tr>
 <tr><td><b>Inventory</b></td><td><b>NT$611.6B</b></td><td>NT$355.5B</td><td>NT$270.4B</td><td class="bad">🔴 +72%</td></tr>
 <tr><td><b>Short-term borrowings</b></td><td><b>NT$354.9B</b></td><td>NT$235.2B</td><td>NT$115.8B</td><td class="bad">🔴 +51%</td></tr>
 <tr><td><b>Guidance</b></td><td><b>Not provided</b></td><td>—</td><td>—</td><td>—</td></tr>
@@ -166,14 +166,14 @@ draft: false
 <tr><td><b>Closing price</b></td><td>NT$139.0</td><td class="bad">-5.1% on the first day after earnings</td></tr>
 <tr><td><b>Market cap (est.)</b></td><td>~NT$442.1B</td><td>3.18B shares</td></tr>
 <tr><td><b>Enterprise value (est.)</b></td><td>~NT$872.3B</td><td>Incl. NT$84.9B non-controlling interests</td></tr>
-<tr><td><b>P/E (TTM)</b></td><td>~13.6x</td><td>EPS NT$10.23</td></tr>
+<tr><td><b>P/E (TTM)</b></td><td>~13.6x</td><td>EPS NT$10.22</td></tr>
 <tr><td><b>P/E (Q1 annualized)</b></td><td>~11.4x</td><td>3.06×4</td></tr>
 <tr><td><b>Price/sales (TTM)</b></td><td>~0.16x</td><td>Revenue NT$2.69T</td></tr>
 <tr><td><b>EV / TTM operating income</b></td><td>~9.4x</td><td>Operating income NT$92.5B</td></tr>
 <tr><td><b>P/B</b></td><td>~2.3x</td><td>Parent equity NT$190.2B</td></tr>
 </tbody></table></div>
 
-> 📌 Market cap is estimated from share capital of NT$31.804B ÷ par value of NT$10 = 3.18B shares (period-end capital ÷ par = period-end shares; EPS uses weighted average shares, so the two differ slightly). TTM = 2025 Q2 through 2026 Q1: revenue 551,291.5 + 567,805.3 + 720,940.8 + 846,303.0 = 2,686,340.6 million; EPS 2.20 + 2.36 + 2.61 + 3.06 = NT$10.23; operating income 10,787.3 + 27,142.5 + 25,473.7 + 29,137.3 = 92,540.8 million (our estimate). EV = market cap + borrowings and bonds of NT$445.32B + non-controlling interests of NT$84.94B − cash of NT$100.03B; because operating income includes subsidiaries in full, non-controlling interests are included, consistent with other quarters on this site. The stock closed at NT$146.5 on 5/8 and NT$139.0 on 5/11.
+> 📌 Market cap is estimated from share capital of NT$31.804B ÷ par value of NT$10 = 3.18B shares (period-end capital ÷ par = period-end shares; EPS uses weighted average shares, so the two differ slightly). TTM = 2025 Q2 through 2026 Q1: revenue 551,291.5 + 567,805.3 + 720,940.8 + 846,303.0 = 2,686,340.6 million; EPS 2.20 + 2.36 + 2.60 + 3.06 = NT$10.22; operating income 10,787.3 + 27,142.5 + 25,473.7 + 29,137.3 = 92,540.8 million (our estimate). EV = market cap + borrowings and bonds of NT$445.32B + non-controlling interests of NT$84.94B − cash of NT$100.03B; because operating income includes subsidiaries in full, non-controlling interests are included, consistent with other quarters on this site. The stock closed at NT$146.5 on 5/8 and NT$139.0 on 5/11.
 
 ### Bull vs. Bear
 

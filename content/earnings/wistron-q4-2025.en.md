@@ -141,7 +141,7 @@ draft: false
 <tr><td><b>Price/book (P/B)</b></td><td>~2.40x</td><td>Book value per share 55.84</td></tr>
 </tbody></table></div>
 
-> 📌 Share count for market cap is derived from share capital of NT$31.80B on 2025/12/31 (NT$10 par); EV = market cap + net debt of NT$186.1B (borrowings and bonds of NT$330.6B − cash of NT$144.5B) + non-controlling interests of NT$75.7B. On 2026/3/12 the board approved a cash dividend of NT$5.5 per share, a yield of about 4.1% at a share price of NT$134.
+> 📌 Share count for market cap is derived from share capital of NT$31.80B on 2025/12/31 (NT$10 par); EV = market cap + net debt of NT$186.1B (borrowings and bonds of NT$330.6B − cash of NT$144.5B, excluding NT$5.1B of long-term borrowings due within one year) + non-controlling interests of NT$75.7B. On 2026/3/12 the board approved a cash dividend of NT$5.5 per share, a yield of about 4.1% at a share price of NT$134.
 
 ### Bull vs. Bear
 

@@ -120,7 +120,7 @@ draft: false
 
 <h3 class="risk-red">🔴 High Risk</h3>
 <div class="sb rh"><ul>
-<li><b>High leverage and interest</b>: Borrowings and corporate bonds total NT$460.3B; nine-month finance costs were NT$24.1B, up 135% YoY and equal to 22% of operating income.</li>
+<li><b>High leverage and interest</b>: Borrowings and corporate bonds total NT$509.5B (including NT$49.2B of long-term borrowings due within one year); nine-month finance costs were NT$24.1B, up 135% YoY and equal to 22% of operating income.</li>
 <li><b>Nine-month free cash flow is still -NT$197.8B</b>: The Q3 turnaround relied on suppliers fronting money; if payments bunch up in Q4, cash flow could turn negative again.</li>
 </ul></div>
 
