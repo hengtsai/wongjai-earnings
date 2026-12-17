@@ -426,11 +426,13 @@ button { font: inherit; color: inherit; }
 .article-content td.txt-col, .article-content td.txt { text-wrap: wrap; }   /* 不用 pretty，同 .c0：Safari 會一字一行 */
 .nw { white-space: nowrap; }   /* site.js 的 glueSigns：正負號與數字不拆行 */
 .article-content td.txt-col { min-width: 10.5em; }
-/* 桌機：點評表超出內文寬度時 site.js 加 .desk-fit，縮一級並讓數字格、表頭可換行；只用在螢幕，列印不變（驗收第六輪）*/
+/* 桌機：表格超出內文寬度時 site.js 加 .desk-fit，縮一級並讓數字格、表頭、公司名可換行；只用在螢幕，列印不變（驗收第六、八輪）*/
 @media screen and (min-width: 1101px) {
-  .article-content table.has-notes.desk-fit { font-size: 13px; }
-  .article-content table.has-notes.desk-fit th, .article-content table.has-notes.desk-fit td { padding-left: 8px; padding-right: 8px; }
-  .article-content table.has-notes.desk-fit th, .article-content table.has-notes.desk-fit td.num { white-space: normal; }
+  .article-content table.desk-fit { font-size: 13px; }
+  .article-content table.desk-fit th, .article-content table.desk-fit td { padding-left: 8px; padding-right: 8px; }
+  .article-content table.desk-fit th, .article-content table.desk-fit td.num { white-space: normal; }
+  .article-content table.desk-fit .c0 { min-width: 7em; }
+  .article-content table.desk-fit td.txt-col { min-width: 7em; }
 }
 /* 財報好壞只標在點評格：柔和底色＋文字色（表格數字本身維持中性色）*/
 .article-content td.good { color: var(--pos-fg); background: var(--pos-bg); font-weight: 600; }
@@ -533,6 +535,7 @@ button { font: inherit; color: inherit; }
     word-break: normal; overflow-wrap: break-word;
   }
   .article-content th.c0 { background: var(--bg-subtle); z-index: 3; }
+  :lang(ko) .article-content .c0 { word-break: keep-all; }   /* 韓文第 1 欄不在詞中間斷（영업／이익），驗收第八輪 */
   .article-content tbody tr:hover > td.c0 { background: var(--bg-hover); }
   :root[data-theme="dark"] .article-content .c0 { box-shadow: 1px 0 0 var(--border-strong), 4px 0 10px rgba(0, 0, 0, 0.38); }
   .article-content td.txt-col { min-width: 152px; }

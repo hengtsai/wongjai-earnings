@@ -53,7 +53,7 @@
       Array.prototype.slice.call(tb.rows).forEach(function (tr) {
         if (tr.cells.length !== n) return;
         var last = tr.cells[n - 1]; last.classList.add('note-col');
-        if (!last.textContent.trim()) return;
+        if (/^[\s\u2014\u2013\u2212\-~\uFF5E\/\uFF0F]*$/.test(last.textContent)) return;   // 點評是「—」：手機不留空的說明列（驗收第八輪）
         var nr = doc.createElement('tr'); nr.className = 'note-row';
         var td = doc.createElement('td'); td.colSpan = n - 1;
         ['good', 'warn', 'bad'].forEach(function (c) { if (last.classList.contains(c)) td.classList.add(c); });
@@ -84,9 +84,11 @@
   var KEEP_LEN = new RegExp('^' + PLUSMINUS + '\\s?' + NUM + '[ \\d.,]*%?');
   var PM = new RegExp('\u00B1(?=' + NUM + ')', 'g');   // $10.7B±$300M：± 不會是範圍，前面是英數字也要黏住
   var DAY = /(^|[^\d-])(\d{4}-)(\d{2}-)(?=\d{2}(?!\d))/g;
-  var QUICK = new RegExp(PLUSMINUS + '\\s?' + NUM);
+  var MONTH = /(^|[^\d-])(\d{4}-)(?=(?:0[1-9]|1[0-2])(?![\d-]))/g;   // 年月 2026-04（驗收第八輪）；2026-27 這種年度區間不動
+  var QUICK = new RegExp(PLUSMINUS + '\\s?' + NUM + '|\\d{4}-\\d{2}');
   var KO = /^ko/i.test(html.lang), JOIN = /(\d)([\uFF0B+=\uFF1D])(?=\d)|(\d\u2013)(?=\d)/g;
-  var wjNodes = [], nwBoxes = [];
+  var wjNodes = [], nwBoxes = [], nbNodes = [];
+  var ARROW_SP = /([\u25B2\u25BC\u25B3\u25BD]) (?=[-+\u2212]?(?:[$\u20AC\u00A3\u00A5\u20A9]|\.?\d))/g;
   function glueSigns(root) {
     var w = doc.createTreeWalker(root, NodeFilter.SHOW_TEXT), n, list = [];
     while ((n = w.nextNode())) {
@@ -106,9 +108,26 @@
   }
   function glueText(n) {
     var v = n.data.replace(SIGN, function (m, pre, sign) { return pre + (NONLATIN.test(pre) && pre !== WJ && pre !== ZW ? ZW : '') + sign + WJ; })
-      .replace(PM, '\u00B1' + WJ).replace(DAY, '$1$2' + WJ + '$3' + WJ);
+      .replace(PM, '\u00B1' + WJ).replace(DAY, '$1$2' + WJ + '$3' + WJ).replace(MONTH, '$1$2' + WJ);
+    if (n.parentNode.closest('.kpi-card .change')) {   // KPI 的「▲ 44.7% YoY｜▲ 16.0% QoQ」：▲ 後面的空格改不換行空格，｜後面可以換行（驗收第八輪）
+      var k = v.replace(ARROW_SP, '$1\u00A0').replace(/\uFF5C(?!\u200B)/g, '\uFF5C' + ZW);
+      if (k !== v) { v = k; if (nbNodes.indexOf(n) === -1) nbNodes.push(n); }
+    }
     if (KO && !n.parentNode.closest('table')) v = v.replace(JOIN, function (m, a, op, range) { return range ? range + ZW : a + ZW + op; });
     if (v !== n.data) { n.data = v; wjNodes.push(n); }
+  }
+  /* 韓文第 1 欄是 keep-all（不在詞中間斷），「Smartphone(스마트폰)」「주가(2026-11-04 종가)」括號前沒有空格就整串連在一起，
+     放不下時瀏覽器只好硬切；括號前、／·＋ 後面放 U+200B 當換行點（複製時拿掉）。驗收第八輪 */
+  function koParen(t) {
+    if (!KO) return;
+    $$('.c0', t).forEach(function (c) {
+      var w = doc.createTreeWalker(c, NodeFilter.SHOW_TEXT), n;
+      while ((n = w.nextNode())) {
+        var v = n.data.replace(/([^\s\u200B(\uFF08])([(\uFF08])/g, '$1' + ZW + '$2')
+          .replace(/([^\s\u200B])([\u00B7\uFF0F\uFF0B+\/])(?=[^\s\u200B\u2060\d$.,)\uFF09])/g, '$1$2' + ZW);   // 「GAAP／Non-GAAP」「현금·단기투자」：連接符號後面也可以換行
+        if (v !== n.data) { n.data = v; if (wjNodes.indexOf(n) === -1) wjNodes.push(n); }
+      }
+    });
   }
   /* ---------- 第 1 欄的英文長字用連字號斷開（驗收第六輪，2026-12-17）----------
      手機欄窄時 Consolidated 會被硬切成「Consolidat／ed」。縮字之後還跨行的字，才照這張表插入 U+00AD（斷在這裡時會顯示「-」）。
@@ -150,7 +169,11 @@
     var cut = [], moved = [];
     wjNodes.forEach(function (n) {
       if (!sel.containsNode(n, true)) return;
-      for (var i = n.data.length - 1; i >= 0; i--) if (HIDDEN.test(n.data[i])) { cut.push([n, i, n.data[i]]); n.deleteData(i, 1); }
+      var nb = nbNodes.indexOf(n) !== -1;
+      for (var i = n.data.length - 1; i >= 0; i--) {
+        if (HIDDEN.test(n.data[i])) { cut.push([n, i, n.data[i]]); n.deleteData(i, 1); }
+        else if (nb && n.data[i] === '\u00A0') { cut.push([n, i, '\u00A0', 1]); n.replaceData(i, 1, ' '); }   // 我們加的不換行空格複製成一般空格
+      }
     });
     // Safari 貼富文字時，.nw 後面剛好換行的空格會不見（+14% YoY 變 +14%YoY）：複製的瞬間先把空格移進 .nw
     nwBoxes.forEach(function (b) {
@@ -158,7 +181,7 @@
       if (!x || x.nodeType !== 3 || x.data.charAt(0) !== ' ' || !sel.containsNode(b, true) || !sel.containsNode(x, true)) return;
       x.deleteData(0, 1); y.appendData(' '); moved.push([x, y]);
     });
-    if (cut.length || moved.length) setTimeout(function () { moved.forEach(function (c) { c[1].deleteData(c[1].length - 1, 1); c[0].insertData(0, ' '); }); cut.reverse().forEach(function (c) { c[0].insertData(c[1], c[2]); }); }, 0);
+    if (cut.length || moved.length) setTimeout(function () { moved.forEach(function (c) { c[1].deleteData(c[1].length - 1, 1); c[0].insertData(0, ' '); }); cut.reverse().forEach(function (c) { if (c[3]) c[0].replaceData(c[1], 1, c[2]); else c[0].insertData(c[1], c[2]); }); }, 0);
   });
 
   /* ---------- 文章內文 ---------- */
@@ -177,22 +200,23 @@
       if (window.WJTable) { try { window.WJTable.apply(t); } catch (e) {} }
       noteRows(t, ti);
       glueSigns(t);   // 要在下面量寬度之前
+      koParen(t);
       wrap.tabIndex = 0;
       wrap.setAttribute('role', 'region');
       var h = wrap.previousElementSibling;
       if (h && /^H[2-4]$/.test(h.tagName)) wrap.setAttribute('aria-label', h.textContent.trim());
       var shy = [], fitW = 0;
       var fit = function () {
-        if (!t.classList.contains('has-notes')) return;
+        var notes = t.classList.contains('has-notes');
         fitW = window.innerWidth;
         unHyphen(shy);
         t.classList.remove('tight', 'tighter', 'tightest', 'desk-fit');
         var mm = function (q) { return !!window.matchMedia && window.matchMedia(q).matches; };
         var small = mm('(max-width: 600px)');
         var over = function () { return t.getBoundingClientRect().width > wrap.clientWidth + 1; };
-        if (small) ['tight', 'tighter', 'tightest'].some(function (c) { if (!over()) return true; t.classList.add(c); return false; });
-        else if (mm('(min-width: 1101px)') && over()) t.classList.add('desk-fit');   // 桌機超寬：縮一級、數字格可換行
-        hyphenate(t, shy);
+        if (small) { if (notes) ['tight', 'tighter', 'tightest'].some(function (c) { if (!over()) return true; t.classList.add(c); return false; }); }
+        else if (mm('(min-width: 1101px)') && over()) t.classList.add('desk-fit');   // 桌機超寬（所有表格，驗收第八輪）：縮一級、表頭與數字格可換行
+        if (notes) hyphenate(t, shy);
       };
       fit();
       window.addEventListener('resize', function () { if (window.innerWidth !== fitW) fit(); });   // 手機捲動時網址列收合也會觸發 resize，寬度沒變就不重算
