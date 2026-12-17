@@ -62,7 +62,9 @@
     {{- /* 數字更正中的提示：名單在 data/corrections.yaml */ -}}
     {{- if and (eq .Section "earnings") .File }}{{ if in (default slice site.Data.corrections) .File.TranslationBaseName }}
     <div class="snapshot-note correction-note" role="note">{{ i18n "correction_note" }}</div>
-    {{- end }}{{ end }}
+    {{- else }}{{ with index (default dict site.Data.corrected) .File.TranslationBaseName }}{{ with index . $lang }}
+    <div class="snapshot-note corrected-note" role="note">{{ . }}</div>
+    {{- end }}{{ end }}{{ end }}{{ end }}
     <header class="article-header">
       <div class="art-top">
         <div class="art-badges">

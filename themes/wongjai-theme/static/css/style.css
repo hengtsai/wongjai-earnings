@@ -618,6 +618,7 @@ button { font: inherit; color: inherit; }
 .ns-title { font-size: .9rem; font-weight: 600; line-height: 1.45; color: var(--text-primary); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 /* 舊「分析」文章的快照說明（C4） */
 .snapshot-note { margin: 0 0 14px; padding: 10px 14px; border-radius: var(--radius-md); background: var(--warn-bg); color: var(--warn-fg); font-size: .88rem; font-weight: 600; line-height: 1.5; }
+.corrected-note { background: var(--bg-subtle, rgba(127,127,127,.12)); color: inherit; font-weight: 500; }
 /* 404 */
 .not-found { padding: 60px 0 30px; text-align: center; }
 .not-found h1 { font-size: 1.6rem; font-weight: 800; }

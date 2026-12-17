@@ -1,0 +1,19 @@
+# 已更正的文章：檔名（不含語言與副檔名）→ 各語言的說明，顯示在文首。
+delta-q4-2025:
+  zh-tw: "已更正（2026/12/17）：原版的營收、獲利年增率、部門、股利、資產負債與現金流數字有誤，已依公司財報整篇重寫。"
+  zh-cn: "已更正（2026/12/17）：原版的营收、获利年增率、部门、股利、资产负债与现金流数字有误，已依公司财报整篇重写。"
+  en: "Corrected (2026-12-17): the original version had errors in revenue, profit growth, segment, dividend, balance-sheet and cash-flow figures. The article has been rewritten from the company’s financial reports."
+  ja: "訂正済み（2026/12/17）：当初の記事は、売上高、利益の前年比、部門別、配当、貸借対照表、キャッシュフローの数値に誤りがありました。会社の決算資料に基づき全文を書き直しました。"
+  ko: "정정 완료(2026/12/17): 최초 기사에는 매출, 이익 증가율, 부문, 배당, 재무상태표, 현금흐름 수치에 오류가 있었습니다. 회사 재무보고서를 바탕으로 전문을 다시 작성했습니다."
+mediatek-q4-2025:
+  zh-tw: "已更正（2026/12/17）：原版的營業利益、產品線占比、資產負債與財測數字有誤，另有引述查無出處，已依公司文件整篇重寫。"
+  zh-cn: "已更正（2026/12/17）：原版的营业利益、产品线占比、资产负债与财测数字有误，另有引述查无出处，已依公司文件整篇重写。"
+  en: "Corrected (2026-12-17): the original version had errors in operating income, product-line mix, balance-sheet and guidance figures, and a quote whose source could not be found. The article has been rewritten from company documents."
+  ja: "訂正済み（2026/12/17）：当初の記事は、営業利益、製品別構成比、貸借対照表、業績見通しの数値に誤りがあり、出典を確認できない引用も含まれていました。会社の資料に基づき全文を書き直しました。"
+  ko: "정정 완료(2026/12/17): 최초 기사에는 영업이익, 제품군 비중, 재무상태표, 실적 전망 수치에 오류가 있었고 출처를 확인할 수 없는 인용문도 있었습니다. 회사 자료를 바탕으로 전문을 다시 작성했습니다."
+tsmc-2026q3:
+  zh-tw: "已更正（2026/12/17）：原版資產負債表的部分比較期數字、每股淨值、Q2 費用率與有效稅率有誤，已依公司財報更正。"
+  zh-cn: "已更正（2026/12/17）：原版资产负债表的部分比较期数字、每股净值、Q2 费用率与有效税率有误，已依公司财报更正。"
+  en: "Corrected (2026-12-17): some prior-period balance-sheet figures, book value per share, and the Q2 expense ratio and effective tax rate were wrong in the original version and have been corrected from the company’s financial reports."
+  ja: "訂正済み（2026/12/17）：当初の記事は、貸借対照表の比較期の一部、1株当たり純資産、第2四半期の費用率と実効税率に誤りがありました。会社の決算資料に基づき訂正しました。"
+  ko: "정정 완료(2026/12/17): 최초 기사에는 재무상태표의 일부 비교 기간 수치, 주당순자산, 2분기 비용률과 유효세율에 오류가 있었습니다. 회사 재무보고서를 바탕으로 정정했습니다."
