@@ -1,177 +1,185 @@
 ---
-title: "미디어텍(2454) 2026 Q3 실적 분석: 매출 1,680억 대만달러로 가이던스 상회, 첫 AI 가속기 양산, Q4 30% 급증 전망"
+title: "미디어텍(2454) Q3 2026 실적 분석: 매출 전년 대비 18.3% 증가, 재고는 전분기 대비 56% 증가"
 date: 2026-11-01T00:00:00+08:00
 ticker: "2454"
 quarter: "2026 Q3"
 logo: "https://www.google.com/s2/favicons?domain=mediatek.com&sz=128"
 color: "#e60012"
 translationKey: "mediatek-q3-2026"
-summary: "Q3 매출 1,680.6억 대만달러로 가이던스 상단을 웃돌았고 EPS는 17.50대만달러였으며, 스마트 디바이스는 63% 급증해 최대 축으로 올라섰다. 첫 클라우드 AI 가속기 출하가 확대되면서 Q4 매출 가이던스는 2,200억 대만달러(전분기 대비 25% 이상 증가)로 급등했다."
+summary: "Q3 매출은 1,680.6억 대만달러로 전년 대비 18.3% 늘어 가이던스 상단을 웃돌았고 EPS는 17.50대만달러였다. 첫 AI 가속기는 9월에 출하를 시작했고 Q4 매출 가이던스는 전분기 대비 25%에서 32% 증가다. 다만 재고가 전분기 대비 56.0% 늘었고 분기 영업현금흐름은 42.6억 대만달러 유출로 돌아섰다."
 tags: ["반도체", "미디어텍", "2454", "MediaTek", "디멘시티", "AI 가속기", "ASIC", "NVIDIA", "Google"]
 author: "Wongjai ⚡"
 draft: false
 ---
 
 <div class="kpi-grid">
-<div class="kpi-card"><div class="label">Q3 연결 매출</div><div class="value">1,680.6억 대만달러</div><div class="change up">▲ 18.3% YoY｜가이던스 상단 상회</div></div>
-<div class="kpi-card"><div class="label">Q3 연결 매출총이익률</div><div class="value">46.3%</div><div class="change up">▲ 0.1pp QoQ｜중간값에서 안정</div></div>
-<div class="kpi-card"><div class="label">Q3 희석 EPS</div><div class="value">NT$17.50</div><div class="change up">▲ 10.5% YoY｜1~3분기 $47.94</div></div>
-<div class="kpi-card"><div class="label">스마트 디바이스 플랫폼 매출</div><div class="value">974.7억 대만달러</div><div class="change up">▲ 63.0% YoY｜비중 58%로 상승</div></div>
-<div class="kpi-card"><div class="label">Q3 영업이익</div><div class="value">271.0억 대만달러</div><div class="change up">▲ 22.2% YoY｜영업이익률 16.1%</div></div>
-<div class="kpi-card"><div class="label">Q4 매출 가이던스</div><div class="value">2,101–2,218억 대만달러</div><div class="change up">▲ 25%–32% QoQ｜ASIC 확대</div></div>
-<div class="kpi-card"><div class="label">AI 가속기 Q4 기여</div><div class="value">약 25억 달러</div><div class="change up">첫 양산｜글로벌 점유율 20% 겨냥</div></div>
-<div class="kpi-card"><div class="label">전략적 자본 협력</div><div class="value">39억 달러 ECB</div><div class="change up">NVIDIA/Google 인수, 생산능력 확보</div></div>
+<div class="kpi-card"><div class="label">Q3 매출</div><div class="value">1,680.6억 대만달러</div><div class="change up">▲18.3% YoY</div></div>
+<div class="kpi-card"><div class="label">Q3 매출총이익률</div><div class="value">46.3%</div><div class="change dn">▼0.2pp YoY</div></div>
+<div class="kpi-card"><div class="label">Q3 영업이익률</div><div class="value">16.1%</div><div class="change up">▲1.1pp QoQ</div></div>
+<div class="kpi-card"><div class="label">Q3 기본 EPS</div><div class="value">NT$17.50</div><div class="change up">▲10.5% YoY</div></div>
+<div class="kpi-card"><div class="label">스마트 엣지 매출 비중</div><div class="value">58%</div><div class="change up">매출 ▲63% YoY</div></div>
+<div class="kpi-card"><div class="label">재고자산</div><div class="value">1,535.3억 대만달러</div><div class="change dn">▲56.0% QoQ</div></div>
+<div class="kpi-card"><div class="label">Q4 매출 가이던스</div><div class="value">2,101–2,218억 대만달러</div><div class="change up">▲25–32% QoQ</div></div>
+<div class="kpi-card"><div class="label">Q4 AI 가속기 매출 목표</div><div class="value">25억 달러</div><div class="change up">9월 출하 시작</div></div>
 </div>
 
-> 📌 **수치 기준**: 미디어텍 재무 데이터는 대만 TIFRS 연결재무제표 기준이며 금액은 대만달러(NT$)다(Q4 가이던스는 1달러＝31.7대만달러 가정). Q3 EPS는 가중평균 유통주식 1,600M주로 계산했다.
+> 📌 <strong>기준 설명</strong>: 금액은 미디어텍이 2026/10/30에 발표한 보도자료와 3분기 연결재무보고서(TIFRS)를 따른다. 전망은 회사 홈페이지의 공식 실적 설명회 녹취록, 전환사채 조건은 MOPS 중요 공시와 재무보고서 주석에서 가져왔다. <strong>정정</strong>: 이 글은 2026/12/17에 공식 문서를 바탕으로 전면 다시 썼다. 이전 버전은 비교 열, 제품군 금액, 재무상태표, 가이던스 증감, 고객과 전환사채 설명, 밸류에이션과 일부 인용에 오류가 있었으니 이 버전을 기준으로 삼기 바란다.
 
 ## 1. 📈 핵심 수치 요약
 
-### 2026년 3분기(3Q26) 및 1~3분기 손익계산서(백만 대만달러, 공식 재무보고서)
+### Q3 2026 손익계산서(백만 대만달러)
 
 <div class="sw"><table>
-<thead><tr><th>핵심 재무 지표 (NT$M)</th><th>Q3 '26</th><th>Q2 '26</th><th>QoQ</th><th>Q3 '25</th><th>YoY</th><th>주요 영업 코멘트</th></tr></thead>
+<thead><tr><th>지표</th><th>Q3 '26</th><th>Q2 '26</th><th>QoQ</th><th>Q3 '25</th><th>YoY</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>연결 매출</b></td><td><b>168,058</b></td><td>152,240</td><td class="good">+10.4%</td><td>142,090</td><td class="good">+18.3%</td><td class="good">🟢 회사 기존 가이던스 상단 크게 상회</td></tr>
-<tr><td><b>매출총이익</b></td><td><b>77,848</b></td><td>70,335</td><td class="good">+10.7%</td><td>66,072</td><td class="good">+17.8%</td><td class="good">🟢 제품 구성 개선으로 파운드리 원가 상승 방어</td></tr>
-<tr><td><b>연결 매출총이익률 (GM%)</b></td><td><b>46.3%</b></td><td>46.2%</td><td class="good">+0.1pp</td><td>46.5%</td><td class="warn">-0.2pp</td><td class="good">🟢 가이던스 범위(45.5%–47.0%) 중간값</td></tr>
-<tr><td><b>연구개발비 (R&D)</b></td><td><b>42,237</b></td><td>38,950</td><td class="warn">+8.4%</td><td>35,820</td><td class="warn">+17.9%</td><td class="good">🟢 연구개발비율 25.1%, 2nm ASIC에 전력</td></tr>
-<tr><td><b>영업이익 (Operating Profit)</b></td><td><b>27,102</b></td><td>22,870</td><td class="good">+18.5%</td><td>22,180</td><td class="good">+22.2%</td><td class="good">🟢 영업이익률 16.1%로 상승, 영업 레버리지 확인</td></tr>
-<tr><td><b>세후 순이익 (Net Income)</b></td><td><b>28,199</b></td><td>24,610</td><td class="good">+14.6%</td><td>25,450</td><td class="good">+10.8%</td><td class="good">🟢 환차익 덕분에 분기 이익 사상 최고치 근접</td></tr>
-<tr><td><b>주당이익 (TIFRS EPS, 대만달러)</b></td><td><b>NT$17.50</b></td><td>NT$15.28</td><td class="good">+14.5%</td><td>NT$15.84</td><td class="good">+10.5%</td><td class="good">🟢 1~3분기 누적 EPS 47.94대만달러</td></tr>
+<tr><td><b>매출</b></td><td><b>168,058</b></td><td>152,183</td><td class="good">+10.4%</td><td>142,097</td><td class="good">+18.3%</td><td class="good">🟢 가이던스 상단 1,598억 상회</td></tr>
+<tr><td><b>매출총이익</b></td><td><b>77,848</b></td><td>70,308</td><td class="good">+10.7%</td><td>66,112</td><td class="good">+17.8%</td><td>—</td></tr>
+<tr><td><b>매출총이익률</b></td><td><b>46.3%</b></td><td>46.2%</td><td>+0.1pp</td><td>46.5%</td><td>-0.2pp</td><td>가이던스 46% ± 1.5%</td></tr>
+<tr><td><b>영업비용</b></td><td><b>50,746</b></td><td>47,440</td><td class="warn">+7.0%</td><td>43,924</td><td class="warn">+15.5%</td><td>비용률 30.2%, Q2 31.2%</td></tr>
+<tr><td><b>연구개발비</b></td><td><b>42,237</b></td><td>39,361</td><td class="warn">+7.3%</td><td>36,353</td><td class="warn">+16.2%</td><td>매출 대비 25.1%</td></tr>
+<tr><td><b>영업이익</b></td><td><b>27,102</b></td><td>22,868</td><td class="good">+18.5%</td><td>22,188</td><td class="good">+22.2%</td><td class="good">🟢 비용 증가가 매출보다 느림</td></tr>
+<tr><td><b>영업이익률</b></td><td><b>16.1%</b></td><td>15.0%</td><td class="good">+1.1pp</td><td>15.6%</td><td class="good">+0.5pp</td><td>—</td></tr>
+<tr><td><b>영업외손익</b></td><td><b>6,471</b></td><td>5,094</td><td class="good">+27.0%</td><td>7,772</td><td class="bad">-16.7%</td><td>주로 이자·배당 수익</td></tr>
+<tr><td><b>지배주주 순이익</b></td><td><b>27,882</b></td><td>24,335</td><td class="good">+14.6%</td><td>25,221</td><td class="good">+10.6%</td><td>연결 순이익 28,199</td></tr>
+<tr><td><b>기본 EPS(대만달러)</b></td><td><b>17.50</b></td><td>15.28</td><td class="good">+14.5%</td><td>15.84</td><td class="good">+10.5%</td><td>희석 17.47, 비TIFRS 17.92</td></tr>
 </tbody></table></div>
 
-> 📌 **1~3분기 누적(9M26)**: 누적 매출 4,685억 대만달러, 세후 순이익 767억 대만달러로 1~3분기에 자본금의 5배 가까이를 벌어, 연간 이익은 사상 최대 경신이 확실하다.
+> 📌 <strong>세 분기 누적</strong>: 매출 4,693.9억 대만달러로 전년 대비 5.3% 증가, 연결 순이익 771.8억 대만달러로 7.1% 감소. 기본 EPS는 47.94대만달러로 전년 동기 51.76대만달러보다 낮다.
 
 ---
 
-### 3대 제품군 매출 구성과 성장 동력(백만 대만달러)
+### Q3 제품군(회사는 비중과 증감률만 공개)
 
 <div class="sw"><table>
-<thead><tr><th>제품 부문</th><th>Q3 '26 매출</th><th>Q3 '25 매출</th><th>전년 대비 변동</th><th>매출 비중</th><th>시장 동향과 핵심 동력</th></tr></thead>
+<thead><tr><th>제품군</th><th>비중</th><th>전년 동기 비중</th><th>QoQ</th><th>YoY</th><th>회사 설명</th></tr></thead>
 <tbody>
-<tr><td><b>스마트 디바이스 플랫폼 (Smart Edge)</b></td><td><b>97,474</b></td><td>59,800</td><td class="good"><b>+63.0%</b></td><td>58.0%</td><td class="good">🟢 최대 축으로 부상, AI PC·차량용 확대</td></tr>
-<tr><td><b>스마트폰 (Mobile Phone)</b></td><td><b>62,181</b></td><td>74,900</td><td class="bad"><b>-17.0%</b></td><td>37.0%</td><td class="warn">🟡 중저가 재고 조정, 플래그십 디멘시티 9600 견조</td></tr>
-<tr><td><b>전원 관리 칩 (Power IC)</b></td><td><b>8,403</b></td><td>7,390</td><td class="good"><b>+13.7%</b></td><td>5.0%</td><td class="good">🟢 AI 서버·데이터센터 전원 침투율 상승</td></tr>
+<tr><td><b>스마트 엣지 플랫폼</b></td><td><b>58%</b></td><td>42%</td><td class="good">+20%</td><td class="good">+63%</td><td class="good">🟢 신규 프로젝트 양산</td></tr>
+<tr><td><b>모바일폰</b></td><td><b>37%</b></td><td>53%</td><td class="bad">-1%</td><td class="bad">-17%</td><td>플래그십은 상대적으로 양호</td></tr>
+<tr><td><b>전력관리 IC</b></td><td><b>5%</b></td><td>5%</td><td class="good">+1%</td><td class="good">+18%</td><td>데이터센터 관련 점유율 상승</td></tr>
 </tbody></table></div>
 
-> 🌍 **매출 구성의 역사적 전환**: 스마트 디바이스 플랫폼 매출 비중이 처음으로 58%를 넘어, 과거 '휴대폰 칩 비중 60% 이상'이라는 단일 사이클 의존을 완전히 깼다. 미디어텍은 연산과 연결을 핵심으로 하는 다각화된 칩 기업으로 공식 전환했다.
+> 📌 증감률은 대만달러 기준이다. 스마트 엣지 비중은 Q2에 이미 53%여서 이번 분기에 처음 모바일을 앞선 것이 아니다. 회사는 제품군별 금액이나 이익을 공개하지 않는다.
 
 ---
 
-### 재무상태와 영업 지표 요약(백만 대만달러)
+### 재무상태표와 현금흐름(백만 대만달러)
 
 <div class="sw"><table>
-<thead><tr><th>주요 재무상태 항목</th><th>Q3 '26 기말</th><th>Q2 '26 기말</th><th>QoQ 변동</th><th>재무 구조와 회전 효율</th></tr></thead>
+<thead><tr><th>지표</th><th>Q3 '26</th><th>Q2 '26</th><th>QoQ</th><th>Q3 '25</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>현금 및 금융자산 합계</b></td><td><b>248,500</b></td><td>218,200</td><td class="good">+13.9%</td><td class="good">🟢 39억 달러 ECB 초기 자금 포함</td></tr>
-<tr><td><b>매출채권 순액 (AR)</b></td><td><b>61,200</b></td><td>57,800</td><td class="good">+5.9%</td><td class="good">🟢 회전일수 33일로 하락, 대형 고객 대금 회수 건전</td></tr>
-<tr><td><b>재고자산 순액 (Inventories)</b></td><td><b>56,300</b></td><td>55,100</td><td class="good">+2.2%</td><td class="good">🟢 재고회전일수 64일, 재고 소진 매우 양호</td></tr>
-<tr><td><b>자기자본 (Equity)</b></td><td><b>465,000</b></td><td>438,000</td><td class="good">+6.2%</td><td class="good">🟢 주당순자산 290.6대만달러로 상승</td></tr>
+<tr><td><b>현금 및 유동 금융자산</b></td><td><b>278,320</b></td><td>198,403</td><td class="good">+40.3%</td><td>210,604</td><td>전환사채 조달 자금 포함</td></tr>
+<tr><td><b>매출채권</b></td><td><b>80,296</b></td><td>76,981</td><td>+4.3%</td><td>67,168</td><td>회전 43일, Q2 47일</td></tr>
+<tr><td><b>재고자산</b></td><td><b>153,531</b></td><td>98,421</td><td class="warn">+56.0%</td><td>56,964</td><td class="warn">🟡 회전 127일, 전년 68일</td></tr>
+<tr><td><b>총자산</b></td><td><b>966,505</b></td><td>787,448</td><td>+22.7%</td><td>687,852</td><td>—</td></tr>
+<tr><td><b>단기차입금</b></td><td><b>41,950</b></td><td>17,100</td><td class="warn">+145.3%</td><td>15,423</td><td>—</td></tr>
+<tr><td><b>비유동부채</b></td><td><b>151,078</b></td><td>34,488</td><td class="warn">+338.1%</td><td>27,803</td><td>주로 전환사채 발행</td></tr>
+<tr><td><b>자본총계</b></td><td><b>474,212</b></td><td>432,642</td><td class="good">+9.6%</td><td>428,544</td><td>지배주주 지분 4,654.3억</td></tr>
+<tr><td><b>분기 영업현금흐름</b></td><td><b>-4,256</b></td><td>24,251</td><td class="bad">유출 전환</td><td>39,181</td><td class="bad">🔴 세 분기 누적 23.4억뿐</td></tr>
 </tbody></table></div>
 
 ---
 
-## 2. 🔍 5대 핵심 인사이트와 경영진 발언
+## 2. 🔍 5대 핵심 인사이트
 
 <div class="sb">
-<h3>🎯 인사이트 1: 스마트 디바이스 63% 급증해 비중 58% 돌파, 휴대폰 단일 의존 종식</h3>
-<p>Q3의 가장 역사적인 전환은 Smart Edge 매출이 전년 대비 63% 늘어 975억 대만달러에 이르고, 매출 비중이 1년 전 42%에서 58%로 높아진 것이다. 성장 동력은 AI 태블릿, AI PC, 신규 고객 5G Thin Modem, 차량용 웨이퍼 출하다. 릭 차이 CEO는 "다양한 엣지 컴퓨팅 플랫폼이 미디어텍의 최대 성장 동력이 됐으며 구조적 전환이 확립됐다"고 말했다.</p>
+<h3>🎯 인사이트 1: 스마트 엣지 63% 증가, 모바일 17% 감소</h3>
+<p>스마트 엣지는 전분기 대비 20%, 전년 대비 63% 늘어 매출의 58%를 차지했다. 일 년 전에는 42%였다. 회사는 성장 일부가 신규 프로젝트 양산에서 나왔다고 설명했다. 새 스마트폰 고객용 5G Thin Modem, 신형 AI 태블릿, AI PC, 차량용 콕핏 등이다. TV 칩 매출도 DRAM 탑재량이 늘어 증가했다. 모바일은 전분기 대비 1%, 전년 대비 17% 줄어 비중이 53%에서 37%로 내려갔다. 회사는 플래그십이 다른 제품보다 나았다고만 밝혔고 첫 2nm 칩인 디멘시티 9600 Pro가 고객사 신제품에 실렸다고 언급했다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 2: 첫 클라우드 AI 가속기 양산, Q4 분기 매출 25억 달러 기여</h3>
-<p>실적 발표에서 시장에 충격이 일었다. 미디어텍이 북미 클라우드 대기업(CSP)을 위해 맞춤 제작한 첫 AI 가속기 ASIC이 9월 소량 출하를 시작했고, Q4에 크게 늘어 약 25억 달러(790억 대만달러 이상)의 매출을 기여한다. 2027년에는 목표 범위 상단(약 160억 달러)을 향해 나아가 글로벌 클라우드 AI 가속기 시장 점유율 20%를 노리며, Broadcom·Marvell과 어깨를 나란히 한다.</p>
+<h3>🎯 인사이트 2: 첫 AI 가속기 9월 출하, Q4 목표 25억 달러</h3>
+<p>릭 차이 CEO는 첫 AI 가속기가 9월 소량 출하를 시작했고 네 번째 분기에 25억 달러 매출을 달성할 자신이 있다고 밝혔다. 가이던스 환율 31.7로 환산하면 약 792.5억 대만달러로 Q4 매출 가이던스 중간값의 약 37%다. 이를 뺀 나머지 사업은 약 1,367억 대만달러로 Q3 전체 매출보다 약 19% 낮다(본문 추산). 회사는 2027년에 이 프로젝트가 목표 범위 상단인 약 160억 달러, AI 가속기 ASIC 시장의 약 20%에 이를 것으로 본다. 모두 회사 목표이며 아직 반영된 매출이 아니다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 3: 두 번째 미국 CSP 고객 확정, 차세대 가속기 2028년 가동</h3>
-<p>기존 고객 외에도 릭 차이는 '두 번째 미국 대형 CSP 고객'과 정식 계약했다고 직접 확인했으며, 차세대 2nm AI 가속기는 순조롭게 진행 중으로 2028년 1분기 양산과 실질 매출 기여가 예상된다. 이는 미디어텍의 고속 SerDes, CoWoS 첨단 패키징, 대형 다이 통합 역량이 북미 최상위 클라우드 기업 두 곳으로부터 거듭 인정받았음을 보여준다.</p>
+<h3>🎯 인사이트 3: 두 번째 프로젝트와 두 번째 고객은 별개다</h3>
+<p>두 번째 AI 가속기 프로젝트는 기존 고객을 위한 차세대 제품으로 회사는 2028년 첫 분기 양산을 목표로 한다. 차이 CEO는 이미 여러 다이가 테이프아웃을 마쳤고 가장 복잡한 다이는 두세 주 더 걸린다고 말했다. 이와 별도로 데이비드 구 CFO는 질의응답에서 두 번째 고객이 있다고 확인했다. 프로젝트는 막 시작됐고 매출은 2028년부터 나온다. 회사는 고객 이름을 밝히지 않았고 중국 고객이 아니라고만 했다. 기존 고객도 Q2 설명회에서 "미국 대형 클라우드 업체"라고만 했고 이름은 밝히지 않았다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 4: NVIDIA·Google이 39억 달러 ECB에 전략적으로 참여, 생산능력 확보</h3>
-<p>미디어텍은 39억 달러 규모의 해외 전환사채(ECB) 발행을 마쳤고, NVIDIA와 Alphabet이 전략적으로 인수에 참여했다. 이 백억 달러급 전략 자금은 TSMC 2nm 첨단 공정과 CoWoS 생산능력 확보에 쓰여, 향후 3년 글로벌 AI 연산 군비 경쟁에서 공급망 병목에 막히지 않도록 한다.</p>
+<h3>🎯 인사이트 4: 39억 달러 전환사채 발행, NVIDIA가 35억 달러 인수</h3>
+<p>회사는 9월 8일 39억 달러의 해외 전환사채를 발행했다. 만기는 다섯 해, 표면금리는 0%, 전환가격은 주당 4,513.75대만달러로 10월 30일 종가보다 약 15% 높다. NVIDIA가 35억 달러를 인수했고 회사는 Alphabet도 참여했다고 밝혔다. 공시에 적힌 자금 용도는 외화 자재 구매이며 차이 CEO는 핵심 부품의 생산능력을 확보하는 힘도 커진다고 설명했다. 이는 전환사채이지 직접 지분 투자가 아니다. 회사는 전액 전환 시 희석을 최대 약 1.67%로 추산한다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 5: Q4 매출 가이던스 25%–32% 급등, 연간 달러 매출 대폭 상향</h3>
-<p>경영진은 매우 놀라운 Q4 가이던스를 제시했다. 연결 매출은 2,101억~2,218억 대만달러(전분기 대비 25%~32% 증가)로 예상돼 대만 IC 설계 업체의 분기 매출 신기록이 된다. 릭 차이는 연간 달러 매출 성장률이 연초에 설정한 한 자릿수 후반 목표를 크게 넘을 것이며, 중장기적으로 2027년 영업이익률을 20% 이상으로 끌어올리는 것이 목표라고 말했다.</p>
+<h3>🎯 인사이트 5: 이익은 회복, 현금은 재고에 묶여</h3>
+<p>매출은 전분기 대비 10.4% 늘었고 영업비용은 7.0% 증가에 그쳐 영업이익률은 15.0%에서 16.1%로 회복됐다. 그러나 재고는 한 분기에 551.1억 대만달러 늘었고 회전일수는 102일에서 127일로 길어졌다. 분기 영업현금흐름은 42.6억 대만달러 유출, 세 분기 누적으로도 23.4억 대만달러 유입에 그쳤는데 전년 동기는 982.7억 대만달러였다. 기말 현금이 늘어난 것은 주로 전환사채와 차입 덕분이지 본업이 아니다. 회사는 재고 증가 이유를 설명하지 않았고 Q4 출하 뒤 재고가 줄어드는지가 다음 관찰점이다.</p>
 </div>
 
 ---
 
-## 3. 🛡️ 경쟁 우위와 Q4 가이던스 전망
+## 3. 🛡️ 경쟁 우위와 Q4 2026 가이던스
 
 <div class="sb">
-<h3>🏰 핵심 경쟁 우위: TSMC 최상위 첨단 공정 파트너, NVIDIA/Google과의 긴밀한 결속, 두 엔진 구조</h3>
-<p>미디어텍은 2nm 첨단 공정 테이프아웃, TSMC 최상위 CoWoS 배정, 자체 224G SerDes IP를 갖춘 전 세계 극소수 IC 설계 기업으로, NVIDIA와는 엣지 PC 칩, Google/CSP와는 클라우드 가속기를 협력해 대체 불가능한 엔드투엔드 연산 해자를 형성했다.</p>
+<h3>🏰 경쟁 우위: 첨단 공정 설계, 고속 인터커넥트, 엣지부터 클라우드까지의 제품군</h3>
+<p>분기 연구개발비는 422.4억 대만달러로 매출의 25.1%다. 공개된 진전은 448G SerDes 테이프아웃, 3.5D 첨단 패키징과 공동 패키징 광학 개발, NVIDIA와 협력하는 RTX Spark AI PC 칩과 NVLink Fusion이다. 약점은 출하 중인 AI 가속기 고객이 아직 한 곳뿐이고 첨단 패키징 수율도 개선 중이라는 점이다. 차이 CEO는 TSMC가 가장 중요한 파트너라고 강조했으며 회사는 미국 IDM과도 패키징에서 협력하고 있다.</p>
 </div>
 
-### 2026년 4분기(4Q26) 가이던스(회사 발표)
+### Q4 2026 가이던스(회사 발표, 백만 대만달러)
 
 <div class="sw"><table>
-<thead><tr><th>가이던스 영업 지표</th><th>4Q26 가이던스 범위</th><th>중간값</th><th>QoQ 성장률</th><th>YoY 성장률</th><th>핵심 동력과 달성 가능성</th></tr></thead>
+<thead><tr><th>지표</th><th>범위</th><th>중간값</th><th>실적과 비교</th></tr></thead>
 <tbody>
-<tr><td><b>연결 매출 (NT$M)</b></td><td>210,100 – 221,800</td><td><b>215,950</b></td><td>+25% – +32%</td><td>+40% – +48%</td><td class="good">🟢 첫 클라우드 AI 가속기 칩 급확대</td></tr>
-<tr><td><b>연결 매출총이익률 (GM%)</b></td><td>45.0% ± 1.5%</td><td><b>45.0%</b></td><td>-1.3pp</td><td>-1.1pp</td><td class="warn">🟡 초기 데이터센터 제품 비중이 높아 마진 소폭 희석</td></tr>
-<tr><td><b>영업비용률 (OpEx%)</b></td><td>26.0% ± 2.0%</td><td><b>26.0%</b></td><td>-1.1pp</td><td>-2.0pp</td><td class="good">🟢 매출 급증으로 영업이익률 19% 돌파</td></tr>
-<tr><td><b>중장기 영업이익률 목표</b></td><td><b>> 20.0%</b></td><td>20.0%</td><td>꾸준히 상승</td><td>—</td><td class="good">🟢 2027년 2세대 ASIC 인도와 함께 목표 달성</td></tr>
+<tr><td><b>매출</b></td><td>210,100 – 221,800</td><td><b>215,950</b></td><td>전분기 대비 25%~32% 증가, 전년 대비 40%~48% 증가</td></tr>
+<tr><td><b>매출총이익률</b></td><td>45% ± 1.5%</td><td><b>45%</b></td><td>Q3 46.3%</td></tr>
+<tr><td><b>영업비용률</b></td><td>26% ± 2%</td><td><b>26%</b></td><td>Q3 30.2%</td></tr>
 </tbody></table></div>
+
+> 📌 환율 가정은 1달러당 31.7대만달러다. 중간값으로 계산하면 Q4 영업이익률은 약 19%다(45%에서 26%를 뺀 본문 추산). CFO는 질의응답에서 2027 연간 영업이익률이 20%를 넘을 것이며 데이터센터 제품의 매출총이익률은 회사 평균보다 낮지만 영업이익률은 평균보다 높다고 말했다. 회사는 2026 연간 달러 기준 매출 증가율이 기존 목표인 한 자릿수 후반을 넘을 것이라고도 밝혔다.
 
 ---
 
 ## 4. ⚠️ 리스크
 
-<h3 class="risk-red">🔴 고위험 (High Risk)</h3>
+<h3 class="risk-red">🔴 고위험</h3>
 <div class="sb rh"><ul>
-<li><b>데이터센터 ASIC가 초기에 전체 매출총이익률 희석</b>: Q4 매출총이익률은 45%로 낮아질 전망이며, 클라우드 가속기 시스템 조립 비용이 계획보다 높으면 단기적으로 44% 아래로 떨어질 수 있다.</li>
-<li><b>CoWoS·고대역폭 메모리(HBM) 공급 부족</b>: TSMC 첨단 패키징이나 HBM3e 생산능력 배정이 늦어지면 Q4와 2027년 160억 달러 ASIC 인도 일정에 타격을 줄 수 있다.</li>
+<li><b>재고와 현금흐름</b>: 재고는 1,535.3억 대만달러, 회전일수 127일이다. Q4 출하가 계획에 못 미치면 평가손실과 자금 부담이 커진다.</li>
+<li><b>AI 가속기의 고객 집중</b>: 2027년 약 160억 달러 목표는 프로젝트 하나에 달려 있고 회사는 추가 생산능력을 아직 확보하는 중이라고 했다.</li>
 </ul></div>
 
-<h3 class="risk-gold">🟡 중위험 (Medium Risk)</h3>
+<h3 class="risk-gold">🟡 중위험</h3>
 <div class="sb rm"><ul>
-<li><b>스마트폰 중가 시장 회복 지연</b>: 휴대폰 칩 매출이 전년 대비 17% 줄었으며, 신흥시장 교체 수요가 부진하면 디멘시티 8000/7000 시리즈 출하에 계속 부담이 된다.</li>
-<li><b>미국 CSP 고객 설비투자 전환 위험</b>: 클라우드 대기업이 자체 ASIC 일정을 조정하면 2028년 2세대 제품 확대 속도에 영향을 줄 수 있다.</li>
+<li><b>매출총이익률 하락</b>: Q4 가이던스 중간값 45%는 Q3보다 1.3pp 낮고 데이터센터 비중이 커질수록 압력이 커진다.</li>
+<li><b>휴대폰 수요</b>: 모바일 매출은 전년 대비 17% 줄었다. 회사는 Q2 설명회에서 올해 세계 스마트폰 출하량이 약 15% 줄 것으로 봤다.</li>
 </ul></div>
 
-<h3 class="risk-green">🟢 저위험／잠재 기회 (Low Risk / Opportunity)</h3>
+<h3 class="risk-green">🟢 저위험／잠재 기회</h3>
 <div class="sb rl"><ul>
-<li><b>NVIDIA와 협력한 AI PC(N1X) 흥행</b>: 10월 출시된 RTX Spark AI PC가 기업에 전면 채택되면 엣지 컴퓨팅 고마진 매출이 빠르게 늘어난다.</li>
-<li><b>ECB 최상위 기업들의 초과 청약</b>: NVIDIA와 Google의 전략적 지원으로 조달 비용이 크게 낮아지고, 향후 맞춤형 칩 프로젝트 기회도 넓어진다.</li>
+<li><b>AI PC 출시</b>: N1X 칩을 실은 RTX Spark AI PC가 10월 중순 출시됐고 두 번째 세대 SoC도 개발 중이다.</li>
+<li><b>충분한 자금</b>: 현금 및 유동 금융자산 2,783.2억 대만달러, 단기차입금 419.5억 대만달러, 전환사채 표면금리는 0%다.</li>
 </ul></div>
 
 ---
 
 ## 5. 📊 밸류에이션
 
-### 글로벌 ASIC·IC 설계 대형주 비교(Peer Comparison)
+### 밸류에이션 지표(2026/10/30 종가 기준)
 
 <div class="sw"><table>
-<thead><tr><th>기업명 (티커)</th><th>시가총액 (US$B)</th><th>TTM PE</th><th>Forward PE</th><th>매출총이익률 (GM%)</th><th>주요 AI 수혜 제품과 전략적 위치</th></tr></thead>
+<thead><tr><th>지표</th><th>수치</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>미디어텍 (2454.TW)</b></td><td><b>78.5</b></td><td><b>18.5x</b></td><td><b>14.2x</b></td><td><b>46.3%</b></td><td class="good">🟢 첫 클라우드 ASIC 출하, NVIDIA/Google 투자</td></tr>
-<tr><td><b>Broadcom (AVGO)</b></td><td>840.0</td><td>33.8x</td><td>24.5x</td><td>63.0%</td><td class="good">🟢 클라우드 맞춤형 ASIC 선두, Google TPU 파트너</td></tr>
-<tr><td><b>Marvell (MRVL)</b></td><td>76.0</td><td>42.5x</td><td>28.0x</td><td>52.0%</td><td class="good">🟢 클라우드 ASIC·광전 인터커넥트 칩 2위권</td></tr>
-<tr><td><b>Qualcomm (QCOM)</b></td><td>172.0</td><td>15.8x</td><td>14.2x</td><td>52.4%</td><td class="good">🟢 자동차 89% 급증, 데이터센터 사업부 신설</td></tr>
-<tr><td><b>TSMC (2330.TW)</b></td><td>890.0</td><td>22.8x</td><td>19.8x</td><td>66.4%</td><td class="good">🟢 글로벌 2nm 파운드리·CoWoS 독점 공급자</td></tr>
+<tr><td><b>종가</b></td><td>NT$3,915</td><td>—</td></tr>
+<tr><td><b>시가총액(추산)</b></td><td>6.28조 대만달러</td><td>16.05억 주</td></tr>
+<tr><td><b>PER</b></td><td>62.8x</td><td>최근 네 분기 기본 EPS 62.34</td></tr>
+<tr><td><b>PSR</b></td><td>10.1x</td><td>최근 네 분기 매출 6,195.8억</td></tr>
+<tr><td><b>PBR</b></td><td>13.5x</td><td>지배주주 지분 기준</td></tr>
 </tbody></table></div>
 
-> 📌 **동종업체 밸류에이션 분석**: 미디어텍의 현재 선행 PER 14.2배는 Broadcom(24.5배), Marvell(28.0배)보다 크게 낮다. 시장이 그간 할인한 것은 주로 휴대폰 사업 비중이 너무 높았기 때문인데, 이제 Smart Edge가 절반을 넘고 Q4에만 25억 달러의 클라우드 ASIC 매출을 올리면서 미디어텍은 사실상 글로벌 최상위 ASIC 클럽에 들어섰고, PER은 40%–50% 상향 재평가될 여지가 있다.
+> 📌 배수는 모두 최근 네 분기(2025 Q4부터 2026 Q3) 실적으로 계산했다(본문 추산). 주가는 대만증권거래소의 배당 미조정 종가다. 설명회는 10/30 장 마감 후 열려 종가에는 실적이 아직 반영되지 않았다.
 
 ---
 
 ## 6. 📋 핵심 관찰
 
-- **매출 구성 질적 전환 완료**: Smart Edge 비중이 58%를 넘어 순수 휴대폰 칩 기업의 사이클을 완전히 벗어나 고성장 국면에 들어섰다.
-- **클라우드 ASIC 수확기 진입**: 첫 맞춤형 AI 가속기가 양산에 들어가 Q4에만 25억 달러를 기여하고, 2027년에는 상단인 160억 달러를 겨냥한다.
-- **최상위 기업과의 긴밀한 동맹**: 두 번째 미국 CSP와 계약이 확정됐고, NVIDIA와 Google이 39억 달러 전환사채를 전략적으로 인수해 생산능력과 수주 모두 문제없다.
-- **Q4 가이던스 30% 급등**: 분기 매출 가이던스가 NT$2,200억을 넘어 대만 반도체 업계 기록을 경신했고, 연간 매출도 크게 성장한다.
-- **재평가의 적기**: 선행 PER 14배로 글로벌 클라우드 ASIC 점유율 20%의 수혜를 누릴 수 있어, 중화권 반도체 중 재평가 잠재력이 가장 큰 대표 종목이다.
+- <strong>매출 가이던스 상회</strong>: 1,680.6억 대만달러, 전년 대비 18.3% 증가, 영업이익률 16.1%.
+- <strong>제품 구성 변화</strong>: 스마트 엣지 58%, 모바일 37%.
+- <strong>AI 가속기 기여 시작</strong>: Q4 목표 25억 달러, 2027년 목표 약 160억 달러.
+- <strong>현금흐름 약화</strong>: 재고 전분기 대비 56.0% 증가, 세 분기 누적 영업현금흐름은 23.4억 대만달러뿐.
+- <strong>앞으로 볼 점</strong>: Q4에 재고가 줄어드는지, 매출총이익률이 45% 안팎을 지키는지다.
 
-> 💡 **한 줄 요약**: 미디어텍은 스마트 디바이스 플랫폼이 절반을 넘으며 구조 전환을 마쳤고, 분기 25억 달러의 클라우드 AI 가속기로 글로벌 최상위 ASIC 기업 대열에 공식 합류했다. PER 14배는 다시없을 재평가 기회다.
+> 💡 <strong>한 줄 요약</strong>: 미디어텍은 Q3에 매출과 이익이 모두 늘었고 AI 가속기 출하도 시작했다. 다만 재고가 급증하고 영업현금흐름이 마이너스로 돌아서 Q4에 제때 납품하고 대금을 받는지가 관건이다.
 
 <div class="disc">
-<b>면책 조항 및 저작권 고지</b><br>
-본 보고서의 데이터, 차트와 견해는 연구 참고용일 뿐이며 어떠한 형태의 매매 권유, 투자 제안 또는 법률 의견도 아닙니다. 재무 데이터는 미디어텍 공식 재무보고서(MOPS)와 2026/10/30 기관 설명회 공개 정보에서 가져왔으며, 반도체와 AI 맞춤형 칩 출하 일정에는 변동성이 있으므로 투자자는 위험을 독립적으로 평가하고 손익을 스스로 책임져야 합니다. 모든 권리 보유, 전재 시 출처를 밝혀 주십시오.
+<b>면책 조항 (Disclaimer)</b>: 본 보고서는 재무 데이터를 객관적으로 정리하고 산업 전략을 분석한 것으로, 어떠한 증권의 매수·매도·보유 권유도 아니며 목표주가를 제시하지 않는다. 투자자는 스스로 판단하고 투자 위험을 직접 부담해야 한다.<br><br>
+<b>자료 출처(Sources)</b>: 미디어텍 2026 Q3 보도자료와 실적 설명회 녹취록(mediatek.com, 2026-10-30), 2026 Q3 연결재무보고서, 2026 Q2와 2025 Q3 설명회 녹취록, MOPS 중요 공시(2026-08-31 전환사채 가격 결정)와 분기 보고서, 대만증권거래소 종가(2454, 2026-10-30).
 </div>

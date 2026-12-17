@@ -108,7 +108,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 3: A 2026 to 2028 timeline for data center ASICs</h3>
-<p>The company says data center ASIC revenue will exceed $1B in 2026 and reach multiple billions in 2027, with a follow-on project starting to contribute in 2028. In Q&A, Tsai roughly raised the 2028 serviceable market from $50B to $70B and called a 10% to 15% share a "rather safe estimate"; asked whether ASICs could be 20% of 2027 revenue, Tsai said there was a reasonable chance. These are company views, not booked results.</p>
+<p>The company says data center ASIC revenue will exceed $1B in 2026 and reach multiple billions in 2027, with a follow-on project starting to contribute in 2028. In Q&A, Tsai roughly put the 2028 serviceable market at $50B to $70B, up from about $50B, a personal estimate made without detailed analysis, and called a 10% to 15% share a "rather safe estimate"; asked whether ASICs could be 20% of 2027 revenue, Tsai said there was a reasonable chance. These are company views, not booked results.</p>
 </div>
 
 <div class="sb">
