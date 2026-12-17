@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q4 売上高ガイダンス</div><div class="value">150-160億ドル</div><div class="change wn">▼ 中央値 -6.1%｜Fab 28の影響</div></div>
 </div>
 
-> 📌 **数値の前提**：Q3は2026-09-26まで、希薄化後株式数は**5,307M**（YoY +17.1%、CHIPS法に基づく出資と8月の$23Bの増資を含む）。データは公式Form 8-Kと10-Qによる。<strong>訂正</strong>：2026/12/18に訂正した。旧版は2025 Q4のNon-GAAP EPSを$0.13（正しくは$0.15）と記載し、そのためQ4ガイダンスの前年同期比を92.3%（正しくは66.7%）、過去四四半期のPERを42.8x（正しくは42.2x）としていた。同業比較表ではNVIDIAの売上高成長率を70–80%（正しくは105.9%）、Broadcomを40–45%（正しくは85.5%）と記載していた。出典のない同業の予想PERと時価総額順位は削除した。
+> 📌 **数値の前提**：Q3は2026-09-26まで、希薄化後株式数は**5,307M**（YoY +17.1%、CHIPS法に基づく出資と8月の$23Bの増資を含む）。データは公式Form 8-Kと10-Qによる。<strong>訂正（2026/12/18）</strong>：2025 Q4のNon-GAAP EPSは正しくは$0.15（旧版は$0.13）。これに伴いQ4ガイダンスの前年同期比を66.7%、過去四四半期のPERを42.2xに改めた。同業の売上高成長率はNVIDIAを105.9%、Broadcomを85.5%に改めた。出典のない同業の予想PERと時価総額順位は削除した。
 
 ## 1. 📈 主要数値の概要
 
@@ -176,7 +176,7 @@ draft: false
 <tr><td><b>Non-GAAP TTM EPS / PE</b></td><td><b>US$1.38 / 42.2倍</b></td><td>US$1.38 / 66.7倍</td><td class="warn">🟡 GAAP TTM EPSは-$2.41（Q2のエスクロー株の評価損が重荷）</td></tr>
 <tr><td><b>FY2026E 予想EPS / PER</b></td><td><b>US$1.48 / 39.4倍</b></td><td>US$1.48 / 62.2倍</td><td class="warn">🟡 9M26の累計Non-GAAP EPS $1.23＋Q4会社ガイダンス$0.25</td></tr>
 <tr><td><b>EV / EBITDA（Q3年換算）</b></td><td><b>~12.2x</b></td><td>~19.3x</td><td class="good">🟢 Q3のNon-GAAP営業利益（$3.23B）＋D&A（$3.04B）を年換算して約$25.1B</td></tr>
-<tr><td><b>P/B Ratio（PBR）</b></td><td><b>2.69倍</b>（BPS $21.65）</td><td>4.25x</td><td class="good">🟢 資本集約型IDMとして妥当なレンジに戻り、高い減価償却が強い営業レバレッジを生む</td></tr>
+<tr><td><b>P/B Ratio（PBR）</b></td><td><b>2.69倍</b>（BPS $21.65）</td><td>4.25x</td><td>株価÷1株当たり純資産</td></tr>
 </tbody></table></div>
 
 <div class="sw"><table>

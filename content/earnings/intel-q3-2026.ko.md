@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q4 매출 가이던스</div><div class="value">150-160억 달러</div><div class="change wn">▼ 중간값 -6.1%｜Fab 28 충격</div></div>
 </div>
 
-> 📌 **수치 기준**: Q3는 2026-09-26 기준이며, 희석 주식 수 **5,307M**(YoY +17.1%, CHIPS법 지분 투자와 8월 $23B 증자 포함), 데이터는 공식 Form 8-K와 10-Q에서 가져왔다. <strong>정정</strong>: 2026/12/18에 정정했다. 이전 버전은 2025 Q4 Non-GAAP EPS를 $0.13(정확한 값은 $0.15)로 적어 Q4 가이던스 증가율을 92.3%(정확한 값은 66.7%), 최근 네 개 분기 PER을 42.8x(정확한 값은 42.2x)로 적었다. 동종업계 표에서는 NVIDIA 매출 증가율을 70–80%(정확한 값은 105.9%), Broadcom을 40–45%(정확한 값은 85.5%)로 적었다. 출처가 없는 동종업계 선행 PER과 시가총액 순위는 삭제했다.
+> 📌 **수치 기준**: Q3는 2026-09-26 기준이며, 희석 주식 수 **5,307M**(YoY +17.1%, CHIPS법 지분 투자와 8월 $23B 증자 포함), 데이터는 공식 Form 8-K와 10-Q에서 가져왔다. <strong>정정(2026/12/18)</strong>: 2025 Q4 Non-GAAP EPS의 정확한 값은 $0.15(이전 $0.13)이며, 이에 따라 Q4 가이던스 증가율을 66.7%, 최근 네 개 분기 PER을 42.2x로 고쳤다. 동종업계 매출 증가율은 NVIDIA 105.9%, Broadcom 85.5%로 고쳤다. 출처가 없는 동종업계 선행 PER과 시가총액 순위는 삭제했다.
 
 ## 1. 📈 핵심 수치 요약
 
@@ -176,7 +176,7 @@ draft: false
 <tr><td><b>Non-GAAP TTM EPS / PE</b></td><td><b>US$1.38 / 42.2배</b></td><td>US$1.38 / 66.7배</td><td class="warn">🟡 GAAP TTM EPS -$2.41(Q2 에스크로 주식 평가손실 영향)</td></tr>
 <tr><td><b>FY2026E 예상 EPS / PER</b></td><td><b>US$1.48 / 39.4배</b></td><td>US$1.48 / 62.2배</td><td class="warn">🟡 9M26 누적 Non-GAAP EPS $1.23 + Q4 공식 가이던스 $0.25</td></tr>
 <tr><td><b>EV / EBITDA(Q3 연환산)</b></td><td><b>~12.2x</b></td><td>~19.3x</td><td class="good">🟢 Q3 Non-GAAP 영업이익($3.23B) + D&A($3.04B) 연환산 약 $25.1B</td></tr>
-<tr><td><b>P/B Ratio(주가순자산비율)</b></td><td><b>2.69배</b>(BPS $21.65)</td><td>4.25x</td><td class="good">🟢 자본집약형 IDM의 합리적 범위로 회귀, 높은 감가상각이 강한 영업 레버리지</td></tr>
+<tr><td><b>P/B Ratio(주가순자산비율)</b></td><td><b>2.69배</b>(BPS $21.65)</td><td>4.25x</td><td>주가÷주당순자산</td></tr>
 </tbody></table></div>
 
 <div class="sw"><table>

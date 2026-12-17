@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q4 营收指引</div><div class="value">US$150-160亿</div><div class="change wn">▼ 中值 -6.1%｜Fab 28 冲击</div></div>
 </div>
 
-> 📌 **口径说明**：Q3 统计截至 2026-09-26，稀释流通股数 **5,307M**（YoY +17.1%，含 CHIPS Act 入股与 8 月 $23B 增发），数据取自官方 Form 8-K 与 10-Q。**更正**：2026/12/18 更正，原版把 2025 Q4 的 Non-GAAP EPS 写成 $0.13（应为 $0.15），Q4 指引同比因此写成 92.3%（应为 66.7%），过去四季市盈率写成 42.8x（应为 42.2x）；同业表 NVIDIA 营收同比写成 70–80%（应为 105.9%）、Broadcom 写成 40–45%（应为 85.5%）。没有出处的同业预估市盈率与市值排名已删除。
+> 📌 **口径说明**：Q3 统计截至 2026-09-26，稀释流通股数 **5,307M**（YoY +17.1%，含 CHIPS Act 入股与 8 月 $23B 增发），数据取自官方 Form 8-K 与 10-Q。**更正（2026/12/18）**：2025 Q4 Non-GAAP EPS 应为 $0.15（原写 $0.13），Q4 指引同比因此改为 66.7%，过去四季市盈率改为 42.2x；同业营收同比改为 NVIDIA 105.9%、Broadcom 85.5%。没有出处的同业预估市盈率与市值排名已删除。
 
 ## 1. 📈 核心数据速览
 
@@ -176,7 +176,7 @@ draft: false
 <tr><td><b>Non-GAAP TTM EPS / PE</b></td><td><b>US$1.38 / 42.2x</b></td><td>US$1.38 / 66.7x</td><td class="warn">🟡 GAAP TTM EPS 为 -$2.41（受 Q2 托管股估值损失拖累）</td></tr>
 <tr><td><b>FY2026E 预估 EPS / PE</b></td><td><b>US$1.48 / 39.4x</b></td><td>US$1.48 / 62.2x</td><td class="warn">🟡 9M26 累计 Non-GAAP EPS $1.23 + Q4 官方指引 $0.25</td></tr>
 <tr><td><b>EV / EBITDA（Q3 年化）</b></td><td><b>~12.2x</b></td><td>~19.3x</td><td class="good">🟢 Q3 Non-GAAP OpInc ($3.23B) + D&A ($3.04B) 年化 ~$25.1B</td></tr>
-<tr><td><b>P/B Ratio（市净率）</b></td><td><b>2.69x</b>（每股净资产 $21.65）</td><td>4.25x</td><td class="good">🟢 回落至重资本 IDM 的合理区间，高折旧具备强大经营杠杆</td></tr>
+<tr><td><b>P/B Ratio（市净率）</b></td><td><b>2.69x</b>（每股净资产 $21.65）</td><td>4.25x</td><td>股价÷每股净资产</td></tr>
 </tbody></table></div>
 
 <div class="sw"><table>

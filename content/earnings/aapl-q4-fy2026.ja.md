@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY26 フリーキャッシュフロー</div><div class="value">1,360.6億ドル</div><div class="change up">▲ 37.8% YoY｜設備投資は29%減</div></div>
 </div>
 
-> 📌 **数値の前提**：アップルは52/53週の会計年度を採用し、Q4 FY26は2026/9/26まで（暦年では2026 Q3）。本稿の財務データは公式Form 10-K（百万ドル）と、Q4の希薄化後株式数14,630.3M株（通期14,720.3M株）による。<strong>訂正</strong>：2026/12/18に訂正した。旧版は大手クラウド企業の年間設備投資を750–1,000億ドル（過去四四半期の実績は1,044–2,152億ドル）、同業比較表ではNVIDIAの売上高成長率を70–80%（正しくは105.9%）、Microsoftの営業利益率を約44.0%（正しくは49.8%）、Alphabetの売上高成長率を14–16%（正しくは24.7%）と記載していた。出典のない予想PER、過去五年平均PER、時価総額順位は削除した。
+> 📌 **数値の前提**：アップルは52/53週の会計年度を採用し、Q4 FY26は2026/9/26まで（暦年では2026 Q3）。本稿の財務データは公式Form 10-K（百万ドル）と、Q4の希薄化後株式数14,630.3M株（通期14,720.3M株）による。<strong>訂正（2026/12/18）</strong>：Microsoft、Alphabet、Amazon、Metaの過去四四半期の設備投資は、正しくは1,044–2,152億ドル（旧版は750–1,000億ドル）。同業比較表ではNVIDIAの売上高成長率を105.9%、Microsoftの営業利益率を49.8%、Alphabetの売上高成長率を24.7%に改めた。出典のない予想PER、過去五年平均PER、時価総額順位は削除した。
 
 ## 1. 📈 主要数値の概要
 
@@ -179,13 +179,13 @@ draft: false
 </tbody></table></div>
 
 <div class="sw"><table>
-<thead><tr><th>会社名（ティッカー）</th><th>株価（11/4）</th><th>時価総額（ドル）</th><th>直近四半期（期末日）</th><th>粗利益率（GAAP）</th><th>営業利益率（GAAP）</th><th>売上高 YoY</th><th>過去4四半期の設備投資</th><th>PER（過去4四半期）</th></tr></thead>
+<thead><tr><th>会社名（ティッカー）</th><th>時価総額（ドル）</th><th>直近四半期（期末日）</th><th>粗利益率（GAAP）</th><th>営業利益率（GAAP）</th><th>売上高 YoY</th><th>過去4四半期の設備投資</th><th>PER（過去4四半期）</th></tr></thead>
 <tbody>
-<tr><td><b>アップル（AAPL）</b></td><td><b>$349.51</b></td><td><b>$5.08T</b></td><td><b>FY26 Q4 (9/26)</b></td><td><b>47.9%</b></td><td><b>31.1%</b></td><td class="good"><b>+11.7%</b></td><td><b>$9.04B</b></td><td><b>38.9x</b></td></tr>
-<tr><td><b>エヌビディア（NVDA）</b></td><td>$200.13</td><td>$4.82T</td><td>FY27 Q2 (7/26)</td><td>75.0%</td><td>66.2%</td><td class="good">+105.9%</td><td>$7.35B</td><td>25.3x</td></tr>
-<tr><td><b>マイクロソフト（MSFT）</b></td><td>$555.80</td><td>$4.13T</td><td>FY27 Q1 (9/30)</td><td>67.8%</td><td>49.8%</td><td class="good">+18.8%</td><td>$135.9B</td><td>29.0x</td></tr>
-<tr><td><b>Alphabet (GOOG)</b></td><td>$287.30</td><td>$3.54T</td><td>Q3 2026 (9/30)</td><td>59.7%</td><td>31.8%</td><td class="good">+24.7%</td><td>$159.8B</td><td>15.0x</td></tr>
-<tr><td><b>アマゾン（AMZN）</b></td><td>$266.03</td><td>$2.88T</td><td>Q3 2026 (9/30)</td><td>53.2%</td><td>13.9%</td><td class="good">+12.1%</td><td>$215.2B</td><td>21.5x</td></tr>
+<tr><td><b>アップル（AAPL）</b></td><td><b>$5.08T</b></td><td><b>FY26 Q4 (9/26)</b></td><td><b>47.9%</b></td><td><b>31.1%</b></td><td class="good"><b>+11.7%</b></td><td><b>$9.04B</b></td><td><b>38.9x</b></td></tr>
+<tr><td><b>エヌビディア（NVDA）</b></td><td>$4.82T</td><td>FY27 Q2 (7/26)</td><td>75.0%</td><td>66.2%</td><td class="good">+105.9%</td><td>$7.35B</td><td>25.3x</td></tr>
+<tr><td><b>マイクロソフト（MSFT）</b></td><td>$4.13T</td><td>FY27 Q1 (9/30)</td><td>67.8%</td><td>49.8%</td><td class="good">+18.8%</td><td>$135.9B</td><td>29.0x</td></tr>
+<tr><td><b>Alphabet (GOOG)</b></td><td>$3.54T</td><td>Q3 2026 (9/30)</td><td>59.7%</td><td>31.8%</td><td class="good">+24.7%</td><td>$159.8B</td><td>15.0x</td></tr>
+<tr><td><b>アマゾン（AMZN）</b></td><td>$2.88T</td><td>Q3 2026 (9/30)</td><td>53.2%</td><td>13.9%</td><td class="good">+12.1%</td><td>$215.2B</td><td>21.5x</td></tr>
 </tbody></table></div>
 
 > 📌 <strong>同業比較表の計算方法</strong>：時価総額＝11/4の終値（Yahoo Finance）×直近の10-Qまたは10-Kの表紙に記載の株式数。AlphabetはA、B、Cの各クラス株を別々に計算した。粗利益率、営業利益率、売上高の前年同期比は、当時の各社の直近四半期のGAAP数値。設備投資はキャッシュフロー計算書の有形固定資産の取得で、ファイナンスリースを含まない。PER＝株価÷直近四四半期のGAAP希薄化後EPSの合計：NVIDIA 7.91ドル、Microsoft 19.16ドル、Alphabet 19.16ドル、Amazon 12.37ドル。AlphabetのEPSは多額の株式評価益を含むため、PERは低く出ている。

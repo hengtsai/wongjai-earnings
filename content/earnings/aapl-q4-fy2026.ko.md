@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY26 잉여현금흐름</div><div class="value">1,360.6억 달러</div><div class="change up">▲ 37.8% YoY｜설비투자 29% 감소</div></div>
 </div>
 
-> 📌 **수치 기준**: 애플은 52/53주 회계연도를 쓰며, Q4 FY26은 2026/9/26까지(달력 기준 2026 Q3)다. 본문 재무 데이터는 공식 Form 10-K(백만 달러)와 Q4 희석 주식 수 14,630.3M주(연간 14,720.3M주) 기준이다. <strong>정정</strong>: 2026/12/18에 정정했다. 이전 버전은 대형 클라우드 기업의 연간 설비투자를 750–1,000억 달러(최근 네 개 분기 실제는 1,044–2,152억 달러)로, 동종업계 표에서 NVIDIA 매출 증가율을 70–80%(정확한 값은 105.9%), Microsoft 영업이익률을 약 44.0%(정확한 값은 49.8%), Alphabet 매출 증가율을 14–16%(정확한 값은 24.7%)로 적었다. 출처가 없는 선행 PER, 최근 다섯 해 평균 PER, 시가총액 순위는 삭제했다.
+> 📌 **수치 기준**: 애플은 52/53주 회계연도를 쓰며, Q4 FY26은 2026/9/26까지(달력 기준 2026 Q3)다. 본문 재무 데이터는 공식 Form 10-K(백만 달러)와 Q4 희석 주식 수 14,630.3M주(연간 14,720.3M주) 기준이다. <strong>정정(2026/12/18)</strong>: Microsoft, Alphabet, Amazon, Meta의 최근 네 개 분기 설비투자는 정확히 1,044–2,152억 달러다(이전 750–1,000억 달러). 동종업계 표에서 NVIDIA 매출 증가율은 105.9%, Microsoft 영업이익률은 49.8%, Alphabet 매출 증가율은 24.7%로 고쳤다. 출처가 없는 선행 PER, 최근 다섯 해 평균 PER, 시가총액 순위는 삭제했다.
 
 ## 1. 📈 핵심 수치 요약
 
@@ -179,13 +179,13 @@ draft: false
 </tbody></table></div>
 
 <div class="sw"><table>
-<thead><tr><th>회사명 (티커)</th><th>주가(11/4)</th><th>시가총액 (US$)</th><th>최근 분기(종료일)</th><th>매출총이익률 (GAAP)</th><th>영업이익률 (GAAP)</th><th>매출 YoY</th><th>최근 4개 분기 설비투자</th><th>PER(최근 4개 분기)</th></tr></thead>
+<thead><tr><th>회사명 (티커)</th><th>시가총액 (US$)</th><th>최근 분기(종료일)</th><th>매출총이익률 (GAAP)</th><th>영업이익률 (GAAP)</th><th>매출 YoY</th><th>최근 4개 분기 설비투자</th><th>PER(최근 4개 분기)</th></tr></thead>
 <tbody>
-<tr><td><b>애플 (AAPL)</b></td><td><b>$349.51</b></td><td><b>$5.08T</b></td><td><b>FY26 Q4 (9/26)</b></td><td><b>47.9%</b></td><td><b>31.1%</b></td><td class="good"><b>+11.7%</b></td><td><b>$9.04B</b></td><td><b>38.9x</b></td></tr>
-<tr><td><b>엔비디아 (NVDA)</b></td><td>$200.13</td><td>$4.82T</td><td>FY27 Q2 (7/26)</td><td>75.0%</td><td>66.2%</td><td class="good">+105.9%</td><td>$7.35B</td><td>25.3x</td></tr>
-<tr><td><b>마이크로소프트 (MSFT)</b></td><td>$555.80</td><td>$4.13T</td><td>FY27 Q1 (9/30)</td><td>67.8%</td><td>49.8%</td><td class="good">+18.8%</td><td>$135.9B</td><td>29.0x</td></tr>
-<tr><td><b>Alphabet (GOOG)</b></td><td>$287.30</td><td>$3.54T</td><td>Q3 2026 (9/30)</td><td>59.7%</td><td>31.8%</td><td class="good">+24.7%</td><td>$159.8B</td><td>15.0x</td></tr>
-<tr><td><b>아마존 (AMZN)</b></td><td>$266.03</td><td>$2.88T</td><td>Q3 2026 (9/30)</td><td>53.2%</td><td>13.9%</td><td class="good">+12.1%</td><td>$215.2B</td><td>21.5x</td></tr>
+<tr><td><b>애플 (AAPL)</b></td><td><b>$5.08T</b></td><td><b>FY26 Q4 (9/26)</b></td><td><b>47.9%</b></td><td><b>31.1%</b></td><td class="good"><b>+11.7%</b></td><td><b>$9.04B</b></td><td><b>38.9x</b></td></tr>
+<tr><td><b>엔비디아 (NVDA)</b></td><td>$4.82T</td><td>FY27 Q2 (7/26)</td><td>75.0%</td><td>66.2%</td><td class="good">+105.9%</td><td>$7.35B</td><td>25.3x</td></tr>
+<tr><td><b>마이크로소프트 (MSFT)</b></td><td>$4.13T</td><td>FY27 Q1 (9/30)</td><td>67.8%</td><td>49.8%</td><td class="good">+18.8%</td><td>$135.9B</td><td>29.0x</td></tr>
+<tr><td><b>Alphabet (GOOG)</b></td><td>$3.54T</td><td>Q3 2026 (9/30)</td><td>59.7%</td><td>31.8%</td><td class="good">+24.7%</td><td>$159.8B</td><td>15.0x</td></tr>
+<tr><td><b>아마존 (AMZN)</b></td><td>$2.88T</td><td>Q3 2026 (9/30)</td><td>53.2%</td><td>13.9%</td><td class="good">+12.1%</td><td>$215.2B</td><td>21.5x</td></tr>
 </tbody></table></div>
 
 > 📌 <strong>동종업계 표 계산 방법</strong>: 시가총액＝11/4 종가(Yahoo Finance)×최근 10-Q 또는 10-K 표지의 주식 수이며, Alphabet은 A, B, C 클래스 주식을 따로 계산했다. 매출총이익률, 영업이익률, 매출 증가율은 당시 각 회사의 최근 분기 GAAP 수치다. 설비투자는 현금흐름표의 유형자산 취득이며 금융리스는 제외했다. PER＝주가÷최근 네 개 분기 GAAP 희석 EPS 합계: NVIDIA 7.91달러, Microsoft 19.16달러, Alphabet 19.16달러, Amazon 12.37달러. Alphabet의 EPS에는 대규모 지분 평가이익이 들어 있어 PER이 낮게 나온다.

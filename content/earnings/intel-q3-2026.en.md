@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q4 Revenue Guidance</div><div class="value">$15–16B</div><div class="change wn">▼ Midpoint -6.1% | Fab 28 hit</div></div>
 </div>
 
-> 📌 **Basis of figures**: Q3 ended 2026-09-26, with diluted shares of **5,307M** (YoY +17.1%, including the CHIPS Act stake and the $23B August offering); data come from the official Form 8-K and 10-Q. **Correction**: Corrected on 2026/12/18. The original gave 2025 Q4 non-GAAP EPS as $0.13 (it should be $0.15), and so gave the Q4 guidance growth as 92.3% (it should be 66.7%) and the trailing P/E as 42.8x (it should be 42.2x). In the peer table it gave NVIDIA's revenue growth as 70–80% (it should be 105.9%) and Broadcom's as 40–45% (it should be 85.5%). Peer forward P/Es and market-cap rankings without a source were removed.
+> 📌 **Basis of figures**: Q3 ended 2026-09-26, with diluted shares of **5,307M** (YoY +17.1%, including the CHIPS Act stake and the $23B August offering); data come from the official Form 8-K and 10-Q. **Correction (2026/12/18)**: 2025 Q4 non-GAAP EPS should be $0.15 (previously $0.13), so Q4 guidance growth is now 66.7% and the trailing P/E 42.2x. Peer revenue growth is now 105.9% for NVIDIA and 85.5% for Broadcom. Peer forward P/Es and market-cap rankings without a source were removed.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -176,7 +176,7 @@ draft: false
 <tr><td><b>Non-GAAP TTM EPS / PE</b></td><td><b>$1.38 / 42.2x</b></td><td>$1.38 / 66.7x</td><td class="warn">🟡 GAAP TTM EPS of -$2.41 (dragged down by the Q2 escrowed-share loss)</td></tr>
 <tr><td><b>FY2026E EPS / P/E</b></td><td><b>$1.48 / 39.4x</b></td><td>$1.48 / 62.2x</td><td class="warn">🟡 9M26 non-GAAP EPS $1.23 + Q4 guidance $0.25</td></tr>
 <tr><td><b>EV / EBITDA (Q3 annualized)</b></td><td><b>~12.2x</b></td><td>~19.3x</td><td class="good">🟢 Q3 non-GAAP OpInc ($3.23B) + D&A ($3.04B) annualized ~$25.1B</td></tr>
-<tr><td><b>P/B ratio</b></td><td><b>2.69x</b> (BVPS $21.65)</td><td>4.25x</td><td class="good">🟢 Back in a reasonable range for a capital-heavy IDM; high depreciation gives strong operating leverage</td></tr>
+<tr><td><b>P/B ratio</b></td><td><b>2.69x</b> (BVPS $21.65)</td><td>4.25x</td><td>Share price ÷ book value per share</td></tr>
 </tbody></table></div>
 
 <div class="sw"><table>

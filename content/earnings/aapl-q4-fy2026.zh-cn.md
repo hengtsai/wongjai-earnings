@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY26 自由现金流</div><div class="value">US$1,360.6亿</div><div class="change up">▲ 37.8% YoY｜CapEx 降 29%</div></div>
 </div>
 
-> 📌 **口径说明**：苹果采用 52/53 周会计年度，Q4 FY26 截至 2026/9/26（公历 2026 Q3）；本文财务数据均依官方 Form 10-K（US$ 百万）及 Q4 稀释股数 14,630.3M 股（全年 14,720.3M 股）为准。**更正**：2026/12/18 更正，原版把大型云公司的年度资本支出写成 750–1,000 亿美元（过去四季实际为 1,044–2,152 亿），同业表 NVIDIA 营收同比写成 70–80%（应为 105.9%）、Microsoft 营业利润率写成约 44.0%（应为 49.8%）、Alphabet 营收同比写成 14–16%（应为 24.7%）。没有出处的预估市盈率、五年平均市盈率与市值排名已删除。
+> 📌 **口径说明**：苹果采用 52/53 周会计年度，Q4 FY26 截至 2026/9/26（公历 2026 Q3）；本文财务数据均依官方 Form 10-K（US$ 百万）及 Q4 稀释股数 14,630.3M 股（全年 14,720.3M 股）为准。**更正（2026/12/18）**：Microsoft、Alphabet、Amazon 与 Meta 过去四季资本支出应为 1,044–2,152 亿美元（原写 750–1,000 亿）；同业表的 NVIDIA 营收同比改为 105.9%、Microsoft 营业利润率改为 49.8%、Alphabet 营收同比改为 24.7%。没有出处的预估市盈率、五年平均市盈率与市值排名已删除。
 
 ## 1. 📈 核心数据速览
 
@@ -101,7 +101,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 洞察四：轻资产 Private Cloud Compute 奇迹 — 全年 CapEx 逆势下降 29%，Siri AI 将靠 iCloud+ 变现</h3>
-<p>当Microsoft、Alphabet、Amazon 与 Meta 过去四季各投入 1,044–2,152 亿美元 CapEx 进行算力竞赛时，苹果 <b>FY26 全年 CapEx 逆势缩减 28.9% 至 $90.4 亿（仅占营收 1.89%）</b>，推动全年 FCF 暴增 37.8% 至 <b>$1,360.6 亿</b>的天量！苹果依靠设备端计算将边际成本降至零；针对服务器端（Private Cloud Compute）攀升的推理成本，Ternus 宣布将对免费的云端 Apple Intelligence 功能（如高级 Siri AI 与进阶修图）设置<b>每日使用额度上限（Daily Usage Limits）</b>，引导重度用户升级高毛利的 <b>iCloud+ 订阅</b>来变现。</p>
+<p>当 Microsoft、Alphabet、Amazon 与 Meta 过去四季各投入 1,044–2,152 亿美元 CapEx 进行算力竞赛时，苹果 <b>FY26 全年 CapEx 逆势缩减 28.9% 至 $90.4 亿（仅占营收 1.89%）</b>，推动全年 FCF 暴增 37.8% 至 <b>$1,360.6 亿</b>的天量！苹果依靠设备端计算将边际成本降至零；针对服务器端（Private Cloud Compute）攀升的推理成本，Ternus 宣布将对免费的云端 Apple Intelligence 功能（如高级 Siri AI 与进阶修图）设置<b>每日使用额度上限（Daily Usage Limits）</b>，引导重度用户升级高毛利的 <b>iCloud+ 订阅</b>来变现。</p>
 </div>
 
 <div class="sb">
@@ -179,13 +179,13 @@ draft: false
 </tbody></table></div>
 
 <div class="sw"><table>
-<thead><tr><th>公司名称 (代码)</th><th>股价（11/4）</th><th>市值 (US$)</th><th>最近一季（截止日）</th><th>毛利率 (GAAP)</th><th>营业利润率 (GAAP)</th><th>营收 YoY</th><th>过去四季 CapEx</th><th>市盈率（过去四季）</th></tr></thead>
+<thead><tr><th>公司名称 (代码)</th><th>市值 (US$)</th><th>最近一季（截止日）</th><th>毛利率 (GAAP)</th><th>营业利润率 (GAAP)</th><th>营收 YoY</th><th>过去四季 CapEx</th><th>市盈率（过去四季）</th></tr></thead>
 <tbody>
-<tr><td><b>苹果 Apple (AAPL)</b></td><td><b>$349.51</b></td><td><b>$5.08T</b></td><td><b>FY26 Q4 (9/26)</b></td><td><b>47.9%</b></td><td><b>31.1%</b></td><td class="good"><b>+11.7%</b></td><td><b>$9.04B</b></td><td><b>38.9x</b></td></tr>
-<tr><td><b>英伟达 NVIDIA (NVDA)</b></td><td>$200.13</td><td>$4.82T</td><td>FY27 Q2 (7/26)</td><td>75.0%</td><td>66.2%</td><td class="good">+105.9%</td><td>$7.35B</td><td>25.3x</td></tr>
-<tr><td><b>微软 Microsoft (MSFT)</b></td><td>$555.80</td><td>$4.13T</td><td>FY27 Q1 (9/30)</td><td>67.8%</td><td>49.8%</td><td class="good">+18.8%</td><td>$135.9B</td><td>29.0x</td></tr>
-<tr><td><b>Alphabet (GOOG)</b></td><td>$287.30</td><td>$3.54T</td><td>Q3 2026 (9/30)</td><td>59.7%</td><td>31.8%</td><td class="good">+24.7%</td><td>$159.8B</td><td>15.0x</td></tr>
-<tr><td><b>亚马逊 Amazon (AMZN)</b></td><td>$266.03</td><td>$2.88T</td><td>Q3 2026 (9/30)</td><td>53.2%</td><td>13.9%</td><td class="good">+12.1%</td><td>$215.2B</td><td>21.5x</td></tr>
+<tr><td><b>苹果 Apple (AAPL)</b></td><td><b>$5.08T</b></td><td><b>FY26 Q4 (9/26)</b></td><td><b>47.9%</b></td><td><b>31.1%</b></td><td class="good"><b>+11.7%</b></td><td><b>$9.04B</b></td><td><b>38.9x</b></td></tr>
+<tr><td><b>英伟达 NVIDIA (NVDA)</b></td><td>$4.82T</td><td>FY27 Q2 (7/26)</td><td>75.0%</td><td>66.2%</td><td class="good">+105.9%</td><td>$7.35B</td><td>25.3x</td></tr>
+<tr><td><b>微软 Microsoft (MSFT)</b></td><td>$4.13T</td><td>FY27 Q1 (9/30)</td><td>67.8%</td><td>49.8%</td><td class="good">+18.8%</td><td>$135.9B</td><td>29.0x</td></tr>
+<tr><td><b>Alphabet (GOOG)</b></td><td>$3.54T</td><td>Q3 2026 (9/30)</td><td>59.7%</td><td>31.8%</td><td class="good">+24.7%</td><td>$159.8B</td><td>15.0x</td></tr>
+<tr><td><b>亚马逊 Amazon (AMZN)</b></td><td>$2.88T</td><td>Q3 2026 (9/30)</td><td>53.2%</td><td>13.9%</td><td class="good">+12.1%</td><td>$215.2B</td><td>21.5x</td></tr>
 </tbody></table></div>
 
 > 📌 **同业表算法**：市值＝11/4 收盘价（Yahoo Finance）×最近一季 10-Q 或 10-K 封面股数，Alphabet 依 A、B、C 三类股分别计算。毛利率、营业利润率与营收同比为各公司当时最近一季的 GAAP 数字。CapEx 取现金流量表的购置不动产与设备，不含融资租赁。市盈率＝股价÷最近四季 GAAP 稀释 EPS 合计：NVIDIA 7.91、Microsoft 19.16、Alphabet 19.16、Amazon 12.37 美元；Alphabet 的 EPS 含大额股权估值收益，市盈率因此偏低。

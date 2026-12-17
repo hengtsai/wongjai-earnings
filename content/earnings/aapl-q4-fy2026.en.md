@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY26 Free Cash Flow</div><div class="value">$136.06B</div><div class="change up">▲ 37.8% YoY | Capex down 29%</div></div>
 </div>
 
-> 📌 **Basis of figures**: Apple uses a 52/53-week fiscal year; Q4 FY26 ended 2026/9/26 (calendar 2026 Q3). Financial data in this article are based on the official Form 10-K (US$ millions) and Q4 diluted shares of 14,630.3M (14,720.3M for the full year). **Correction**: Corrected on 2026/12/18. The original gave the big cloud companies' annual capex as $75–100B (the actual range over the last four quarters is $104.4–215.2B). In the peer table it gave NVIDIA's revenue growth as 70–80% (it should be 105.9%), Microsoft's operating margin as about 44.0% (it should be 49.8%) and Alphabet's revenue growth as 14–16% (it should be 24.7%). The forward P/E, five-year average P/E and market-cap rankings, which had no source, were removed.
+> 📌 **Basis of figures**: Apple uses a 52/53-week fiscal year; Q4 FY26 ended 2026/9/26 (calendar 2026 Q3). Financial data in this article are based on the official Form 10-K (US$ millions) and Q4 diluted shares of 14,630.3M (14,720.3M for the full year). **Correction (2026/12/18)**: Capex at Microsoft, Alphabet, Amazon and Meta over the last four quarters should be $104.4–215.2B each (previously $75–100B). In the peer table, NVIDIA's revenue growth is now 105.9%, Microsoft's operating margin 49.8% and Alphabet's revenue growth 24.7%. The forward P/E, five-year average P/E and market-cap rankings, which had no source, were removed.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -179,13 +179,13 @@ draft: false
 </tbody></table></div>
 
 <div class="sw"><table>
-<thead><tr><th>Company (Ticker)</th><th>Price (11/4)</th><th>Market Cap (US$)</th><th>Latest Quarter (ended)</th><th>Gross Margin (GAAP)</th><th>Operating Margin (GAAP)</th><th>Revenue YoY</th><th>Capex (last four quarters)</th><th>P/E (trailing four quarters)</th></tr></thead>
+<thead><tr><th>Company (Ticker)</th><th>Market Cap (US$)</th><th>Latest Quarter (ended)</th><th>Gross Margin (GAAP)</th><th>Operating Margin (GAAP)</th><th>Revenue YoY</th><th>Capex (last four quarters)</th><th>P/E (trailing four quarters)</th></tr></thead>
 <tbody>
-<tr><td><b>Apple (AAPL)</b></td><td><b>$349.51</b></td><td><b>$5.08T</b></td><td><b>FY26 Q4 (9/26)</b></td><td><b>47.9%</b></td><td><b>31.1%</b></td><td class="good"><b>+11.7%</b></td><td><b>$9.04B</b></td><td><b>38.9x</b></td></tr>
-<tr><td><b>NVIDIA (NVDA)</b></td><td>$200.13</td><td>$4.82T</td><td>FY27 Q2 (7/26)</td><td>75.0%</td><td>66.2%</td><td class="good">+105.9%</td><td>$7.35B</td><td>25.3x</td></tr>
-<tr><td><b>Microsoft (MSFT)</b></td><td>$555.80</td><td>$4.13T</td><td>FY27 Q1 (9/30)</td><td>67.8%</td><td>49.8%</td><td class="good">+18.8%</td><td>$135.9B</td><td>29.0x</td></tr>
-<tr><td><b>Alphabet (GOOG)</b></td><td>$287.30</td><td>$3.54T</td><td>Q3 2026 (9/30)</td><td>59.7%</td><td>31.8%</td><td class="good">+24.7%</td><td>$159.8B</td><td>15.0x</td></tr>
-<tr><td><b>Amazon (AMZN)</b></td><td>$266.03</td><td>$2.88T</td><td>Q3 2026 (9/30)</td><td>53.2%</td><td>13.9%</td><td class="good">+12.1%</td><td>$215.2B</td><td>21.5x</td></tr>
+<tr><td><b>Apple (AAPL)</b></td><td><b>$5.08T</b></td><td><b>FY26 Q4 (9/26)</b></td><td><b>47.9%</b></td><td><b>31.1%</b></td><td class="good"><b>+11.7%</b></td><td><b>$9.04B</b></td><td><b>38.9x</b></td></tr>
+<tr><td><b>NVIDIA (NVDA)</b></td><td>$4.82T</td><td>FY27 Q2 (7/26)</td><td>75.0%</td><td>66.2%</td><td class="good">+105.9%</td><td>$7.35B</td><td>25.3x</td></tr>
+<tr><td><b>Microsoft (MSFT)</b></td><td>$4.13T</td><td>FY27 Q1 (9/30)</td><td>67.8%</td><td>49.8%</td><td class="good">+18.8%</td><td>$135.9B</td><td>29.0x</td></tr>
+<tr><td><b>Alphabet (GOOG)</b></td><td>$3.54T</td><td>Q3 2026 (9/30)</td><td>59.7%</td><td>31.8%</td><td class="good">+24.7%</td><td>$159.8B</td><td>15.0x</td></tr>
+<tr><td><b>Amazon (AMZN)</b></td><td>$2.88T</td><td>Q3 2026 (9/30)</td><td>53.2%</td><td>13.9%</td><td class="good">+12.1%</td><td>$215.2B</td><td>21.5x</td></tr>
 </tbody></table></div>
 
 > 📌 **How the peer table is calculated**: Market cap = 11/4 close (Yahoo Finance) × shares on the cover of the latest 10-Q or 10-K; Alphabet's Class A, B and C shares are calculated separately. Gross margin, operating margin and revenue growth are GAAP figures for each company's latest quarter at the time. Capex is purchases of property and equipment in the cash flow statement, excluding finance leases. P/E = share price ÷ the sum of the last four quarters' GAAP diluted EPS: NVIDIA $7.91, Microsoft $19.16, Alphabet $19.16, Amazon $12.37; Alphabet's EPS includes large equity valuation gains, which lowers its P/E.
@@ -198,7 +198,7 @@ draft: false
 
 <div class="sb rl">
 <ul>
-<li><b>FY26 rewrites the record books , with a market cap of $5.08T</b>: Q4 revenue of $114.48B and EPS of $2.10 (+13.5% YoY); full-year revenue of $478.83B (+15.1%) and EPS of $8.98 (+20.4%) set records.</li>
+<li><b>FY26 rewrites the record books, with a market cap of $5.08T</b>: Q4 revenue of $114.48B and EPS of $2.10 (+13.5% YoY); full-year revenue of $478.83B (+15.1%) and EPS of $8.98 (+20.4%) set records.</li>
 <li><b>Twin engines of iPhone 18/Duo and Greater China (+21%)</b>: Q4 iPhone up 17.5% and touch Mac up 23.7%, with Greater China up 28% for the year to $82.38B and the top 3 best-sellers in cities.</li>
 <li><b>An ultra-asset-light cash machine: capex down 29% to $9.04B, FCF up to $136.1B</b>: After returning $102.1B to shareholders, retained earnings turned positive (+$13.7B) and net cash rose 68% to $56.82B.</li>
 <li><b>"Unprecedented" memory price increases push Q1 gross margin guidance to 45%–46%</b>: Excluding the $731M tariff refund already received in Q4, underlying gross margin is 46.9%; Apple has raised inventory 154% and purchase commitments to $89.7B to secure supply.</li>
