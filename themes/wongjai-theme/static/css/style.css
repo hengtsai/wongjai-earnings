@@ -418,7 +418,8 @@ button { font: inherit; color: inherit; }
 .article-content td { color: var(--text-secondary); }
 .article-content tbody tr:hover > td { background: var(--bg-hover); }
 /* table-align.js 加的 class：c0＝真正的第 1 欄；num＝數字欄的格；txt＝數字欄裡的文字格；txt-col＝文字欄 */
-.article-content .c0 { color: var(--text-primary); font-weight: 600; text-wrap: pretty; min-width: 8.5em; }
+/* 第 1 欄不用 text-wrap: pretty：Safari 在窄欄會變成一字一行（驗收第六輪） */
+.article-content .c0 { color: var(--text-primary); font-weight: 600; text-wrap: wrap; min-width: 8.5em; }
 .article-content th.c0 { color: var(--text-muted); }
 .article-content .num { text-align: right; white-space: nowrap; }
 .article-content th.span { text-align: center; }
