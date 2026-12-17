@@ -64,7 +64,7 @@
         <div class="art-badges">
           {{- if $ticker }}{{ if $cp }}<a class="ticker-badge" href="{{ $cp.RelPermalink }}">{{ $ticker }}</a>{{ else }}<span class="ticker-badge">{{ $ticker }}</span>{{ end }}{{ end }}
           {{- with .Params.quarter }}<span class="quarter-badge">{{ partial "quarter.html" . }}</span>{{ end }}
-          {{- if not .Date.IsZero }}<time class="art-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>{{ end }}
+          {{- if and (not .Date.IsZero) (in (slice "earnings" "posts") .Section) }}<time class="art-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>{{ end }}
         </div>
         {{- if .IsTranslated }}
         <div class="art-langs" aria-label="{{ i18n "article_langs" }}">
@@ -85,7 +85,22 @@
       <summary><span class="toc-m-label">{{ i18n "toc_heading" }}</span><span class="toc-m-cur" aria-live="off"></span></summary>
       <ol></ol>
     </details>
-    <div class="article-content" data-kpi-more="{{ i18n "kpi_show_more" }}" data-kpi-less="{{ i18n "kpi_show_less" }}">
+    {{- /* 手機點評列（2026-12-17 驗收第三輪）：以繁中原文的判定為準，各語言同一篇、同位置的表一起套用。
+         規則：表頭最後一格含 點評／点评／评／comment／コメント／코멘트、整張表沒有 rowspan／colspan、至少 3 欄。表的順序各語言相同。 */ -}}
+    {{- $noteIdx := slice -}}
+    {{- if $isEarn -}}
+      {{- range $i, $t := findRE `(?s)<table\b.*?</table>` $self.Content -}}
+        {{- if not (findRE `(?i)(rowspan|colspan)\s*=\s*["']?[2-9]` $t 1) -}}
+          {{- range first 1 (findRE `(?s)<thead\b.*?</thead>` $t 1) -}}
+            {{- $ths := findRE `(?s)<th\b[^>]*>.*?</th>` . -}}
+            {{- if ge (len $ths) 3 -}}
+              {{- if findRE `(?i)點評|点评|评|comment|コメント|코멘트` (plainify (index $ths (sub (len $ths) 1))) 1 }}{{ $noteIdx = $noteIdx | append $i }}{{ end -}}
+            {{- end -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end }}
+    <div class="article-content" data-kpi-more="{{ i18n "kpi_show_more" }}" data-kpi-less="{{ i18n "kpi_show_less" }}"{{ if $isEarn }} data-note-tables="{{ delimit $noteIdx "," }}"{{ end }}>
       {{ .Content }}
     </div>
     {{- /* 文末下一步（Steve E6，2026-12-17）：同公司上一季、同產業最新、同週其他財報 */ -}}

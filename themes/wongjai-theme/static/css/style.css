@@ -619,8 +619,15 @@ button { font: inherit; color: inherit; }
 @media (max-width: 600px) {
   .article-content table.has-notes .note-col { display: none; }
   /* 點評移走後，表頭與數字格可以在空白、連字號處換行，盡量塞進手機寬度 */
-  .article-content table.has-notes th { white-space: normal; }
-  .article-content table.has-notes td.num { white-space: normal; }
+  /* 韓文頁 body 是 keep-all（Safari 只在空白斷行），表內明確改回 normal（驗收第三輪） */
+  .article-content table.has-notes th { white-space: normal; word-break: normal; }
+  .article-content table.has-notes td.num { white-space: normal; word-break: normal; }
+  /* 點評移走後還是比畫面寬（數字欄很多，例：tsmc 7 欄表）：縮小字級與間距（site.js 量過才加 .tight） */
+  .article-content table.has-notes.tight { font-size: 10.5px; }
+  .article-content table.has-notes.tight th { font-size: 10px; }
+  .article-content table.has-notes.tight th, .article-content table.has-notes.tight td { padding-left: 3px; padding-right: 3px; }
+  .article-content table.has-notes.tight .c0 { width: 76px; min-width: 70px; max-width: 80px; padding-left: 6px; }
+  /* 不用 overflow-wrap:anywhere：數字會從中間斷開（3,518,01／3）；只在空白、連字號處換行 */
   .article-content table.has-notes th, .article-content table.has-notes td { padding-left: 7px; padding-right: 7px; }
   .article-content table.has-notes .c0 { width: 104px; min-width: 96px; }
   .article-content table.has-notes tr.note-row { display: table-row; }

@@ -1,6 +1,5 @@
 ---
 title: "Wongjai Earnings 소개"
-lastmod: 2026-12-17
 translationKey: "about"
 draft: false
 ---

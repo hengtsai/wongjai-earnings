@@ -36,13 +36,17 @@
      只處理最後一欄表頭含 點評／点评／评／Comment／コメント／코멘트、而且是文字欄（不是靠右的數字欄）的表；有 rowspan／colspan 的表跳過。
      複製一份到下方的說明列（.note-row），CSS 只在 ≤600px 顯示說明列、藏原本那一欄；桌機與列印不變。 */
   var NOTE_HEAD = /點評|点评|评|comment|コメント|코멘트/i;
-  function noteRows(t) {
+  // 財報文章由建置時從繁中原文判定（article-content 的 data-note-tables＝第幾張表），各語言一致；其他頁照表頭判定
+  var noteList = null;
+  function noteRows(t, idx) {
     var rows = t.rows; if (!rows.length || !t.tHead) return;
+    if (noteList && noteList.indexOf(idx) === -1) return;
     for (var r = 0; r < rows.length; r++) for (var i = 0; i < rows[r].cells.length; i++) {
       if (rows[r].cells[i].rowSpan > 1 || rows[r].cells[i].colSpan > 1) return;
     }
     var hr = t.tHead.rows[t.tHead.rows.length - 1], n = hr.cells.length;
-    if (n < 3 || !NOTE_HEAD.test(hr.cells[n - 1].textContent) || hr.cells[n - 1].classList.contains('num')) return;
+    if (n < 3) return;
+    if (!noteList && (!NOTE_HEAD.test(hr.cells[n - 1].textContent) || hr.cells[n - 1].classList.contains('num'))) return;
     t.classList.add('has-notes');
     hr.cells[n - 1].classList.add('note-col');
     Array.prototype.forEach.call(t.tBodies, function (tb) {
@@ -65,19 +69,30 @@
   /* ---------- 文章內文 ---------- */
   var content = $('.article-content');
   if (content) {
+    if (content.hasAttribute('data-note-tables')) {
+      noteList = (content.getAttribute('data-note-tables') || '').split(',').filter(function (x) { return x !== ''; }).map(Number);
+    }
     // 表格：補外框、對齊、可鍵盤捲動、右側還有內容時的提示
-    $$('table', content).forEach(function (t) {
+    $$('table', content).forEach(function (t, ti) {
       var wrap = t.parentNode;
       if (!wrap.classList || !(wrap.classList.contains('sw') || wrap.classList.contains('table-wrapper'))) {
         var w = doc.createElement('div'); w.className = 'table-wrapper';
         wrap.insertBefore(w, t); w.appendChild(t); wrap = w;
       }
       if (window.WJTable) { try { window.WJTable.apply(t); } catch (e) {} }
-      noteRows(t);
+      noteRows(t, ti);
       wrap.tabIndex = 0;
       wrap.setAttribute('role', 'region');
       var h = wrap.previousElementSibling;
       if (h && /^H[2-4]$/.test(h.tagName)) wrap.setAttribute('aria-label', h.textContent.trim());
+      var fit = function () {
+        if (!t.classList.contains('has-notes')) return;
+        t.classList.remove('tight');
+        var small = window.matchMedia && window.matchMedia('(max-width: 600px)').matches;
+        if (small && t.getBoundingClientRect().width > wrap.clientWidth + 1) t.classList.add('tight');
+      };
+      fit();
+      window.addEventListener('resize', fit);
       var upd = function () { wrap.classList.toggle('more-right', wrap.scrollWidth - wrap.clientWidth - wrap.scrollLeft > 16); };
       wrap.addEventListener('scroll', upd, { passive: true });
       window.addEventListener('resize', upd);
