@@ -87,12 +87,14 @@
       if (h && /^H[2-4]$/.test(h.tagName)) wrap.setAttribute('aria-label', h.textContent.trim());
       var fit = function () {
         if (!t.classList.contains('has-notes')) return;
-        t.classList.remove('tight');
+        t.classList.remove('tight', 'tighter');
         var small = window.matchMedia && window.matchMedia('(max-width: 600px)').matches;
-        if (small && t.getBoundingClientRect().width > wrap.clientWidth + 1) t.classList.add('tight');
+        var over = function () { return t.getBoundingClientRect().width > wrap.clientWidth + 1; };
+        if (small && over()) { t.classList.add('tight'); if (over()) t.classList.add('tighter'); }
       };
       fit();
       window.addEventListener('resize', fit);
+      try { if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(fit); } catch (e) {}   // 網頁字型載入後寬度會變，再量一次
       var upd = function () { wrap.classList.toggle('more-right', wrap.scrollWidth - wrap.clientWidth - wrap.scrollLeft > 16); };
       wrap.addEventListener('scroll', upd, { passive: true });
       window.addEventListener('resize', upd);

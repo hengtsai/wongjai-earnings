@@ -521,7 +521,8 @@ button { font: inherit; color: inherit; }
   .article-content .c0 {
     position: sticky; left: 0; z-index: 2; width: 118px; min-width: 114px; max-width: 124px;
     background: var(--bg-surface); box-shadow: 1px 0 0 var(--border-subtle), 3px 0 6px rgba(15, 23, 42, 0.05);
-    word-break: keep-all; overflow-wrap: anywhere;
+    /* 不用 overflow-wrap:anywhere：Safari 會把數字從中間切開（2／026、10／0万ドル）（驗收第四輪） */
+    word-break: normal; overflow-wrap: break-word;
   }
   .article-content th.c0 { background: var(--bg-subtle); z-index: 3; }
   .article-content tbody tr:hover > td.c0 { background: var(--bg-hover); }
@@ -623,8 +624,18 @@ button { font: inherit; color: inherit; }
   .article-content table.has-notes th { white-space: normal; word-break: normal; }
   .article-content table.has-notes td.num { white-space: normal; word-break: normal; }
   /* 點評移走後還是比畫面寬（數字欄很多，例：tsmc 7 欄表）：縮小字級與間距（site.js 量過才加 .tight） */
-  .article-content table.has-notes.tight { font-size: 10.5px; }
-  .article-content table.has-notes.tight th { font-size: 10px; }
+  .article-content table.has-notes.tight { font-size: 11.5px; }
+  .article-content table.has-notes.tight th { font-size: 10.5px; }
+  .article-content table.has-notes.tight tr.note-row > td { font-size: 11px; }
+  /* 點評表裡其他文字欄不要撐到 152px（原本的 td.txt-col 最小寬度），縮字的表不設最小寬度（驗收第四輪） */
+  .article-content table.has-notes td.txt-col { min-width: 120px; }
+  .article-content table.has-notes.tight td.txt-col { min-width: 0; }
+  /* 第二段：11.5px 還放不下（多為 7 欄的表）才再縮到 10.5px，點評列一起縮，數字不會比點評小 */
+  .article-content table.has-notes.tighter { font-size: 10.5px; }
+  .article-content table.has-notes.tighter th { font-size: 10px; }
+  .article-content table.has-notes.tighter tr.note-row > td { font-size: 10.5px; }
+  .article-content table.has-notes.tighter th, .article-content table.has-notes.tighter td { padding-left: 2px; padding-right: 2px; }
+  .article-content table.has-notes.tighter .c0 { width: 70px; min-width: 64px; max-width: 74px; padding-left: 5px; }
   .article-content table.has-notes.tight th, .article-content table.has-notes.tight td { padding-left: 3px; padding-right: 3px; }
   .article-content table.has-notes.tight .c0 { width: 76px; min-width: 70px; max-width: 80px; padding-left: 6px; }
   /* 不用 overflow-wrap:anywhere：數字會從中間斷開（3,518,01／3）；只在空白、連字號處換行 */
