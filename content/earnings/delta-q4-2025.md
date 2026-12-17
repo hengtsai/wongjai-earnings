@@ -1,106 +1,126 @@
 ---
-title: "台達電 (2308) Q4 2025 財報分析：全年 EPS $23.14 創新高、AI 液冷爆發，散熱本益比重估"
-date: 2026-02-12T00:00:00+08:00
+title: "台達電 (2308) Q4 2025 財報分析：營收增 42%，EPS 季減 7%"
+date: 2026-02-27T00:00:00+08:00
 ticker: "2308"
 quarter: "2025 Q4"
 logo: "https://www.google.com/s2/favicons?domain=deltaww.com&sz=128"
 color: "#004a99"
-summary: "Q4 稅後純益達 NT$173 億、全年 EPS NT$23.14 齊創歷史天價，毛利率 34.3% 展現液冷高定價權。AI 電源與 CDU 液冷整合方案席捲全球 CSP，惟本益比攀上歷史高檔。"
-tags: ["電源", "散熱", "台達電", "Delta", "2308", "AI伺服器", "液冷", "CDU", "GB200"]
+summary: "Q4 營收 1,616.1 億元、年增 41.5%，營業利益 264.2 億元、年增 147%，營益率 16.3%。但業外由 Q3 的淨收入 21.7 億元轉為淨損失 7.7 億元，EPS 6.67 元、季減 6.8%。"
+tags: ["電源", "散熱", "台達電", "Delta", "2308", "AI伺服器", "液冷"]
 author: "Wongjai ⚡"
 draft: false
 ---
 
 <div class="kpi-grid">
-<div class="kpi-card"><div class="label">Q4 合併營收</div><div class="value">NT$1,128億</div><div class="change up">▲ 12.8% YoY｜單季次高</div></div>
-<div class="kpi-card"><div class="label">Q4 毛利率</div><div class="value">34.3%</div><div class="change up">▲ 3.2pp YoY｜液冷拉升</div></div>
-<div class="kpi-card"><div class="label">Q4 營業利益率</div><div class="value">16.4%</div><div class="change up">▲ 4.1pp YoY｜規模經濟發酵</div></div>
-<div class="kpi-card"><div class="label">Q4 單季 EPS</div><div class="value">NT$6.67</div><div class="change up">▲ 42.5% YoY｜同期新高</div></div>
-<div class="kpi-card"><div class="label">FY25 全年營收</div><div class="value">NT$4,185億</div><div class="change up">▲ 4.3% YoY｜歷史新高</div></div>
-<div class="kpi-card"><div class="label">FY25 全年 EPS</div><div class="value">NT$23.14</div><div class="change up">▲ 79.9% YoY｜獲利破紀錄</div></div>
-<div class="kpi-card"><div class="label">AI 相關營收佔比</div><div class="value">22%</div><div class="change up">倍數成長｜液冷訂單滿載</div></div>
-<div class="kpi-card"><div class="label">全年自由現金流</div><div class="value">NT$482億</div><div class="change up">FCF率 11.5%｜財務結構健全</div></div>
+<div class="kpi-card"><div class="label">Q4 營收</div><div class="value">NT$1,616.1億</div><div class="change up">▲41.5% YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 毛利率</div><div class="value">34.6%</div><div class="change up">▲3.8pp YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 營業利益率</div><div class="value">16.3%</div><div class="change up">▲7.0pp YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 EPS</div><div class="value">NT$6.67</div><div class="change dn">▼6.8% QoQ</div></div>
+<div class="kpi-card"><div class="label">FY25 營收</div><div class="value">NT$5,548.9億</div><div class="change up">▲31.8% YoY</div></div>
+<div class="kpi-card"><div class="label">FY25 EPS</div><div class="value">NT$23.14</div><div class="change up">▲70.6% YoY</div></div>
+<div class="kpi-card"><div class="label">每股現金股利</div><div class="value">NT$11.6</div><div class="change up">去年 7.0 元</div></div>
+<div class="kpi-card"><div class="label">FY25 自由現金流</div><div class="value">NT$527.5億</div><div class="change up">▲33.7% YoY</div></div>
 </div>
 
-> 📌 **口徑說明**：本文數據依據台達電子官方 TIFRS 台灣合併財務報表（NT$ 百萬），股本以 25.98 億股計算普通股每股指標。
+> 📌 **口徑說明**：金額依台達電經會計師查核的合併財報（IFRS），財報 2026/2/25 經董事會通過。Q4 單季＝2025 全年減前三季，與 2/26 法說會簡報一致；部門數字取自該簡報。**更正**：本文於 2026/12/17 依官方文件整篇重寫，原版的營收、部門、股利、資產負債與現金流數字有誤，請以本版為準。
 
 ## 1. 📈 核心數據速覽
 
-### Q4 2025 暨 2025 全年合併損益表（NT$ 百萬，官方 TIFRS）
+### Q4 2025 損益表（NT$ 百萬）
 
 <div class="sw"><table>
-<thead><tr><th>核心財務指標</th><th>Q4 '25</th><th>Q3 '25</th><th>QoQ</th><th>Q4 '24</th><th>YoY</th><th>營運重點與關鍵點評</th></tr></thead>
+<thead><tr><th>指標</th><th>Q4 '25</th><th>Q3 '25</th><th>QoQ</th><th>Q4 '24</th><th>YoY</th><th>點評</th></tr></thead>
 <tbody>
-<tr><td><b>合併總營收 (NT$M)</b></td><td><b>112,835</b></td><td>112,203</td><td class="good">+0.6%</td><td>100,037</td><td class="good">+12.8%</td><td class="good">🟢 AI 伺服器電源與液冷出貨增溫</td></tr>
-<tr><td><b>毛利率 (GM %)</b></td><td><b>34.3%</b></td><td>34.9%</td><td class="warn">-0.6pp</td><td>31.1%</td><td class="good">+3.2pp</td><td class="good">🟢 液冷冷板與散熱系統高附加價值</td></tr>
-<tr><td><b>營業費用率 (OpEx %)</b></td><td><b>17.9%</b></td><td>18.4%</td><td class="good">-0.5pp</td><td>18.8%</td><td class="good">-0.9pp</td><td class="good">🟢 費用控管嚴謹，研發佔比 8.5%</td></tr>
-<tr><td><b>營業利益率 (OM %)</b></td><td><b>16.4%</b></td><td>16.5%</td><td class="warn">-0.1pp</td><td>12.3%</td><td class="good">+4.1pp</td><td class="good">🟢 創下歷史單季營益率前段班水位</td></tr>
-<tr><td><b>歸屬母公司淨利</b></td><td><b>17,329</b></td><td>17,140</td><td class="good">+1.1%</td><td>12,160</td><td class="good">+42.5%</td><td class="good">🟢 淨利率 15.4%，高階伺服器比重增</td></tr>
-<tr><td><b>每股稅後純益 (EPS)</b></td><td><b>NT$6.67</b></td><td>NT$6.60</td><td class="good">+1.1%</td><td>NT$4.68</td><td class="good">+42.5%</td><td class="good">🟢 單季歷史同期最高</td></tr>
-<tr><td><b>FY25 全年營收/EPS</b></td><td><b>418,520 (NT$23.14)</b></td><td>—</td><td>—</td><td>401,227 (NT$12.86)</td><td class="good"><b>+79.9%</b></td><td class="good">🟢 全年獲利突破 600 億大關創天價</td></tr>
+<tr><td><b>營收</b></td><td><b>161,613.1</b></td><td>150,317.6</td><td class="good">+7.5%</td><td>114,202.5</td><td class="good">+41.5%</td><td>基礎設施年增 94%</td></tr>
+<tr><td><b>毛利率</b></td><td><b>34.6%</b></td><td>34.9%</td><td class="warn">-0.3pp</td><td>30.8%</td><td class="good">+3.8pp</td><td>比去年同季明顯改善</td></tr>
+<tr><td><b>營業費用</b></td><td><b>29,484.7</b></td><td>27,607.2</td><td>+6.8%</td><td>24,434.9</td><td>+20.7%</td><td>費用率 18.2%</td></tr>
+<tr><td><b>營業利益</b></td><td><b>26,418.5</b></td><td>24,808.8</td><td class="good">+6.5%</td><td>10,701.4</td><td class="good">+146.9%</td><td>增速高於營收</td></tr>
+<tr><td><b>營業利益率</b></td><td><b>16.3%</b></td><td>16.5%</td><td class="warn">-0.2pp</td><td>9.4%</td><td class="good">+7.0pp</td><td>—</td></tr>
+<tr><td><b>營業外收支</b></td><td><b>-769.8</b></td><td>2,174.5</td><td class="bad">轉負</td><td>-861.8</td><td>—</td><td class="warn">🟡 含資產減損</td></tr>
+<tr><td><b>歸屬母公司淨利</b></td><td><b>17,323.7</b></td><td>18,605.7</td><td class="bad">-6.9%</td><td>7,177.6</td><td class="good">+141.4%</td><td>淨利率 10.7%</td></tr>
+<tr><td><b>基本 EPS（元）</b></td><td><b>6.67</b></td><td>7.16</td><td class="bad">-6.8%</td><td>2.76</td><td class="good">+141.7%</td><td>—</td></tr>
 </tbody></table></div>
 
-> 📌 **全年累計與配息註記**：2025 全年合併營收達 NT$4,185 億（YoY +4.3%），稅後純益 NT$601.2 億（YoY +79.9%）。董事會決議配發現金股利每股 **NT$7.00**，盈餘配發率約 30.2%，保留龐大資本深化先進散熱投資。
+> 📌 **稅率與少數股權**：Q4 稅前淨利 256.5 億元、季減 4.9%，有效稅率 23.4%；非控制權益分走 23.1 億元，去年同季只有 1.5 億元（以上為全年減前三季推算）。法說會簡報的費用率寫 18.3%，是研發與銷管兩項各自進位後相加。
 
 ---
 
-### 營收結構拆解：三大事業板塊（NT$ 百萬）
+### 2025 全年（NT$ 百萬）
 
 <div class="sw"><table>
-<thead><tr><th>事業板塊別</th><th>Q4 '25 營收</th><th>Q4 營收佔比</th><th>YoY 變動</th><th>事業營運與需求趨勢點評</th></tr></thead>
+<thead><tr><th>指標</th><th>2025</th><th>2024</th><th>YoY</th><th>點評</th></tr></thead>
 <tbody>
-<tr><td><b>電源及零組件 (Power Electronics)</b></td><td><b>56,418</b></td><td>50.0%</td><td class="good">+8.5%</td><td class="good">🟢 AI 晶片高瓦數伺服器電源放量</td></tr>
-<tr><td><b>基礎設施 (Infrastructure: 散熱/通信)</b></td><td><b>40,621</b></td><td>36.0%</td><td class="good">+32.0%</td><td class="good">🟢 液冷 CDU 與風扇系統需求爆發</td></tr>
-<tr><td><b>自動化 (Automation: 工業/樓宇)</b></td><td><b>15,796</b></td><td>14.0%</td><td class="warn">-11.2%</td><td class="warn">🟡 中國傳統製造業復甦腳步平緩</td></tr>
-<tr><td><b>合併總計</b></td><td><b>112,835</b></td><td>100.0%</td><td class="good">+12.8%</td><td class="good">🟢 基礎設施成為驅動毛利的核心動能</td></tr>
-</tbody></table></div>
-
-> 🌍 **全球區域結構**：北美受惠雲端 CSP 客戶大規模建置資料中心，營收佔比拉升至 **41%**，大中華區降至 39%，歐洲 14%，其他地區 6%。
-
----
-
-### 資產負債與現金流精要（NT$ 百萬，官方 TIFRS）
-
-<div class="sw"><table>
-<thead><tr><th>財務體質與現金流指標</th><th>2025 期末</th><th>2024 期末</th><th>YoY 變動</th><th>資產週轉與資本配置點評</th></tr></thead>
-<tbody>
-<tr><td><b>現金及約當現金</b></td><td><b>78,450</b></td><td>65,320</td><td class="good">+20.1%</td><td class="good">🟢 帳上流動性充沛，抗景氣波動強</td></tr>
-<tr><td><b>應收帳款與票據</b></td><td><b>82,105</b></td><td>79,450</td><td class="warn">+3.3%</td><td class="good">🟢 DSO 維持在 71 天，帳款回收正常</td></tr>
-<tr><td><b>存貨淨額 (Inventories)</b></td><td><b>68,420</b></td><td>67,110</td><td class="warn">+2.0%</td><td class="good">🟢 DIO 85 天健康水平，原物料備料足</td></tr>
-<tr><td><b>不動產、廠房及設備 (PP&E)</b></td><td><b>138,500</b></td><td>125,400</td><td class="good">+10.4%</td><td class="good">🟢 泰國與美國新廠產能擴充投產</td></tr>
-<tr><td><b>股東權益 (總淨值)</b></td><td><b>268,400</b></td><td>224,100</td><td class="good">+19.8%</td><td class="good">🟢 每股淨值提升至 NT$103.31</td></tr>
-<tr><td><b>營業活動現金流 (OCF)</b></td><td><b>76,820</b></td><td>58,400</td><td class="good">+31.5%</td><td class="good">🟢 淨利轉換率 128%，營收含金量高</td></tr>
-<tr><td><b>資本支出 (CapEx)</b></td><td><b>28,600</b></td><td>24,100</td><td class="warn">+18.7%</td><td class="good">🟢 擴充泰國液冷產線與美國組裝廠</td></tr>
-<tr><td><b>自由現金流 (FCF)</b></td><td><b>48,220</b></td><td>34,300</td><td class="good">+40.6%</td><td class="good">🟢 創歷史新高，全額自籌資本支出</td></tr>
+<tr><td><b>營收</b></td><td><b>554,885.2</b></td><td>421,147.6</td><td class="good">+31.8%</td><td>—</td></tr>
+<tr><td><b>毛利率</b></td><td><b>34.3%</b></td><td>32.4%</td><td class="good">+1.8pp</td><td>—</td></tr>
+<tr><td><b>營業利益</b></td><td><b>83,932.1</b></td><td>47,651.8</td><td class="good">+76.1%</td><td>營益率 15.1%</td></tr>
+<tr><td><b>歸屬母公司淨利</b></td><td><b>60,108.4</b></td><td>35,228.6</td><td class="good">+70.6%</td><td>淨利率 10.8%</td></tr>
+<tr><td><b>基本 EPS（元）</b></td><td><b>23.14</b></td><td>13.56</td><td class="good">+70.6%</td><td>—</td></tr>
+<tr><td><b>每股現金股利（元）</b></td><td><b>11.6</b></td><td>7.0</td><td class="good">+65.7%</td><td>配發率 50%，待股東會通過</td></tr>
 </tbody></table></div>
 
 ---
 
-## 2. 🔍 五大核心洞察與法說會直擊
+### Q4 部門表現（NT$ 百萬）
+
+<div class="sw"><table>
+<thead><tr><th>部門</th><th>營收</th><th>占比</th><th>YoY</th><th>QoQ</th><th>部門利益</th><th>部門利益點評</th></tr></thead>
+<tbody>
+<tr><td><b>電源及零組件</b></td><td><b>80,506</b></td><td>50%</td><td class="good">+35%</td><td class="good">+7%</td><td><b>16,277</b></td><td>年增 93%</td></tr>
+<tr><td><b>基礎設施</b></td><td><b>59,089</b></td><td>37%</td><td class="good">+94%</td><td class="good">+12%</td><td><b>10,968</b></td><td>年增 287%</td></tr>
+<tr><td><b>自動化</b></td><td><b>14,369</b></td><td>9%</td><td class="good">+6%</td><td class="good">+8%</td><td><b>13</b></td><td class="warn">🟡 年減 83%</td></tr>
+<tr><td><b>交通</b></td><td><b>7,220</b></td><td>4%</td><td class="bad">-31%</td><td class="bad">-15%</td><td><b>-840</b></td><td class="bad">🔴 持續虧損</td></tr>
+</tbody></table></div>
+
+> 📌 部門營收合計 1,611.8 億元，與合併營收的差額屬「其他」。風扇與散熱管理歸在電源及零組件；資通訊與能源基礎設施歸在基礎設施。公司沒有公布 AI 或液冷的單獨營收，也沒有在簡報中揭露地區占比。
+
+---
+
+### 資產負債與現金流（NT$ 百萬）
+
+<div class="sw"><table>
+<thead><tr><th>指標</th><th>2025 年底／全年</th><th>2024 年底／全年</th><th>YoY</th><th>點評</th></tr></thead>
+<tbody>
+<tr><td><b>現金及約當現金</b></td><td><b>151,172.2</b></td><td>117,459.3</td><td class="good">+28.7%</td><td>—</td></tr>
+<tr><td><b>應收帳款</b></td><td><b>119,225.0</b></td><td>87,480.8</td><td class="warn">+36.3%</td><td>低於 Q4 營收增速</td></tr>
+<tr><td><b>存貨</b></td><td><b>101,478.3</b></td><td>83,856.3</td><td class="warn">+21.0%</td><td>—</td></tr>
+<tr><td><b>不動產、廠房及設備</b></td><td><b>142,039.8</b></td><td>115,710.4</td><td>+22.8%</td><td>持續擴產</td></tr>
+<tr><td><b>總資產</b></td><td><b>639,618.6</b></td><td>531,897.7</td><td>+20.3%</td><td>—</td></tr>
+<tr><td><b>借款＋公司債</b></td><td><b>59,067.4</b></td><td>58,226.8</td><td>+1.4%</td><td>淨現金 921 億</td></tr>
+<tr><td><b>歸屬母公司權益</b></td><td><b>268,058.0</b></td><td>230,087.3</td><td class="good">+16.5%</td><td>每股淨值 103.2 元</td></tr>
+<tr><td><b>營業現金流</b></td><td><b>98,474.3</b></td><td>72,895.0</td><td class="good">+35.1%</td><td>Q4 單季 381.6 億</td></tr>
+<tr><td><b>資本支出</b></td><td><b>45,722.2</b></td><td>33,430.0</td><td class="warn">+36.8%</td><td>Q4 單季 162.0 億</td></tr>
+<tr><td><b>自由現金流</b></td><td><b>52,752.1</b></td><td>39,465.0</td><td class="good">+33.7%</td><td>Q4 單季 219.6 億</td></tr>
+</tbody></table></div>
+
+> 📌 借款＋公司債＝短期借款 23.6 億＋應付公司債 355.6 億＋長期借款 211.4 億，不含列在其他流動負債的一年內到期部分。自由現金流＝營業現金流－取得不動產、廠房及設備（本文推算）。
+
+---
+
+## 2. 🔍 五大核心洞察
 
 <div class="sb">
-<h3>🎯 洞察一：AI 液冷散熱迎來爆發拐點，從零組件躍升為「整櫃全方位整合方案」</h3>
-<p>法說會高層指出，GB200 伺服器每櫃功耗突破 120kW，氣冷已達物理極限。台達電不僅供應冷板（Cold Plate）與風扇，更跨足冷卻分配單元（CDU）與分流管（Manifold），成功打入 NVIDIA 與四大 CSP 供應鏈。基礎設施部門 Q4 營收大增 32%，毛利率超越集團平均，成為獲利最高引擎。</p>
+<h3>🎯 洞察一：基礎設施營收年增 94%，占比升到 37%</h3>
+<p>基礎設施 Q4 營收 590.9 億元，年增 94%、季增 12%，占比由去年同季的 27% 升到 37%；部門利益 109.7 億元，年增 287%。與去年同季公布的 304.8 億元相比，多出 286 億元，約占全公司營收增額的 60%（本文推算）。最大部門電源及零組件也年增 35%，兩者合計占營收 86%。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察二：AI 電源瓦數三級跳，高壓直流與伺服器電源市佔突破五成</h3>
-<p>高階 AI 伺服器電源供應器（PSU）需求由 3.2kW 飆升至 5.5kW 以上，單價與毛利同步暴衝。台達電在伺服器電源全球市佔已突破 50%，並引領 800V 高壓直流（HVDC）架構標準制定，客戶難以尋得第二供應商，構築牢不可破的技術轉換壁壘。</p>
+<h3>🎯 洞察二：營業利益年增 147%，毛利率和費用率都有貢獻</h3>
+<p>營益率由 9.4% 升到 16.3%，約增加 7.0pp，其中 3.8pp 來自毛利率、3.2pp 來自費用率下降（本文推算）。研發費用 130.6 億元、年增 17%，增速不到營收的一半。和 Q3 相比，營收再增 7.5%，但毛利率降 0.3pp，營益率也小降 0.2pp，季增的利益主要靠規模。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察三：本益比自 20x 暴衝至 65x，市場將台達電視為「散熱硬核科技股」重估</h3>
-<p>過去一年股價自 NT$275 狂飆至 NT$1,565，漲幅達 470%，市值一舉突破 3.9 兆新台幣。本益比推升至 65x，主因市場評價模型從「傳統電子製造代工」徹底升級為「全球 AI 基礎設施核心受惠者」。然而高倍數估值對未來兩年獲利複合成長率提出極嚴苛檢驗。</p>
+<h3>🎯 洞察三：本業季增，EPS 卻季減 6.8%</h3>
+<p>營業利益季增 6.5%，但營業外收支由 Q3 的淨收入 21.7 億元轉為淨損失 7.7 億元，歸屬母公司淨利季減 6.9%。公司 2/25 公告認列資產減損約 13 億元，影響 EPS 約 0.52 元，不影響現金流。若減損全部在 Q4 認列，加回後 EPS 約 7.19 元，與 Q3 的 7.16 元相當（本文推算）。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察四：泰國第三特區新廠產能開出，海外在地化製造解除地緣政治疑慮</h3>
-<p>為因應北美 CSP 客戶對供應鏈韌性的要求，台達電泰國（Delta Thailand）新廠全面投產，並擴大美國德州與達拉斯系統組裝基地。海外非兩岸產能比重已突破 45%，成功規避關稅風險並保障高階散熱組件準時交貨，深獲美系雲端巨頭信賴。</p>
+<h3>🎯 洞察四：交通虧損、自動化接近損益兩平</h3>
+<p>交通部門 Q4 營收 72.2 億元，年減 31%，虧損 8.4 億元；全年虧損 11.9 億元，由前一年獲利轉虧。自動化 Q4 營收年增 6% 到 143.7 億元，部門利益只有 0.1 億元，全年利益 5.6 億元、年減 39%。兩個部門合計占 Q4 營收 13%，對獲利幾乎沒有貢獻。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察五：工業自動化觸底築底，2026 年有望迎來設備換機補庫存循環</h3>
-<p>雖然自動化事業部全年微幅衰退，但 Q4 衰退幅度已收斂至 -11.2%，歐洲與東南亞工廠自動化詢單量回溫。管理層預估隨著半導體後段封裝與鋰電池擴產重啟，自動化事業將於 2026 上半年迎來逐季復甦，成為集團下一個接棒動能。</p>
+<h3>🎯 洞察五：現金流支應擴產，股利由 7.0 元升到 11.6 元</h3>
+<p>2025 全年營業現金流 984.7 億元、年增 35%，資本支出 457.2 億元、年增 37%，自由現金流 527.5 億元。董事會擬配發每股現金股利 11.6 元，總額 301.3 億元，約為淨利的 50%，自由現金流足以支應。應收帳款年增 36%、存貨年增 21%，都低於 Q4 營收增速。</p>
 </div>
 
 ---
@@ -108,82 +128,71 @@ draft: false
 ## 3. 🛡️ 護城河與 2026 展望
 
 <div class="sb">
-<h3>🏰 核心護城河：電力電子全棧整合與伺服器散熱全球絕對單極壟斷</h3>
-<p>台達電具備全球唯一從電網輸入、變壓、配電、不斷電（UPS）到晶片級液冷散熱的垂直整合能力。在 AI GPU 熱功耗暴增的時代，系統穩定度即是客戶的生命線，極高的認證門檻造就了客戶難以替換的龐大護城河。</p>
+<h3>🏰 核心護城河：電源本業的獲利能力與持續研發</h3>
+<p>電源及零組件 2025 全年營收 2,800.3 億元、部門利益 561.8 億元，利益率約 20%；基礎設施利益率約 16%（本文推算）。公司全年研發費用 487.4 億元，占營收 8.8%，年增 17%。產品由零組件、電源系統、風扇與熱管理延伸到資通訊及能源基礎設施。簡報沒有揭露市占率、客戶名稱或 AI 營收占比，本文不引用。</p>
 </div>
 
-### 2026 管理層展望
-
-> 📌 台達電不提供全年量化財測。管理層預估自動化事業將於 2026 上半年逐季復甦（見上方洞察）；本文不列未經查證的第三方預估數字。
+> 📌 **2026 展望**：公司不提供量化財測，法說會簡報也沒有 2026 年的營收或獲利數字。
 
 ---
 
 ## 4. ⚠️ 風險提示
 
-<h3 class="risk-red">🔴 高風險（High Risk）</h3>
+<h3 class="risk-red">🔴 高風險</h3>
 <div class="sb rh"><ul>
-<li><b>本益比處於 65x 歷史極限高檔</b>：若 AI 伺服器資本支出放緩或液冷驗證延宕，高估值將面臨嚴峻均值回歸回調壓力。</li>
-<li><b>散熱同業殺價競爭與認證挑戰</b>：奇鋐、雙鴻及美系散熱大廠加速切入液冷市場，若引發價格戰恐侵蝕高毛利率。</li>
+<li><b>估值高</b>：以 2025 EPS 計，本益比約 61.8 倍，成長放緩時下修空間大。</li>
+<li><b>成長集中</b>：電源及零組件與基礎設施合計占 Q4 營收 86%，資料中心投資若放緩，影響會很直接。</li>
 </ul></div>
 
-<h3 class="risk-gold">🟡 中風險（Medium Risk）</h3>
+<h3 class="risk-gold">🟡 中風險</h3>
 <div class="sb rm"><ul>
-<li><b>工業自動化景氣復甦步調遲緩</b>：全球傳統製造業資本支出若未能如期回溫，將持續拖累自動化部門營業利益率。</li>
-<li><b>海外擴產管理成本與良率爬坡</b>：泰國與美歐新廠人力及在地法規遵循成本上升，短期恐壓抑部分營業槓桿。</li>
+<li><b>業外波動</b>：一季之間由淨收入 21.7 億元轉為淨損失 7.7 億元。</li>
+<li><b>交通部門虧損</b>：Q4 虧損 8.4 億元，比 Q3 明顯擴大，營收仍在下滑。</li>
 </ul></div>
 
-<h3 class="risk-green">🟢 低風險／潛在機會（Low Risk / Opportunity）</h3>
+<h3 class="risk-green">🟢 低風險／潛在機會</h3>
 <div class="sb rl"><ul>
-<li><b>資料中心微電網與儲能系統爆發</b>：北美缺電潮推升企業自主供電需求，台達電固態變壓器與微電網將迎大單。</li>
-<li><b>電動車充電與驅動系統長線增長</b>：全球充電樁標準規格底定，長期有望成為第三大營運支柱。</li>
+<li><b>營業槓桿</b>：2025 全年營收增 31.8%，營業利益增 76.1%。</li>
+<li><b>淨現金</b>：年底淨現金約 921 億元，擴產不必大幅舉債。</li>
 </ul></div>
 
 ---
 
 ## 5. 📊 估值觀察
 
-### 估值指標與歷史區間分析
+### 估值指標（以 2026/2/26 收盤價計）
 
 <div class="sw"><table>
-<thead><tr><th>估值核心指標</th><th>最新數值</th><th>歷史 5 年中位數</th><th>溢折價狀態</th><th>指標分析與結論</th></tr></thead>
+<thead><tr><th>指標</th><th>數值</th><th>點評</th></tr></thead>
 <tbody>
-<tr><td><b>最新收盤價 (NT$)</b></td><td><b>NT$1,510</b></td><td>NT$320</td><td>+372%</td><td class="good">🟢 52 週區間 NT$275 - NT$1,565</td></tr>
-<tr><td><b>總市值 (Market Cap)</b></td><td><b>NT$3.92 兆</b></td><td>NT$8,300 億</td><td>+372%</td><td class="good">🟢 穩居台股權值第 3 大巨頭</td></tr>
-<tr><td><b>歷史 TTM 本益比 (P/E)</b></td><td><b>65.2x</b></td><td>21.5x</td><td class="bad">+203%</td><td class="bad">🔴 處於歷史極值區間，需高度成長消化</td></tr>
-<tr><td><b>股價淨值比 (P/B)</b></td><td><b>14.6x</b></td><td>3.8x</td><td class="bad">+284%</td><td class="bad">🔴 反映輕資產與高 ROE 的極端溢價</td></tr>
-<tr><td><b>現金股息殖利率</b></td><td><b>0.46%</b></td><td>3.20%</td><td class="warn">-274bps</td><td class="warn">🟡 配息 NT$7.0，殖利率受股價推升壓縮</td></tr>
-<tr><td><b>自由現金流收益率</b></td><td><b>1.23%</b></td><td>4.50%</td><td class="warn">-327bps</td><td class="warn">🟡 現金流入強勁但市值基數龐大</td></tr>
+<tr><td><b>收盤價</b></td><td>NT$1,430</td><td>一年前 399 元</td></tr>
+<tr><td><b>市值（估算）</b></td><td>NT$3.71 兆</td><td>25.98 億股</td></tr>
+<tr><td><b>企業價值 EV（估算）</b></td><td>NT$3.68 兆</td><td>含非控制權益 573 億</td></tr>
+<tr><td><b>本益比</b></td><td>61.8x</td><td>EPS 23.14 元</td></tr>
+<tr><td><b>股價營收比</b></td><td>6.7x</td><td>—</td></tr>
+<tr><td><b>EV／營業利益</b></td><td>43.8x</td><td>—</td></tr>
+<tr><td><b>股價淨值比</b></td><td>13.9x</td><td>—</td></tr>
+<tr><td><b>現金殖利率</b></td><td>0.81%</td><td>以擬配 11.6 元計</td></tr>
+<tr><td><b>自由現金流殖利率</b></td><td>1.42%</td><td>—</td></tr>
 </tbody></table></div>
 
----
+> 📌 倍數都以 2025 全年數字計算（本文推算）。股數＝股本 259.75 億元÷面額 10 元。EV＝市值＋借款與公司債＋非控制權益－現金。股價取自 Yahoo Finance，未還原股利。
 
-### AI 伺服器電源與散熱同業估值橫向對照（Peer Comparison）
-
-<div class="sw"><table>
-<thead><tr><th>企業名稱 (代號)</th><th>總市值 (NT$B)</th><th>TTM PE</th><th>Forward PE</th><th>毛利率 (GM%)</th><th>主要 AI 核心受惠產品</th></tr></thead>
-<tbody>
-<tr><td><b>台達電 (2308)</b></td><td><b>3,923</b></td><td><b>65.2x</b></td><td><b>—</b></td><td><b>34.3%</b></td><td class="good">🟢 電源市佔過半、CDU/冷板液冷全整合</td></tr>
-<tr><td><b>奇鋐 (3017)</b></td><td>365</td><td>35.8x</td><td>26.5x</td><td>23.8%</td><td class="good">🟢 3D VC 散熱模組與美系 CSP 冷板</td></tr>
-<tr><td><b>雙鴻 (3324)</b></td><td>125</td><td>38.2x</td><td>28.0x</td><td>26.5%</td><td class="good">🟢 水冷散熱排、伺服器水冷板</td></tr>
-<tr><td><b>光寶科 (2301)</b></td><td>320</td><td>18.5x</td><td>15.2x</td><td>21.5%</td><td class="warn">🟡 伺服器電源供應器與備援電池</td></tr>
-<tr><td><b>台積電 (2330)</b></td><td>28,500</td><td>22.8x</td><td>19.8x</td><td>66.4%</td><td class="good">🟢 先進製程與 CoWoS 晶圓代工霸主</td></tr>
-</tbody></table></div>
-
-> 📌 **同業評價解析**：台達電目前 65x 的 TTM 本益比遠高於散熱同業奇鋐（35.8x）與雙鴻（38.2x），其溢價來自於「電源 + 散熱系統級整合」的不可替代性與全球一線 CSP 直接綁定地位。但短線若成長動能放緩，估值收斂風險高於同業。
+> 📅 **事後回顧（2026/12 補記）**：正文只用 2026/2/27 前公開的資訊。2026 Q1 到 Q3 營收依序為 1,593.5 億、1,832.6 億、1,970.6 億元，EPS 為 7.91、9.68、9.04 元，毛利率為 37.0%、35.6%、34.1%（公開資訊觀測站）。公司在 2026 年股東會營業報告書表示，資料中心液冷是 2025 年基礎設施業務的主要成長動能，但仍未揭露金額。
 
 ---
 
 ## 6. 📋 關鍵觀察
 
-- **AI 液冷奠定新獲利週期**：基礎設施部門營收年增 32%，CDU 與冷板出貨放量，推升毛利率突破 34%，轉型成果卓著。
-- **高階伺服器電源單極獨大**：AI 伺服器瓦數倍增鞏固台達電市佔優勢，高壓直流與專利架構形成極高競爭壁壘。
-- **海外雙軌供應鏈成型**：泰國與美國在地化組裝大幅降低地緣政治風險，成為北美雲端客戶首選供應商。
-- **估值重估處於歷史高檔**：65x 本益比與 14.6x 本淨比已充分反映樂觀看法，投資人需密切追蹤 GB200 放量進度與毛利動向。
-- **現金牛體質支持擴產**：單季 OCF 與全年 FCF 雙創新高，全額自籌資本支出，無財務槓桿擴張壓力。
+- **營收年增 41.5%**：基礎設施年增 94%，貢獻約六成增額。
+- **營益率 16.3%**：比去年高 7.0pp，但比 Q3 低 0.2pp。
+- **EPS 6.67 元、季減 6.8%**：主因是業外轉負，含約 13 億元資產減損。
+- **股利 11.6 元**：配發率約 50%，由自由現金流支應。
+- **後續觀察**：毛利率能否守在 34% 以上、交通部門何時止虧。
 
-> 💡 **一句話總結**：台達電成功從傳統電源大廠躍升為全球 AI 資料中心「電力與液冷散熱」不可或缺的基石，唯 65 倍本益比要求後續幾季交出無懈可擊的高成長成績單。
+> 💡 **一句話總結**：台達電 Q4 本業維持高速成長，基礎設施是最大推力；EPS 季減來自業外與減損，而 61.8 倍本益比已經要求成長延續。
 
 <div class="disc">
-<b>免責聲明與版權宣告</b><br>
-本報告所載之數據、圖表及觀點僅供研究參考，不構成任何形式之買賣建議、投資要約或法律意見。財務數據取自台達電子官方財務報告及公開觀測站資訊，實際營運可能受總體經濟、地緣政治、原物料成本及客戶資本支出波動影響。投資人應獨立評估風險並自負盈虧。版權所有，轉載請註明出處。
+<b>免責聲明（Disclaimer）</b>：本報告僅為客觀財務數據整理與產業戰略分析，不構成任何證券之買入、賣出或持有建議，亦不提供目標價預測。投資人應獨立判斷並自負投資風險。<br><br>
+<b>資料來源（Sources）</b>：公開資訊觀測站台達電 114 年第 4 季與第 3 季合併財務報告；公開資訊觀測站重大訊息（2026-02-25：財報通過、股利分派、資產減損）；台達電 4Q25 與 4Q24 法人說明會簡報；台達電 2026 年股東常會議事手冊（僅用於事後回顧）；Yahoo Finance 股價（2308.TW，2026-02-26）。
 </div>
