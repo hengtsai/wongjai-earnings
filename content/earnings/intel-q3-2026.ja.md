@@ -73,7 +73,7 @@ draft: false
 <tr><td><b>有形固定資産（PP&E）</b></td><td>$105,314</td><td>$105,741</td><td>-0.4%</td><td>$105,047</td><td>+0.3%</td><td class="good">🟢 四半期の減価償却は$3,042Mに達する</td></tr>
 <tr><td><b>総資産 (Total Assets)</b></td><td><b>$228,574</b></td><td>$202,439</td><td class="good">+12.9%</td><td>$204,514</td><td class="good">+11.8%</td><td class="good">🟢 総資産は過去最高</td></tr>
 <tr><td><b>有利子負債合計（短期＋長期）</b></td><td>$50,134</td><td>$50,537</td><td class="good">-0.8%</td><td>—</td><td>—</td><td class="good">🟢 短期$3,817M＋長期$46,317M</td></tr>
-<tr><td><b>ネットキャッシュ（Net Cash）</b></td><td><b>+$3,871</b></td><td>-$20,810</td><td class="good">マイナスからプラスへ</td><td>—</td><td>—</td><td class="good">🟢 <b>3年ぶりにネットキャッシュに復帰</b></td></tr>
+<tr><td><b>ネットキャッシュ（Net Cash）</b></td><td><b>+$3,871</b></td><td>-$20,810</td><td class="good">プラス転換</td><td>—</td><td>—</td><td class="good">🟢 <b>3年ぶりにネットキャッシュに復帰</b></td></tr>
 <tr><td><b>親会社株主に帰属する持分</b></td><td><b>$114,914</b></td><td>$87,542</td><td class="good">+31.3%</td><td>—</td><td>—</td><td class="good">🟢 1株当たり純資産（BPS）は<b>$21.65</b>に回復</td></tr>
 <tr><td><b>営業キャッシュフロー（OCF）</b></td><td><b>$5,082</b></td><td>$7,006</td><td class="warn">-27.5%</td><td>$2,546</td><td class="good">+99.6%</td><td class="good">🟢 9M26の累計OCFは$13,184M</td></tr>
 <tr><td><b>設備投資総額（Gross CapEx）</b></td><td><b>$4,219</b></td><td>$2,652</td><td class="warn">+59.1%</td><td>$2,956</td><td class="warn">+42.7%</td><td class="warn">🟡 装置の発注は前期比40%増、通期で約$20B</td></tr>
