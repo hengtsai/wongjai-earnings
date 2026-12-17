@@ -1,0 +1,8 @@
+{{ define "main" }}
+{{- /* 自訂 404（Challenger P3，2026-12-17）。Netlify 對所有找不到的網址回 /404.html（繁中）。 */ -}}
+<div class="container not-found">
+  <h1>{{ i18n "not_found_title" }}</h1>
+  <p>{{ i18n "not_found_body" }}</p>
+  <p><a href="{{ site.Home.RelPermalink }}">{{ i18n "back_home" }} →</a>{{ with site.GetPage "/earnings" }}　<a href="{{ .RelPermalink }}">{{ i18n "earnings_list_title" }} →</a>{{ end }}</p>
+</div>
+{{ end }}

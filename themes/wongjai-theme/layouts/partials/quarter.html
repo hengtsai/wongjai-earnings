@@ -1,0 +1,3 @@
+{{- /* 期間的顯示寫法（Steve E8，2026-12-17）：FY2027 Q2 → FY27 Q2，曆年制 2026 Q3 不變。
+     只改顯示，front matter 的 quarter 欄位不動（排序與上下季連結用它）。參數：quarter 字串。 */ -}}
+{{- return (replaceRE `\bFY20(\d\d)\b` "FY$1" (string .)) -}}

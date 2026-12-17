@@ -8,26 +8,30 @@
 {{- $co := index (partialCached "companies.html" "all") $ticker -}}
 {{- $cp := false -}}
 {{- if $isEarn }}{{ with site.GetPage (printf "/companies/%s" (lower $ticker)) }}{{ $cp = . }}{{ end }}{{ end -}}
+{{- /* 同公司上一季／下一季：以繁中原文的發布日排序，再換成目前語言的版本。
+     用「同代號＋同 quarter」對到自己（2026-12-17：原本比 File.UniqueID，外語頁對不到、側欄上下季是空的；
+     譯本有 translationKey、繁中沒有，TranslationKey 也對不上。同一家公司每季只有一篇） */ -}}
+{{- $self := . -}}{{- range .AllTranslations }}{{ if eq .Language.Lang $defLang }}{{ $self = . }}{{ end }}{{ end -}}
+{{- $prev := false -}}{{- $next := false -}}
+{{- if $isEarn -}}
+  {{- $hit := false -}}
+  {{- range partialCached "ticker-pages.html" $ticker $ticker -}}
+    {{- if eq (string .Params.quarter) (string $.Params.quarter) }}{{ $hit = true }}{{ $self = . }}
+    {{- else if not $hit }}{{ $next = . }}
+    {{- else if not $prev }}{{ $prev = . }}{{ end -}}
+  {{- end -}}
+{{- end -}}
 <div class="article-layout">
   <aside class="article-side">
     {{- if and $isEarn $co }}
-    {{- /* 同公司上一季／下一季：以繁中原文的發布日排序，再換成目前語言的版本 */ -}}
-    {{- $self := . -}}{{- range .AllTranslations }}{{ if eq .Language.Lang $defLang }}{{ $self = . }}{{ end }}{{ end -}}
-    {{- $sibs := partialCached "ticker-pages.html" $ticker $ticker -}}
-    {{- $prev := false -}}{{- $next := false -}}{{- $hit := false -}}
-    {{- range $sibs -}}
-      {{- if eq .File.UniqueID $self.File.UniqueID }}{{ $hit = true }}
-      {{- else if not $hit }}{{ $next = . }}
-      {{- else if not $prev }}{{ $prev = . }}{{ end -}}
-    {{- end }}
     <div class="side-box">
       <div class="side-h">{{ i18n "same_company" }}</div>
       <div class="side-company">{{ index $co.name $lang }} <span class="num-font">({{ $ticker }})</span></div>
       <div class="side-nav">
         {{- with $next }}{{ $l := partial "localized.html" (dict "page" . "lang" $lang) }}
-        <a href="{{ $l.url }}">↑ {{ i18n "next_quarter" }} <span class="q">{{ .Params.quarter }}</span></a>{{ end }}
+        <a href="{{ $l.url }}">↑ {{ i18n "next_quarter" }} <span class="q">{{ partial "quarter.html" .Params.quarter }}</span></a>{{ end }}
         {{- with $prev }}{{ $l := partial "localized.html" (dict "page" . "lang" $lang) }}
-        <a href="{{ $l.url }}">↓ {{ i18n "prev_quarter" }} <span class="q">{{ .Params.quarter }}</span></a>{{ end }}
+        <a href="{{ $l.url }}">↓ {{ i18n "prev_quarter" }} <span class="q">{{ partial "quarter.html" .Params.quarter }}</span></a>{{ end }}
         {{- with $cp }}
         <a href="{{ .RelPermalink }}">{{ i18n "company_overview" }} ›</a>{{ end }}
       </div>
@@ -52,11 +56,14 @@
     })();
     </script>
     {{ end }}
+    {{- if and (eq .Section "posts") (not .Date.IsZero) }}
+    <div class="snapshot-note" role="note">{{ i18n "snapshot_note" (dict "Date" (.Date.Format "2006-01-02")) }}</div>
+    {{- end }}
     <header class="article-header">
       <div class="art-top">
         <div class="art-badges">
           {{- if $ticker }}{{ if $cp }}<a class="ticker-badge" href="{{ $cp.RelPermalink }}">{{ $ticker }}</a>{{ else }}<span class="ticker-badge">{{ $ticker }}</span>{{ end }}{{ end }}
-          {{- with .Params.quarter }}<span class="quarter-badge">{{ . }}</span>{{ end }}
+          {{- with .Params.quarter }}<span class="quarter-badge">{{ partial "quarter.html" . }}</span>{{ end }}
           {{- if not .Date.IsZero }}<time class="art-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>{{ end }}
         </div>
         {{- if .IsTranslated }}
@@ -74,9 +81,54 @@
       <p class="article-summary"><span class="kicker">{{ i18n "summary_kicker" }}</span>{{ . }}</p>
       {{ end }}
     </header>
+    <details class="toc-m" id="tocMobile" hidden>
+      <summary><span class="toc-m-label">{{ i18n "toc_heading" }}</span><span class="toc-m-cur" aria-live="off"></span></summary>
+      <ol></ol>
+    </details>
     <div class="article-content" data-kpi-more="{{ i18n "kpi_show_more" }}" data-kpi-less="{{ i18n "kpi_show_less" }}">
       {{ .Content }}
     </div>
+    {{- /* 文末下一步（Steve E6，2026-12-17）：同公司上一季、同產業最新、同週其他財報 */ -}}
+    {{- if $isEarn }}
+    {{- $picks := slice -}}
+    {{- $used := slice $self.File.UniqueID -}}
+    {{- with $prev }}{{ $picks = $picks | append (dict "label" (i18n "ns_prev_quarter") "page" .) }}{{ $used = $used | append .File.UniqueID }}{{ end -}}
+    {{- $all := partialCached "earnings-all.html" "all" -}}
+    {{- with $co -}}
+      {{- $ind := .industry -}}{{- $found := false -}}
+      {{- range $all -}}
+        {{- if and (not $found) (ne (string .Params.ticker) $ticker) (not (in $used .File.UniqueID)) -}}
+          {{- $c2 := index (partialCached "companies.html" "all") (string .Params.ticker) -}}
+          {{- if and $c2 (eq $c2.industry $ind) }}{{ $found = . }}{{ end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- with $found }}{{ $picks = $picks | append (dict "label" (i18n "ns_industry") "page" .) }}{{ $used = $used | append .File.UniqueID }}{{ end -}}
+    {{- end -}}
+    {{- $best := false -}}{{- $gap := 99999999 -}}
+    {{- range $all -}}
+      {{- if and (ne (string .Params.ticker) $ticker) (not (in $used .File.UniqueID)) -}}
+        {{- $d := sub .Date.Unix $self.Date.Unix -}}{{- if lt $d 0 }}{{ $d = sub 0 $d }}{{ end -}}
+        {{- if and (le $d 345600) (lt $d $gap) }}{{ $gap = $d }}{{ $best = . }}{{ end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- with $best }}{{ $picks = $picks | append (dict "label" (i18n "ns_same_week") "page" .) }}{{ end -}}
+    {{- if $picks }}
+    <nav class="next-steps" aria-label="{{ i18n "next_steps" }}">
+      <h2 class="ns-head">{{ i18n "next_steps" }}</h2>
+      <div class="ns-grid">
+      {{- range $picks }}
+        {{- $l := partial "localized.html" (dict "page" .page "lang" $lang) }}
+        {{- $t := $l.page.Title -}}{{- if findRE `：|: ` $t 1 }}{{ $r := replaceRE `^.*?(：|: )` "" $t 1 }}{{ if gt (len $r) 8 }}{{ $t = $r }}{{ end }}{{ end }}
+        <a class="ns-card" href="{{ $l.url }}"{{ if $l.fallback }} hreflang="{{ $l.page.Language.LanguageCode }}"{{ end }}>
+          <span class="ns-label">{{ .label }}</span>
+          <span class="ns-meta"><span class="ticker-badge">{{ .page.Params.ticker }}</span><span class="quarter-badge">{{ partial "quarter.html" .page.Params.quarter }}</span>{{ if $l.fallback }}<span class="lang-badge">{{ i18n "original_badge" }}</span>{{ end }}</span>
+          <span class="ns-title">{{ $t }}</span>
+        </a>
+      {{- end }}
+      </div>
+    </nav>
+    {{- end }}
+    {{- end }}
   </article>
 </div>
 {{ end }}

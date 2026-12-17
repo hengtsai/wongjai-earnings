@@ -13,7 +13,7 @@
   <a class="company-card" data-item data-ticker="{{ $ticker }}" data-market="{{ .market }}" data-industry="{{ .industry }}" data-search="{{ lower (delimit $search " ") }}" href="{{ $cp.RelPermalink }}">
     <div class="cc-top"><span class="ticker-badge">{{ $ticker }}</span><span class="cc-market">{{ i18n (printf "filter_%s" .market) }}</span></div>
     <div class="cc-name">{{ index .name $lang }}</div>
-    <div class="cc-meta">{{ (index $pages 0).Params.quarter }} · {{ i18n "reports_count" (dict "Count" (len $pages)) }}</div>
+    <div class="cc-meta">{{ partial "quarter.html" (index $pages 0).Params.quarter }} · {{ i18n "reports_count" (dict "Count" (len $pages)) }}</div>
   </a>
   {{- end }}
   {{- end }}

@@ -5,7 +5,7 @@
     <ul class="nav-links">
       {{ partial "navlink.html" (dict "path" "/earnings" "label" (i18n "nav_earnings") "page" .) }}
       {{ partial "navlink.html" (dict "path" "/companies" "label" (i18n "nav_companies") "page" .) }}
-      {{ partial "navlink.html" (dict "path" "/posts" "label" (i18n "nav_posts") "page" . "class" "nav-secondary") }}
+      {{- /* 「分析」欄目只有一篇舊文，2026-12-17 從導覽拿掉（Challenger C4），網址保留 */}}
       {{ partial "navlink.html" (dict "path" "/about" "label" (i18n "nav_about") "page" . "class" "nav-secondary") }}
     </ul>
     <div class="nav-tools">

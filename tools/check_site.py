@@ -20,7 +20,9 @@ def exists(root, url):
 
 def content(path):
     s = open(path, encoding='utf-8').read()
-    m = re.search(r'<div class="?article-content"?[^>]*>(.*)</div>\s*</article>', s, re.S)
+    # 文末「繼續閱讀」（2026-12-17）接在內文後面：先找它，沒有再找 </article>
+    m = re.search(r'<div class="?article-content"?[^>]*>(.*)</div>\s*<nav class="?next-steps', s, re.S) \
+        or re.search(r'<div class="?article-content"?[^>]*>(.*)</div>\s*</article>', s, re.S)
     return m.group(1).strip() if m else None
 
 def main():

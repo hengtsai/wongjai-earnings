@@ -1,0 +1,2 @@
+{{- /* 全部財報（繁中原文，新到舊）。用 partialCached 呼叫。文末「同產業最新、同週其他財報」用（2026-12-17）。 */ -}}
+{{- return ((where (index hugo.Sites 0).RegularPages "Section" "earnings").ByDate.Reverse) -}}

@@ -1,11 +1,11 @@
 {{ define "main" }}
-{{- /* 列表頁（2026-11-28 改版）。財報：篩選工具列＋依發布年月分段；其他欄目與標籤頁：搜尋＋卡片。
+{{- /* 列表頁（2026-11-28 改版；2026-12-17 標題照語言、舊月份由 site.js 收合，沒有 JS 時全部顯示）。財報：篩選工具列＋依發布年月分段；其他欄目與標籤頁：搜尋＋卡片。
      欄目頁各語言都列全部文章，沒有譯本的放繁中原文；標籤頁只列這個語言的。 */ -}}
 {{- $isEarn := and (eq .Kind "section") (eq .Section "earnings") -}}
 {{- $pages := .Pages.ByDate.Reverse -}}
 {{- if eq .Kind "section" }}{{ $pages = partial "merged-pages.html" (dict "lang" .Language.Lang "sections" (slice .Section)) }}{{ end -}}
 <div class="container" data-filter-scope>
-  <h1 class="page-title">{{ .Title }}</h1>
+  <h1 class="page-title">{{ if $isEarn }}{{ i18n "earnings_list_title" }}{{ else }}{{ .Title }}{{ end }}</h1>
   {{ if $isEarn }}
   {{ partial "filters.html" (dict "page" . "translated" true) }}
   {{- $month := "" -}}
@@ -17,7 +17,7 @@
       {{- $month = $m -}}
       {{- $count := 0 -}}{{- range $pages }}{{ if eq (.Date.Format "2006-01") $m }}{{ $count = add $count 1 }}{{ end }}{{ end }}
   <section class="month-group">
-    <h2 class="month-head">{{ $p.Date | time.Format (i18n "month_layout") }} <small>{{ i18n "reports_count" (dict "Count" $count) }}</small></h2>
+    <h2 class="month-head" data-toggle-label="{{ i18n "month_toggle" }}">{{ $p.Date | time.Format (i18n "month_layout") }} <small>{{ i18n "reports_count" (dict "Count" $count) }}</small></h2>
     <div class="earnings-grid">
     {{- end }}
     {{ partial "card.html" (dict "page" $p "lang" $.Language.Lang "summary" true) }}

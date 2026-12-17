@@ -73,3 +73,18 @@
 
 [context.branch-deploy]
   command = "hugo --gc --minify -b $DEPLOY_PRIME_URL"
+
+# 快取（Challenger P3，2026-12-17）：CSS／JS 網址帶內容雜湊（baseof.html 的 ?v=），內容改了網址就變，可以放心快取一週；
+# 字型檔名固定、內容不會改，快取一年。HTML 維持 Netlify 預設（每次都檢查）。
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

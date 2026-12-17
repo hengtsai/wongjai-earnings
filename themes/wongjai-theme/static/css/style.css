@@ -536,6 +536,97 @@ button { font: inherit; color: inherit; }
   .nav-links a { padding: 6px 7px; }
 }
 
+/* ---------- 2026-12-17 三站清單（Steve／Challenger）---------- */
+/* 首頁統計列：三段各自不斷行（E9） */
+.hs-part { white-space: nowrap; }
+.hs-sep { color: var(--text-muted); }
+/* 卡片：公司名放在代號旁（E7） */
+.card-co { font-size: .8rem; font-weight: 600; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 12em; }
+/* 財報列表：月份標題可收合（E3） */
+.month-head .month-toggle {
+  display: flex; align-items: baseline; gap: 10px; width: 100%; padding: 4px 0; margin: 0;
+  border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer;
+}
+.month-head .month-toggle:hover { color: var(--brand); }
+.month-head .mt-arrow { margin-left: auto; font-size: .8rem; color: var(--text-muted); }
+.month-head .mt-arrow::before { content: "▾"; }
+.month-group.collapsed .mt-arrow::before { content: "▸"; }
+.month-group.collapsed .earnings-grid { display: none; }
+.filtering .month-group.collapsed .earnings-grid { display: grid; }
+.filtering .month-group.collapsed .mt-arrow::before { content: "▾"; }
+.month-group.collapsed { margin-top: 6px; }
+/* 口徑說明收成一行（E5） */
+.article-content details.basis { margin: 14px 0; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); background: var(--bg-surface); }
+.article-content details.basis > summary { cursor: pointer; padding: 9px 14px; color: var(--text-muted); font-size: .86rem; font-weight: 600; list-style: none; }
+.article-content details.basis > summary::-webkit-details-marker { display: none; }
+.article-content details.basis > summary::before { content: "📌 "; }
+.article-content details.basis > summary::after { content: " ▸"; }
+.article-content details.basis[open] > summary::after { content: " ▾"; }
+.article-content details.basis > blockquote { margin: 0; border: 0; border-top: 1px solid var(--border-subtle); border-radius: 0 0 var(--radius-md) var(--radius-md); }
+/* 手機章節導覽（E4）：1100px 以下側欄不見時才出現，捲動時黏在導覽列下方，顯示目前在第幾節 */
+.toc-m { display: none; }
+@media (max-width: 1100px) {
+  .toc-m:not([hidden]) {
+    display: block; position: sticky; top: var(--nav-h); z-index: 20; margin: 14px 0;
+    background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); box-shadow: var(--shadow-card);
+  }
+  .toc-m > summary { display: flex; align-items: center; gap: 8px; padding: 9px 14px; cursor: pointer; list-style: none; font-size: .88rem; font-weight: 600; color: var(--text-secondary); }
+  .toc-m > summary::-webkit-details-marker { display: none; }
+  .toc-m > summary::after { content: "▾"; margin-left: auto; color: var(--text-muted); }
+  .toc-m[open] > summary::after { content: "▴"; }
+  .toc-m .toc-m-cur { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--brand); font-weight: 600; }
+  .toc-m .toc-m-cur:empty { display: none; }
+  .toc-m.stuck:not([open]) .toc-m-label { display: none; }
+  .toc-m.stuck { border-radius: 0 0 var(--radius-md) var(--radius-md); }
+  .toc-m ol { list-style: none; margin: 0; padding: 4px 8px 10px; max-height: 60vh; overflow-y: auto; border-top: 1px solid var(--border-subtle); }
+  .toc-m ol a { display: block; padding: 8px 8px; border-radius: 6px; color: var(--text-secondary); font-size: .9rem; line-height: 1.4; }
+  .toc-m ol a.active { color: var(--brand); background: var(--brand-soft); font-weight: 600; }
+}
+/* 文末下一步（E6） */
+.next-steps { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--border-subtle); }
+.next-steps .ns-head { font-size: 1.05rem; font-weight: 800; margin: 0 0 12px; }
+.ns-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.ns-card {
+  display: flex; flex-direction: column; gap: 6px; min-width: 0; padding: 12px 14px; border-radius: var(--radius-md);
+  background: var(--bg-surface); border: 1px solid var(--border-subtle); box-shadow: var(--shadow-card); color: inherit;
+}
+.ns-card:hover { text-decoration: none; border-color: var(--brand-border); }
+.ns-label { font-size: .74rem; font-weight: 700; letter-spacing: .04em; color: var(--text-muted); }
+.ns-meta { display: flex; flex-wrap: wrap; gap: 6px; }
+.ns-title { font-size: .9rem; font-weight: 600; line-height: 1.45; color: var(--text-primary); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+/* 舊「分析」文章的快照說明（C4） */
+.snapshot-note { margin: 0 0 14px; padding: 10px 14px; border-radius: var(--radius-md); background: var(--warn-bg); color: var(--warn-fg); font-size: .88rem; font-weight: 600; line-height: 1.5; }
+/* 404 */
+.not-found { padding: 60px 0 30px; text-align: center; }
+.not-found h1 { font-size: 1.6rem; font-weight: 800; }
+.not-found p { color: var(--text-muted); }
+/* 手機表格的點評列（E1）：桌機與列印不顯示 */
+.article-content tr.note-row { display: none; }
+@media (max-width: 600px) {
+  .article-content table.has-notes .note-col { display: none; }
+  /* 點評移走後，表頭與數字格可以在空白、連字號處換行，盡量塞進手機寬度 */
+  .article-content table.has-notes th { white-space: normal; word-break: keep-all; }
+  .article-content table.has-notes td.num { white-space: normal; word-break: keep-all; }
+  .article-content table.has-notes th, .article-content table.has-notes td { padding-left: 7px; padding-right: 7px; }
+  .article-content table.has-notes .c0 { width: 104px; min-width: 96px; }
+  .article-content table.has-notes tr.note-row { display: table-row; }
+  .article-content table.has-notes tr.has-note > td { border-bottom: 0; padding-bottom: 4px; }
+  .article-content tr.note-row > td {
+    padding: 0 9px 9px; font-size: 12px; line-height: 1.5; color: var(--text-muted); background: none; font-weight: 400;
+    white-space: normal;
+  }
+  .article-content tr.note-row > td .note-box {
+    position: sticky; left: 9px; max-width: calc(100vw - 64px);
+    padding: 6px 9px; border-radius: 6px; background: var(--bg-subtle);
+  }
+  .article-content tr.note-row > td.good .note-box { background: var(--pos-bg); color: var(--pos-fg); }
+  .article-content tr.note-row > td.warn .note-box { background: var(--warn-bg); color: var(--warn-fg); }
+  .article-content tr.note-row > td.bad .note-box { background: var(--neg-bg); color: var(--neg-fg); }
+  .article-content tbody tr.note-row:hover > td { background: none; }
+  .ns-grid { grid-template-columns: minmax(0, 1fr); }
+  .card-co { max-width: 9em; }
+}
+
 /* ---------- 列印（存成 PDF）---------- */
 @media print {
   :root, :root[data-theme="dark"] {
@@ -545,7 +636,10 @@ button { font: inherit; color: inherit; }
     --brand: #1D4ED8; --brand-contrast: #fff; --brand-soft: #eef2ff; --brand-border: #b6c4f5;
     --pos-fg: #0F766E; --pos-bg: #e6f4f2; --neg-fg: #B91C1C; --neg-bg: #fbeaea; --warn-fg: #92400E; --warn-bg: #fdf1e2;
   }
-  .navbar, .article-side, .footer-links, .toolbar, .chips, .kpi-more, .more-btn, .seg.home-tabs, .untranslated-note { display: none !important; }
+  .navbar, .article-side, .footer-links, .toolbar, .chips, .kpi-more, .more-btn, .seg.home-tabs, .untranslated-note, .toc-m, .next-steps, .article-content tr.note-row { display: none !important; }
+  .article-content table.has-notes .note-col { display: table-cell !important; }
+  .month-group.collapsed .earnings-grid { display: grid !important; }
+  .article-content details.basis > blockquote { display: block; }
   body { font-size: 11pt; background: #fff; }
   .article-layout { display: block; max-width: none; padding: 0; }
   .kpi-grid { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }

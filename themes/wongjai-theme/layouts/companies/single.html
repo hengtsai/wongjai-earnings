@@ -24,9 +24,12 @@
   </div>
   {{ end }}
 
+  {{- /* 歷季清單從第二篇開始：最新一季已經在上面（Steve E10，2026-12-17） */}}
+  {{- if gt (len $pages) 1 }}
   <div class="section-head"><h2 class="section-title">{{ i18n "earnings_timeline" }}</h2></div>
+  {{- end }}
   {{- $year := "" -}}
-  {{- range $pages -}}
+  {{- range after 1 $pages -}}
     {{- $y := .Date.Format "2006" -}}
     {{- if ne $y $year -}}
       {{- if $year }}</ul>{{ end }}
@@ -36,7 +39,7 @@
     {{- end }}
     {{- $l := partial "localized.html" (dict "page" . "lang" $lang) }}
     <li><a href="{{ $l.url }}"{{ if $l.fallback }} hreflang="{{ $l.page.Language.LanguageCode }}" title="{{ i18n "original_badge_title" }}"{{ end }}>
-      <span><span class="quarter-badge">{{ .Params.quarter }}</span></span>
+      <span><span class="quarter-badge">{{ partial "quarter.html" .Params.quarter }}</span></span>
       <span class="tl-title">{{ $l.page.Title }}</span>
       <span class="tl-date">{{ if $l.fallback }}<span class="lang-badge">{{ i18n "original_badge" }}</span>{{ end }}{{ .Date.Format "2006-01-02" }}</span>
     </a></li>

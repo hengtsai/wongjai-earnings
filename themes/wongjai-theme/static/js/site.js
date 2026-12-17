@@ -1,7 +1,8 @@
 /* Wongjai Earnings 前端（2026-11-28 改版）。全部是漸進增強：沒有 JavaScript 時內容照樣讀得到。
    - 深淺色切換（初始值在 baseof.html <head> 的 inline script 設定，避免換頁閃白）
    - 語言選單：點外面或按 Esc 關閉
-   - 文章：表格對齊與手機凍結首欄（table-align.js）、KPI 超過 4 張手機收合、章節導覽
+   - 文章：表格對齊與手機凍結首欄（table-align.js）、手機點評欄改成每列下方一行、KPI 超過 4 張手機收合、口徑說明收合、章節導覽（桌機側欄＋手機）
+   - 財報列表：只展開最近 2 個月，搜尋或篩選時全部展開
    - 列表／首頁：市場、產業、搜尋、只看已翻譯；首頁手機分頁 */
 (function () {
   'use strict';
@@ -31,6 +32,36 @@
     doc.addEventListener('keydown', function (e) { if (e.key === 'Escape' && ls.open) { ls.open = false; var s = $('summary', ls); if (s) s.focus(); } });
   }
 
+  /* ---------- 手機表格：最後一欄是「點評」時，改成每列下方一行（Steve E1、Challenger D 節，2026-12-17）----------
+     只處理最後一欄表頭正好是 點評／点评／Comment／コメント／코멘트 的表；有 rowspan／colspan 的表跳過。
+     複製一份到下方的說明列（.note-row），CSS 只在 ≤600px 顯示說明列、藏原本那一欄；桌機與列印不變。 */
+  var NOTE_HEAD = /^(?:點評|点评|comments?|コメント|코멘트)$/i;
+  function noteRows(t) {
+    var rows = t.rows; if (!rows.length || !t.tHead) return;
+    for (var r = 0; r < rows.length; r++) for (var i = 0; i < rows[r].cells.length; i++) {
+      if (rows[r].cells[i].rowSpan > 1 || rows[r].cells[i].colSpan > 1) return;
+    }
+    var hr = t.tHead.rows[t.tHead.rows.length - 1], n = hr.cells.length;
+    if (n < 3 || !NOTE_HEAD.test(hr.cells[n - 1].textContent.replace(/\s+/g, ' ').trim())) return;
+    t.classList.add('has-notes');
+    hr.cells[n - 1].classList.add('note-col');
+    Array.prototype.forEach.call(t.tBodies, function (tb) {
+      Array.prototype.slice.call(tb.rows).forEach(function (tr) {
+        if (tr.cells.length !== n) return;
+        var last = tr.cells[n - 1]; last.classList.add('note-col');
+        if (!last.textContent.trim()) return;
+        var nr = doc.createElement('tr'); nr.className = 'note-row';
+        var td = doc.createElement('td'); td.colSpan = n - 1;
+        ['good', 'warn', 'bad'].forEach(function (c) { if (last.classList.contains(c)) td.classList.add(c); });
+        var box = doc.createElement('div'); box.className = 'note-box';
+        box.innerHTML = last.innerHTML;
+        td.appendChild(box); nr.appendChild(td);
+        tr.classList.add('has-note');
+        tr.parentNode.insertBefore(nr, tr.nextSibling);
+      });
+    });
+  }
+
   /* ---------- 文章內文 ---------- */
   var content = $('.article-content');
   if (content) {
@@ -42,6 +73,7 @@
         wrap.insertBefore(w, t); w.appendChild(t); wrap = w;
       }
       if (window.WJTable) { try { window.WJTable.apply(t); } catch (e) {} }
+      noteRows(t);
       wrap.tabIndex = 0;
       wrap.setAttribute('role', 'region');
       var h = wrap.previousElementSibling;
@@ -71,9 +103,29 @@
       }
     }
 
-    // 章節導覽（桌機側欄）：抓 h2，拿掉裝飾用的 Emoji
+    // 第一個 h2 前的「📌 口徑說明」收成一行（Steve E5，2026-12-17）：手機預設收起、桌機預設展開
+    var firstH2 = $('h2', content);
+    $$('blockquote', content).some(function (bq) {
+      if (firstH2 && (bq.compareDocumentPosition(firstH2) & Node.DOCUMENT_POSITION_PRECEDING)) return true;
+      var b = bq.querySelector('strong, b');
+      if (!/^\s*📌/.test(bq.textContent) || !b) return false;
+      var det = doc.createElement('details'); det.className = 'basis';
+      var sum = doc.createElement('summary'); sum.textContent = b.textContent.replace(/[:：]\s*$/, '').trim();
+      det.appendChild(sum);
+      bq.parentNode.insertBefore(det, bq); det.appendChild(bq);
+      try { if (window.matchMedia('(min-width: 641px)').matches) det.open = true; } catch (e) {}
+      return true;
+    });
+
+    // 章節導覽（桌機側欄＋手機的 #tocMobile）：抓 h2，拿掉裝飾用的 Emoji
     var tocBox = $('#tocBox'), tocList = $('#tocList');
     var heads = $$('h2', content);
+    var tocM = $('#tocMobile'), tocMList = tocM ? $('ol', tocM) : null, tocMCur = tocM ? $('.toc-m-cur', tocM) : null, mLinks = [];
+    if (tocM && tocMList && heads.length >= 2) {
+      heads[0].parentNode.insertBefore(tocM, heads[0]);
+      tocM.hidden = false;
+      tocM.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a')) tocM.open = false; });
+    }
     if (tocBox && tocList && heads.length >= 2) {
       var links = [];
       heads.forEach(function (h, i) {
@@ -81,15 +133,22 @@
         var label = h.textContent.replace(/[\u{1F000}-\u{1FAFF}\u{2600}-\u{27BF}\u{2B00}-\u{2BFF}️‍]/gu, '').replace(/\s+/g, ' ').trim();
         var li = doc.createElement('li'), a = doc.createElement('a');
         a.href = '#' + h.id; a.textContent = label; li.appendChild(a); tocList.appendChild(li); links.push(a);
+        if (tocMList) { var li2 = li.cloneNode(true); tocMList.appendChild(li2); mLinks.push(li2.firstChild); }
       });
       tocBox.hidden = false;
       if ('IntersectionObserver' in window) {
         var cur = -1;
-        var setActive = function (i) { if (i === cur) return; cur = i; links.forEach(function (a, k) { a.classList.toggle('active', k === i); }); };
+        var setActive = function (i) {
+          if (i === cur) return; cur = i;
+          links.forEach(function (a, k) { a.classList.toggle('active', k === i); });
+          mLinks.forEach(function (a, k) { a.classList.toggle('active', k === i); });
+          if (tocMCur) tocMCur.textContent = i >= 0 ? (i + 1) + '/' + heads.length + ' ' + links[i].textContent.replace(/^\d+[.、．]\s*/, '') : '';
+        };
         var onScroll = function () {
-          var y = window.scrollY + 120, idx = 0;
+          var y = window.scrollY + 120, idx = -1;
           for (var i = 0; i < heads.length; i++) if (heads[i].getBoundingClientRect().top + window.scrollY <= y) idx = i;
           setActive(idx);
+          if (tocM) tocM.classList.toggle('stuck', !!tocM.parentNode && tocM.getBoundingClientRect().top <= (parseFloat(getComputedStyle(html).getPropertyValue('--nav-h')) || 56) + 1);
         };
         window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
       }
@@ -122,8 +181,22 @@
     var empty = $('.no-results', scope);
     var groups = $$('.month-group', scope);
     var timer = null;
+    // 財報列表只展開最近 2 個月，更早的收合（Steve E3／Challenger C6，2026-12-17）；搜尋或篩選時全部展開
+    groups.forEach(function (g, i) {
+      var h = $('.month-head', g); if (!h) return;
+      var grid = $('.earnings-grid', g); if (grid && !grid.id) grid.id = 'mg-' + i;
+      var b = doc.createElement('button'); b.type = 'button'; b.className = 'month-toggle';
+      b.setAttribute('aria-controls', grid ? grid.id : '');
+      while (h.firstChild) b.appendChild(h.firstChild);
+      var arrow = doc.createElement('span'); arrow.className = 'mt-arrow'; arrow.setAttribute('aria-hidden', 'true'); b.appendChild(arrow);
+      h.appendChild(b);
+      var set = function (open) { g.classList.toggle('collapsed', !open); b.setAttribute('aria-expanded', open ? 'true' : 'false'); };
+      set(i < 2);
+      b.addEventListener('click', function () { set(g.classList.contains('collapsed')); });
+    });
     function applyFilter() {
       var q = state.q.trim().toLowerCase(), shown = 0;
+      scope.classList.toggle('filtering', !!(q || state.market || state.industry || state.translated));
       items.forEach(function (el) {
         var ok = (!state.market || el.dataset.market === state.market)
           && (!state.industry || el.dataset.industry === state.industry)

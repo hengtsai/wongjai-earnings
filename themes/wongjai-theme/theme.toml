@@ -1,7 +1,7 @@
 name = "Wongjai Theme"
 license = "MIT"
 licenselink = ""
-description = "Wongjai AI Earning Calls — 機構級財報分析網站主題"
+description = "Wongjai Earnings — AI 財報與法說會分析網站主題"
 homepage = ""
 tags = ["finance", "earnings", "analysis", "ai"]
 features = ["responsive", "dark-mode", "syntax-highlighting"]

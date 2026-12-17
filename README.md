@@ -1,6 +1,6 @@
-# ⚡ Wongjai AI Earning Calls
+# ⚡ Wongjai Earnings
 
-> AI 驅動的機構級財報分析與法說會摘要存檔平台
+> AI 財報與法說會分析（2026-12-17 起站名統一為 Wongjai Earnings）
 
 ## 技術架構
 
@@ -25,15 +25,6 @@ hugo --gc --minify
 2. Netlify 自動觸發建構
 3. Hugo 生成靜態檔案
 4. 自動部署到 CDN
-
-## 團隊
-
-| 成員 | 角色 | 職責 |
-|------|------|------|
-| ⚡ Wongjai | AI 中樞 | 任務分配、進度追蹤 |
-| 💰 Warren | 量化分析師 | 財報分析、數據處理 |
-| 🔧 Mano | 技術工程師 | 爬蟲、自動化、部署 |
-| 📋 Abby | 創意總監 | 文案、視覺設計 |
 
 ## 多語版本（2026-11-27 起）
 
@@ -75,3 +66,20 @@ python3 -I tools/check_site.py /tmp/new-public [/tmp/old-public]   # 站內連�
 hugo -d /tmp/check-public                      # 不要 --minify
 node tools/check_tables.js /tmp/check-public [文章代稱…]            # 每張表的欄位對齊統計與可疑欄位
 ```
+
+## 2026-12-17 三站清單（Steve 版面、Challenger 審查，Altman 實作）
+
+- 站名統一為 **Wongjai Earnings**（`hugo.toml`、`i18n/*.toml` 的 hero_title／footer）；分頁標題「頁名｜Wongjai Earnings」（英、韓用「 | 」，`i18n` 的 `title_sep`）。
+- **手機表格**（`site.js` 的 `noteRows`）：最後一欄表頭正好是 點評／点评／Comment／コメント／코멘트、而且沒有 rowspan／colspan 的表，
+  600px 以下把點評移到每列下方一行（`.note-row`）；桌機與列印不變。「本季證據」表不處理。
+- **財報列表**：只展開最近 2 個月，其餘收合（`site.js`）；搜尋或篩選時全部展開；沒有 JS 時全部顯示。
+- **文章頁**：手機章節導覽（`#tocMobile`，1100px 以下）、第一個 h2 前的「📌 口徑說明」收成一行（手機預設收起）、文末「繼續閱讀」（同公司上一季、同產業最新、同週其他財報）。
+  同公司上下季用「同代號＋同 quarter」對到自己（外語頁有 translationKey、繁中沒有，舊做法在外語頁對不到）。
+- **卡片**：標題只顯示冒號後的重點（`data-search` 仍用完整標題），代號旁顯示公司名；期間顯示 FY2027 Q2 → FY27 Q2（`partials/quarter.html`，只改顯示，quarter 欄位不動）。
+- 公司頁的「歷季財報」從第二篇開始（最新一季在上方）；公司頁有自己的 description。
+- 「分析」欄目從導覽拿掉（網址保留），舊文上方有「當時的快照」說明（模板產生，不改內文）。
+- SEO：標籤頁 `noindex` 並移出 sitemap（`layouts/sitemap.xml`）；`static/robots.txt`；自訂 404（`layouts/404.html`）。
+- 快取：CSS／JS 網址帶內容雜湊 `?v=`（`baseof.html`），`netlify.toml` 給一週快取；字型一年。
+- 關於頁五語（`content/about*.md`）只寫網站實際做的事。
+- 建置後檢查殘留的 Markdown 粗體：`python3 -I tools/check_bold.py /tmp/new-public`（有殘留時結束碼 1；文章歸 Munger 修）。
+

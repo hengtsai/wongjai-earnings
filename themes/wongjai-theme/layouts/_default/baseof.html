@@ -7,13 +7,24 @@
   <script>(function(){try{var t=localStorage.getItem('wj-theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}})();</script>
   {{- $title := .Title -}}
   {{- if and (eq .Section "companies") (eq .Kind "section") }}{{ $title = i18n "nav_companies" }}{{ end -}}
+  {{- if and (eq .Section "earnings") (eq .Kind "section") }}{{ $title = i18n "earnings_list_title" }}{{ end -}}
   {{- $desc := i18n "site_description" -}}
   {{- with .Params.summary }}{{ $desc = . }}{{ else }}{{ with .Description }}{{ $desc = . }}{{ end }}{{ end -}}
-  {{- $full := cond .IsHome .Site.Title (printf "%s — %s" $title .Site.Title) }}
+  {{- /* 公司頁用自己的描述（Challenger C3，2026-12-17） */ -}}
+  {{- if and (eq .Section "companies") .IsPage .Params.ticker }}
+    {{- $t := string .Params.ticker -}}{{- $co := index (partialCached "companies.html" "all") $t -}}
+    {{- with $co }}{{ $desc = i18n "company_desc" (dict "Name" (index .name $.Language.Lang) "Ticker" $t "Count" (len (partialCached "ticker-pages.html" $t $t))) }}{{ end -}}
+  {{- end -}}
+  {{- /* 分頁標題「頁名｜Wongjai Earnings」（Steve E2，2026-12-17） */ -}}
+  {{- $full := cond .IsHome (printf "%s%s%s" .Site.Title (i18n "title_sep") (i18n "hero_subtitle")) (printf "%s%s%s" $title (i18n "title_sep") .Site.Title) }}
   <title>{{ $full }}</title>
   <meta name="description" content="{{ $desc }}">
   {{- /* canonical：一律是不帶參數的網址，所以「還沒翻譯、連回繁中原文」的 ?from=<語言> 不會被當成重複頁 */}}
   <link rel="canonical" href="{{ .Permalink }}">
+  {{- /* 標籤頁不給搜尋引擎收錄、也不放進 sitemap（Challenger C3）；連結照樣可跟 */ -}}
+  {{- if in (slice "term" "taxonomy") .Kind }}
+  <meta name="robots" content="noindex, follow">
+  {{- end }}
   {{- $locales := dict "zh-tw" "zh_TW" "zh-cn" "zh_CN" "en" "en_US" "ja" "ja_JP" "ko" "ko_KR" }}
   <meta property="og:site_name" content="{{ .Site.Title }}">
   <meta property="og:title" content="{{ cond .IsHome .Site.Title $title }}">
@@ -31,7 +42,8 @@
   <meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0B0F17" media="(prefers-color-scheme: dark)">
   <link rel="preload" href="/fonts/Inter-Variable-Latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/style.css">
+  {{- $v := dict "css" (readFile "themes/wongjai-theme/static/css/style.css" | md5 | truncate 10 "") "site" (readFile "themes/wongjai-theme/static/js/site.js" | md5 | truncate 10 "") "ta" (readFile "themes/wongjai-theme/static/js/table-align.js" | md5 | truncate 10 "") }}
+  <link rel="stylesheet" href="/css/style.css?v={{ $v.css }}">
   {{- /* 多語（2026-11-27）：各語言版本互相標 hreflang；x-default 指向繁中；各語言有自己的 RSS */ -}}
   {{ if .IsTranslated }}
   {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.LanguageCode }}" href="{{ .Permalink }}">
@@ -46,8 +58,8 @@
     gtag('js', new Date());
     gtag('config', 'G-4KFCWP0FMS');
   </script>
-  <script defer src="/js/table-align.js"></script>
-  <script defer src="/js/site.js"></script>
+  <script defer src="/js/table-align.js?v={{ $v.ta }}"></script>
+  <script defer src="/js/site.js?v={{ $v.site }}"></script>
 </head>
 <body>
   {{ partial "navbar.html" . }}

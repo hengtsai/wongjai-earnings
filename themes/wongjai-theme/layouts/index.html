@@ -6,7 +6,9 @@
   <section class="hero">
     <h1>{{ i18n "hero_title" }}</h1>
     <p>{{ i18n "hero_subtitle" }}</p>
-    <div class="hero-stats">{{ i18n "hero_stats" (dict "Companies" (len $list) "TW" (len (where $list "market" "tw")) "US" (len (where $list "market" "us")) "Reports" (len (where $default.RegularPages "Section" "earnings"))) }}</div>
+    {{- /* 三段各自不斷行，只在分隔處換行（Steve E9，2026-12-17） */}}
+    {{- $stats := i18n "hero_stats" (dict "Companies" (len $list) "TW" (len (where $list "market" "tw")) "US" (len (where $list "market" "us")) "Reports" (len (where $default.RegularPages "Section" "earnings"))) }}
+    <div class="hero-stats">{{ range $i, $part := split (replaceRE `\s*[｜|]\s*` "¦" $stats) "¦" }}{{ if $i }}<span class="hs-sep">{{ i18n "title_sep" }}</span>{{ end }}<span class="hs-part">{{ $part }}</span>{{ end }}</div>
     <div class="seg home-tabs" role="group">
       <button type="button" data-tab="latest" aria-pressed="true">{{ i18n "latest_earnings" }}</button>
       <button type="button" data-tab="companies" aria-pressed="false">{{ i18n "companies_lookup" }}</button>
