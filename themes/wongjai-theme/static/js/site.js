@@ -66,6 +66,34 @@
     });
   }
 
+  /* ---------- 正負號不和數字拆成兩行（驗收第五輪，2026-12-17）----------
+     Safari 會在「-」和「$11,033」之間換行，看起來變成正數。點評表的文字節點裡，正負號與後面的幣別或數字之間
+     插入 U+2060（不可換行、看不見）。前面是數字、英文字母或 % 的是範圍（2026-27、Q1-Q3、31%–33%），不插。
+     前面緊接中日韓文字或全形符號時（-$0.67／-$0.10、約-$105M），Safari 不理會 U+2060；在正負號前再放一個
+     U+200B（可換行點），正負號就會和數字一起換到下一行。開括號後面不放，免得括號落單在行尾。
+     複製時兩種都先拿掉、複製完放回，貼到試算表的數字才不會夾著看不見的字元。 */
+  var WJ = '\u2060', ZW = '\u200B', HIDDEN = /[\u2060\u200B]/;
+  var WIDE = /[\u2E80-\u9FFF\uAC00-\uD7AF\uF900-\uFAFF\uFF00-\uFFEF]/, OPENER = /[\u3008\u300A\u300C\u300E\u3010\u3014\uFF08\uFF3B]/;
+  var SIGN = /(^|[^0-9A-Za-z%.,)）\]])([-\u2212\u2013+\u00B1\u25B2\u25BC])(?=(?:NT|US|HK|RMB|CN|C|A)?[$\u20AC\u00A3\u00A5\u20A9]|\.?\d)/g;
+  var wjNodes = [];
+  function glueSigns(t) {
+    var w = doc.createTreeWalker(t, NodeFilter.SHOW_TEXT), n;
+    while ((n = w.nextNode())) {
+      var v = n.nodeValue.replace(SIGN, function (m, pre, sign) { return pre + (WIDE.test(pre) && !OPENER.test(pre) ? ZW : '') + sign + WJ; });
+      if (v !== n.nodeValue) { n.nodeValue = v; wjNodes.push(n); }
+    }
+  }
+  doc.addEventListener('copy', function () {
+    var sel = window.getSelection && window.getSelection();
+    if (!wjNodes.length || !sel || sel.isCollapsed) return;
+    var cut = [];
+    wjNodes.forEach(function (n) {
+      if (!sel.containsNode(n, true)) return;
+      for (var i = n.data.length - 1; i >= 0; i--) if (HIDDEN.test(n.data[i])) { cut.push([n, i, n.data[i]]); n.deleteData(i, 1); }
+    });
+    if (cut.length) setTimeout(function () { cut.reverse().forEach(function (c) { c[0].insertData(c[1], c[2]); }); }, 0);
+  });
+
   /* ---------- 文章內文 ---------- */
   var content = $('.article-content');
   if (content) {
@@ -81,16 +109,17 @@
       }
       if (window.WJTable) { try { window.WJTable.apply(t); } catch (e) {} }
       noteRows(t, ti);
+      if (t.classList.contains('has-notes')) glueSigns(t);   // 要在下面量寬度之前
       wrap.tabIndex = 0;
       wrap.setAttribute('role', 'region');
       var h = wrap.previousElementSibling;
       if (h && /^H[2-4]$/.test(h.tagName)) wrap.setAttribute('aria-label', h.textContent.trim());
       var fit = function () {
         if (!t.classList.contains('has-notes')) return;
-        t.classList.remove('tight', 'tighter');
+        t.classList.remove('tight', 'tighter', 'tightest');
         var small = window.matchMedia && window.matchMedia('(max-width: 600px)').matches;
         var over = function () { return t.getBoundingClientRect().width > wrap.clientWidth + 1; };
-        if (small && over()) { t.classList.add('tight'); if (over()) t.classList.add('tighter'); }
+        if (small) ['tight', 'tighter', 'tightest'].some(function (c) { if (!over()) return true; t.classList.add(c); return false; });
       };
       fit();
       window.addEventListener('resize', fit);

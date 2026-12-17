@@ -631,11 +631,13 @@ button { font: inherit; color: inherit; }
   .article-content table.has-notes td.txt-col { min-width: 120px; }
   .article-content table.has-notes.tight td.txt-col { min-width: 0; }
   /* 第二段：11.5px 還放不下（多為 7 欄的表）才再縮到 10.5px，點評列一起縮，數字不會比點評小 */
-  .article-content table.has-notes.tighter { font-size: 10.5px; }
-  .article-content table.has-notes.tighter th { font-size: 10px; }
-  .article-content table.has-notes.tighter tr.note-row > td { font-size: 10.5px; }
-  .article-content table.has-notes.tighter th, .article-content table.has-notes.tighter td { padding-left: 2px; padding-right: 2px; }
-  .article-content table.has-notes.tighter .c0 { width: 70px; min-width: 64px; max-width: 74px; padding-left: 5px; }
+  .article-content table.has-notes.tight.tighter { font-size: 10.5px; }
+  .article-content table.has-notes.tight.tighter th { font-size: 10px; }
+  .article-content table.has-notes.tight.tighter tr.note-row > td { font-size: 10.5px; }
+  .article-content table.has-notes.tight.tighter th, .article-content table.has-notes.tight.tighter td { padding-left: 2px; padding-right: 2px; }
+  .article-content table.has-notes.tight.tighter .c0 { width: 70px; min-width: 64px; max-width: 74px; padding-left: 5px; }
+  /* 第三段：字級不再縮，只收窄第 1 欄；site.js 量過第二段仍超寬才加（驗收第五輪） */
+  .article-content table.has-notes.tight.tighter.tightest .c0 { width: 60px; min-width: 56px; max-width: 62px; padding-left: 4px; }
   .article-content table.has-notes.tight th, .article-content table.has-notes.tight td { padding-left: 3px; padding-right: 3px; }
   .article-content table.has-notes.tight .c0 { width: 76px; min-width: 70px; max-width: 80px; padding-left: 6px; }
   /* 不用 overflow-wrap:anywhere：數字會從中間斷開（3,518,01／3）；只在空白、連字號處換行 */

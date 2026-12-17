@@ -82,4 +82,5 @@ node tools/check_tables.js /tmp/check-public [文章代稱…]            # 每�
 - 快取：CSS／JS 網址帶內容雜湊 `?v=`（`baseof.html`），`netlify.toml` 給一週快取；字型一年。
 - 關於頁五語（`content/about*.md`）只寫網站實際做的事。
 - 建置後檢查殘留的 Markdown 粗體：`python3 -I tools/check_bold.py /tmp/new-public`（有殘留時結束碼 1；文章歸 Munger 修）。
-
+- **點評表在手機的縮字**（`site.js` 的 `fit`，量過仍超寬才加下一段）：`.tight` 11.5px → `.tighter` 10.5px → `.tightest` 只收窄第 1 欄。CSS 選擇器要疊著寫（`.tight.tighter`），不然會被同權重的 `.tight` 蓋掉。
+- **正負號不拆行**（`site.js` 的 `glueSigns`）：點評表的「-$11,033」在瀏覽器裡會插入看不見的 U+2060／U+200B，複製時自動拿掉；文章原始檔不用也不要自己加。
