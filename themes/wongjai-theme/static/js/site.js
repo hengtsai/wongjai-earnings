@@ -66,22 +66,49 @@
     });
   }
 
-  /* ---------- 正負號不和數字拆成兩行（驗收第五輪，2026-12-17）----------
-     Safari 會在「-」和「$11,033」之間換行，看起來變成正數。點評表的文字節點裡，正負號與後面的幣別或數字之間
-     插入 U+2060（不可換行、看不見）。前面是數字、英文字母或 % 的是範圍（2026-27、Q1-Q3、31%–33%），不插。
-     前面緊接中日韓文字或全形符號時（-$0.67／-$0.10、約-$105M），Safari 不理會 U+2060；在正負號前再放一個
-     U+200B（可換行點），正負號就會和數字一起換到下一行。開括號後面不放，免得括號落單在行尾。
-     複製時兩種都先拿掉、複製完放回，貼到試算表的數字才不會夾著看不見的字元。 */
+  /* ---------- 正負號不和數字拆成兩行（驗收第五、七輪，2026-12-17）----------
+     Safari 會在「-」和「$11,033」之間換行，看起來變成正數。整頁（內文、KPI 卡、表格、摘要、目錄、列表卡片）的文字節點裡，
+     正負號與後面的幣別或數字之間插入 U+2060（不可換行、看不見）。前面是數字、英文字母或 % 的是範圍（2026-27、Q1-Q3、31%–33%），不插。
+     正負號緊接在中日韓文字、全形符號、箭頭這類非拉丁字元後面時（約-$105M、→-$452），Safari 不理會 U+2060；
+     在正負號前再放一個 U+200B（可換行點），正負號就會和數字一起換到下一行。
+     前面是開括號（「（-$9.07」）時放 U+200B 會讓括號落單在行尾，改用 <span class="nw"> 包住；「± 1.5%」中間有空格，也用它。
+     日期 2026-11-05 的連字號後面同樣插 U+2060。程式碼和寫出來的網址（含 ://）不處理。
+     韓文頁是 keep-all，「654,539.4＝…」這種沒有空格的算式和區間會從數字中間切開，在運算符號前、區間號後放 U+200B（表格除外）。
+     複製時看不見的字元都先拿掉、複製完放回，貼到試算表的數字才不會夾著它們。 */
   var WJ = '\u2060', ZW = '\u200B', HIDDEN = /[\u2060\u200B\u00AD]/;
-  var WIDE = /[\u2E80-\u9FFF\uAC00-\uD7AF\uF900-\uFAFF\uFF00-\uFFEF]/, OPENER = /[\u3008\u300A\u300C\u300E\u3010\u3014\uFF08\uFF3B]/;
-  var SIGN = /(^|[^0-9A-Za-z%.,)）\]])([-\u2212\u2013+\u00B1\u25B2\u25BC])(?=(?:NT|US|HK|RMB|CN|C|A)?[$\u20AC\u00A3\u00A5\u20A9]|\.?\d)/g;
-  var wjNodes = [];
-  function glueSigns(t) {
-    var w = doc.createTreeWalker(t, NodeFilter.SHOW_TEXT), n;
+  var NONLATIN = /[^\u0000-\u00FF]/, OPENER = '\u2018\u201C\u3008\u300A\u300C\u300E\u3010\u3014\uFF08\uFF3B';
+  var NUM = '(?:(?:NT|US|HK|RMB|CN|C|A)?[$\u20AC\u00A3\u00A5\u20A9]|(?:RMB|CNY|NTD|TWD|USD|JPY|KRW|EUR|HKD)(?= ?\\d)|\\.?\\d)';
+  var PLUSMINUS = '[-\u2212\u2013+\u00B1\u25B2\u25BC]';
+  var SIGN = new RegExp('(^|[^0-9A-Za-z%.,)\uFF09\\]])(' + PLUSMINUS + ')(?=' + NUM + ')', 'g');
+  var KEEP = new RegExp('([' + OPENER + '])(?=' + PLUSMINUS + NUM + ')|(?=\u00B1\\s' + NUM + ')');          // 要用 span 包住的起點
+  var KEEP_LEN = new RegExp('^' + PLUSMINUS + '\\s?' + NUM + '[ \\d.,]*%?');
+  var PM = new RegExp('\u00B1(?=' + NUM + ')', 'g');   // $10.7B±$300M：± 不會是範圍，前面是英數字也要黏住
+  var DAY = /(^|[^\d-])(\d{4}-)(\d{2}-)(?=\d{2}(?!\d))/g;
+  var QUICK = new RegExp(PLUSMINUS + '\\s?' + NUM);
+  var KO = /^ko/i.test(html.lang), JOIN = /(\d)([\uFF0B+=\uFF1D])(?=\d)|(\d\u2013)(?=\d)/g;
+  var wjNodes = [], nwBoxes = [];
+  function glueSigns(root) {
+    var w = doc.createTreeWalker(root, NodeFilter.SHOW_TEXT), n, list = [];
     while ((n = w.nextNode())) {
-      var v = n.nodeValue.replace(SIGN, function (m, pre, sign) { return pre + (WIDE.test(pre) && !OPENER.test(pre) ? ZW : '') + sign + WJ; });
-      if (v !== n.nodeValue) { n.nodeValue = v; wjNodes.push(n); }
+      if ((QUICK.test(n.data) || (KO && /\d[\uFF0B+=\uFF1D\u2013]\d/.test(n.data))) && n.data.indexOf('://') === -1 && !n.parentNode.closest('.nw, code, pre, script, style, textarea')) list.push(n);
     }
+    list.forEach(function (t) {
+      var rest = t, m;
+      while (rest && (m = KEEP.exec(rest.data))) {
+        var hit = rest.splitText(m.index + m[0].length), len = KEEP_LEN.exec(hit.data)[0].replace(/[ .,]+$/, '').length;
+        glueText(rest);
+        rest = len < hit.length ? hit.splitText(len) : null;
+        var box = doc.createElement('span'); box.className = 'nw';
+        hit.parentNode.insertBefore(box, hit); box.appendChild(hit); nwBoxes.push(box);
+      }
+      if (rest) glueText(rest);
+    });
+  }
+  function glueText(n) {
+    var v = n.data.replace(SIGN, function (m, pre, sign) { return pre + (NONLATIN.test(pre) && pre !== WJ && pre !== ZW ? ZW : '') + sign + WJ; })
+      .replace(PM, '\u00B1' + WJ).replace(DAY, '$1$2' + WJ + '$3' + WJ);
+    if (KO && !n.parentNode.closest('table')) v = v.replace(JOIN, function (m, a, op, range) { return range ? range + ZW : a + ZW + op; });
+    if (v !== n.data) { n.data = v; wjNodes.push(n); }
   }
   /* ---------- 第 1 欄的英文長字用連字號斷開（驗收第六輪，2026-12-17）----------
      手機欄窄時 Consolidated 會被硬切成「Consolidat／ed」。縮字之後還跨行的字，才照這張表插入 U+00AD（斷在這裡時會顯示「-」）。
@@ -119,13 +146,19 @@
   }
   doc.addEventListener('copy', function () {
     var sel = window.getSelection && window.getSelection();
-    if (!wjNodes.length || !sel || sel.isCollapsed) return;
-    var cut = [];
+    if (!(wjNodes.length || nwBoxes.length) || !sel || sel.isCollapsed) return;
+    var cut = [], moved = [];
     wjNodes.forEach(function (n) {
       if (!sel.containsNode(n, true)) return;
       for (var i = n.data.length - 1; i >= 0; i--) if (HIDDEN.test(n.data[i])) { cut.push([n, i, n.data[i]]); n.deleteData(i, 1); }
     });
-    if (cut.length) setTimeout(function () { cut.reverse().forEach(function (c) { c[0].insertData(c[1], c[2]); }); }, 0);
+    // Safari 貼富文字時，.nw 後面剛好換行的空格會不見（+14% YoY 變 +14%YoY）：複製的瞬間先把空格移進 .nw
+    nwBoxes.forEach(function (b) {
+      var x = b.nextSibling, y = b.lastChild;
+      if (!x || x.nodeType !== 3 || x.data.charAt(0) !== ' ' || !sel.containsNode(b, true) || !sel.containsNode(x, true)) return;
+      x.deleteData(0, 1); y.appendData(' '); moved.push([x, y]);
+    });
+    if (cut.length || moved.length) setTimeout(function () { moved.forEach(function (c) { c[1].deleteData(c[1].length - 1, 1); c[0].insertData(0, ' '); }); cut.reverse().forEach(function (c) { c[0].insertData(c[1], c[2]); }); }, 0);
   });
 
   /* ---------- 文章內文 ---------- */
@@ -143,7 +176,7 @@
       }
       if (window.WJTable) { try { window.WJTable.apply(t); } catch (e) {} }
       noteRows(t, ti);
-      if (t.classList.contains('has-notes')) glueSigns(t);   // 要在下面量寬度之前
+      glueSigns(t);   // 要在下面量寬度之前
       wrap.tabIndex = 0;
       wrap.setAttribute('role', 'region');
       var h = wrap.previousElementSibling;
@@ -324,4 +357,7 @@
       clearTimeout(timer); timer = setTimeout(function () { if (state.q.trim()) track('site_search', { search_term: state.q.trim().slice(0, 40) }); }, 1200);
     });
   });
+
+  // 表格以外的內文、KPI、摘要、目錄、列表卡片；放在最後，目錄與標籤文字才不會帶到看不見的字元
+  if ($('main')) glueSigns($('main'));
 })();

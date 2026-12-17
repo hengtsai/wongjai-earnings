@@ -83,7 +83,7 @@ node tools/check_tables.js /tmp/check-public [文章代稱…]            # 每�
 - 關於頁五語（`content/about*.md`）只寫網站實際做的事。
 - 建置後檢查殘留的 Markdown 粗體：`python3 -I tools/check_bold.py /tmp/new-public`（有殘留時結束碼 1；文章歸 Munger 修）。
 - **點評表在手機的縮字**（`site.js` 的 `fit`，量過仍超寬才加下一段）：`.tight` 11.5px → `.tighter` 10.5px → `.tightest` 只收窄第 1 欄。CSS 選擇器要疊著寫（`.tight.tighter`），不然會被同權重的 `.tight` 蓋掉。
-- **正負號不拆行**（`site.js` 的 `glueSigns`）：點評表的「-$11,033」在瀏覽器裡會插入看不見的 U+2060／U+200B，複製時自動拿掉；文章原始檔不用也不要自己加。
+- **正負號不拆行**（`site.js` 的 `glueSigns`，整頁 `main` 都處理）：「-$11,033」「±$0.3B」「2026-11-05」在瀏覽器裡會插入看不見的 U+2060／U+200B，開括號後的負號與「± 1.5%」用 `<span class="nw">` 包住；複製時自動拿掉。韓文頁沒有空格的算式與區間也在這裡加可換行點。文章原始檔不用也不要自己加。新的幣別代碼加進 `NUM`。
 - **第 1 欄的英文長字**（`site.js` 的 `hyphenate`）：手機縮字後仍跨行、而且在 `SPLIT` 字典裡的字才插 U+00AD，斷行會顯示連字號（Consoli-／dated）。要補字就加進字典；不要改用 `hyphens: auto`（實測拆得更多）。
 - **點評表在桌機**：≥1101px 量到超寬時加 `.desk-fit`（13px、左右內距 8px、數字格與表頭可換行），只作用在螢幕，列印不變。
-- **`.c0` 不要用 `text-wrap: pretty`**：Safari 在窄欄會一字一行。
+- **表格的格子都不要用 `text-wrap: pretty`**（`.c0`、`.txt`、`.txt-col`）：Safari 在窄欄會一字一行。
