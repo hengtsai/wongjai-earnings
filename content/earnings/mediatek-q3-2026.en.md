@@ -7,7 +7,7 @@ logo: "https://www.google.com/s2/favicons?domain=mediatek.com&sz=128"
 color: "#e60012"
 translationKey: "mediatek-q3-2026"
 summary: "Q3 revenue was NT$168.1B, up 18.3% YoY and above the guided range, with EPS of NT$17.50. The first AI accelerator began shipping in September and Q4 revenue is guided up 25% to 32% QoQ. But inventory rose 56.0% QoQ and quarterly operating cash flow turned to a NT$4.3B outflow."
-tags: ["Semiconductors", "MediaTek", "2454", "Dimensity", "AI Accelerator", "ASIC", "NVIDIA", "Google"]
+tags: ["Semiconductors", "MediaTek", "2454", "Dimensity", "AI Accelerator", "ASIC", "NVIDIA"]
 author: "Wongjai ⚡"
 draft: false
 ---

@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q3 FY27 Revenue Guidance Midpoint</div><div class="value">$1.54B</div><div class="change up">▲24.0% YoY</div></div>
 </div>
 
-> 📌 **Basis**: Arm's fiscal year starts in April; FY27 Q2 ended 2026/9/30. Amounts are in US dollars. This quarter's income statement, cash flow, ACV and guidance come from the FY27 Q2 shareholder letter (SEC Form 6-K, 2026-11-04); the balance sheet and litigation status were checked against the interim report filed the same day. The prior quarter comes from the FY27 Q1 shareholder letter, and the year-ago base for guidance from the FY26 Q3 letter. Non-GAAP excludes acquisition-related expenses, share-based compensation and related employer taxes, and results from equity investments, among other items; free cash flow uses the company's non-GAAP definition. **Correction**: This article was corrected on 2026/12/17. The original was wrong on the following: the Q1 FY27 column, for example revenue of $1.325B instead of $1.289B; non-GAAP gross margin, given as 96.2% instead of 97.9%; cash, cash flow and equity, for example free cash flow of $392M instead of $110M; the YoY growth rate for Q3 FY27 EPS guidance; peer gross margins; the claim that license revenue was a quarterly high, when it was below the $819M of FY26 Q4; and full-year FY27 guidance that the company never gave. A CEO quote, an Armv9 royalty-rate multiple and forward P/E figures with no source were removed.
+> 📌 **Basis**: Arm's fiscal year starts in April; FY27 Q2 ended 2026/9/30. Amounts are in US dollars. This quarter's income statement, cash flow, ACV and guidance come from the FY27 Q2 shareholder letter (SEC Form 6-K, 2026-11-04); the balance sheet and litigation status were checked against the interim report filed the same day. The prior quarter comes from the FY27 Q1 shareholder letter, and the year-ago base for guidance from the FY26 Q3 letter. Non-GAAP excludes acquisition-related expenses, share-based compensation and related employer taxes, and results from equity investments, among other items; free cash flow uses the company's non-GAAP definition. **Correction** (2026/12/17): The original had errors in the Q1 comparison column, cash flow and guidance; for example, free cash flow was given as $392M instead of $110M, and it listed full-year guidance the company never gave. These are fixed, and quotes and forward P/E figures with no source were removed.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -85,7 +85,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 1: License revenue up 50% YoY to $773M</h3>
-<p>The company credited demand for Arm IP, the timing and size of several high-value license agreements, and contributions from backlog. License revenue depends heavily on when deals are recognized. ACV, a smoother measure, rose 12% to $1.79B, a smaller increase than quarterly license revenue. In the shareholder letter, CEO Rene Haas said 50% licensing growth shows rising investment in the Arm compute platform and will drive higher royalty growth later. Since Q1 FY27 the company no longer reports remaining performance obligations or the number of Total Access and Flexible Access licenses.</p>
+<p>The company credited demand for Arm IP, the timing and size of several high-value license agreements, and contributions from backlog. License revenue depends heavily on when deals are recognized. ACV, a smoother measure, rose 12% to $1.79B, a smaller increase than quarterly license revenue. In the shareholder letter, CEO Rene Haas said 50% licensing growth shows rising investment in the Arm compute platform and will drive higher royalty growth later. Since Q1 FY27 the shareholder letter no longer lists remaining performance obligations or the number of Total Access and Flexible Access licenses; the interim report still discloses $2.42B of remaining performance obligations, about 33% of it to be recognized within 12 months.</p>
 </div>
 
 <div class="sb">
@@ -135,7 +135,7 @@ draft: false
 
 <h3 class="risk-red">🔴 High Risk</h3>
 <div class="sb rh"><ul>
-<li><b>AGI CPU ramp and supply</b>: First commercial deliveries are not due until FY27 Q4, so there is no revenue record yet, and the company says it is still expanding capacity. The interim report discloses that Arm expects to pay $200M in advance to reserve manufacturing capacity for 2027 to 2029, with shortfall payments if minimum volumes are not met.</li>
+<li><b>AGI CPU ramp and supply</b>: First commercial deliveries are not due until FY27 Q4, so there is no revenue record yet, and the company says it is still expanding capacity. The interim report discloses that Arm expects to pay $200M in advance to reserve manufacturing capacity for 2027 to 2029, with shortfall payments if minimum volumes are not met. In October it also signed $672M of non-cancellable chip purchase commitments.</li>
 <li><b>Own chips and customer relationships</b>: By selling CPUs directly, Arm may compete with customers that build their own server chips on Arm IP (our inference).</li>
 </ul></div>
 

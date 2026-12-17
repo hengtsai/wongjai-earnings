@@ -6,7 +6,7 @@ quarter: "FY2026 Q4"
 logo: "https://www.google.com/s2/favicons?domain=qualcomm.com&sz=128"
 color: "#3253dc"
 translationKey: "qcom-q4-fy2026"
-summary: "Q4 non-GAAP revenue was $10.44B, down 7.3% YoY, and non-GAAP EPS was $2.17, down 27.7%. Automotive revenue rose 89% to $1.99B while handset revenue fell 26% to $5.14B. Data Center moves into QCT from FY27, with a $5B revenue target for that year."
+summary: "Q4 non-GAAP revenue was $10.44B, down 7.3% YoY, and EPS was $2.17, down 27.7%; automotive revenue rose 89% while handsets fell 26%. Data Center moves into QCT from FY27, with a $5B revenue target for that year."
 tags: ["Semiconductors", "Qualcomm", "QCOM", "Automotive Chips", "Snapdragon", "Data Center", "AI Accelerators", "QTL", "5G"]
 author: "Wongjai ⚡"
 draft: false
@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY26 Free Cash Flow</div><div class="value">$8.65B</div><div class="change dn">▼32.5% YoY</div></div>
 </div>
 
-> 📌 **Basis**: Qualcomm's fiscal year ended 2026/9/27; amounts are in US dollars. This quarter's income statement, segment and cash flow figures come from the FY26 Q4 release (SEC Form 8-K), the prior quarter from the FY26 Q3 release and full-year FY25 from the FY25 Q4 release. Balance sheet figures were checked against the FY26 Form 10-K, guidance comes from the release and the earnings slides, and management comments come from the call transcript. Non-GAAP excludes QSI, share-based compensation, acquisition-related and other items; gross and operating margins are calculated from the release's reconciliation tables. Diluted shares were 1.073B for both Q4 and the full year. **Correction**: This article was corrected on 2026/12/17. The original was wrong on the following: the Q3 and year-ago comparison figures; the full-year comparison, which used FY24 revenue of $38.96B instead of FY25's $44.14B; the tax benefit, given as $570M instead of $5.7B; non-GAAP R&amp;D, operating margin and tax rate; receivables, inventories, total assets and equity; Q1 FY27 guidance, shown as YoY growth when it is a decline; Data Center, described as a separate segment; and the dividend and peer gross margins. Market share, order backlog and forward P/E figures with no official source were removed.
+> 📌 **Basis**: Qualcomm's fiscal year ended 2026/9/27; amounts are in US dollars. This quarter's income statement, segment and cash flow figures come from the FY26 Q4 release (SEC Form 8-K), the prior quarter from the FY26 Q3 release and full-year FY25 from the FY25 Q4 release. Balance sheet figures were checked against the FY26 Form 10-K, guidance comes from the release and the earnings slides, and management comments come from the call transcript. Non-GAAP excludes QSI, share-based compensation, acquisition-related and other items; gross and operating margins are calculated from the release's reconciliation tables. Diluted shares were 1.073B for both Q4 and the full year. **Correction** (2026/12/17): The original had wrong comparison-period figures, balance sheet items and guidance direction; for example, the tax benefit was given as $570M instead of $5.7B, and Q1 FY27 guidance was shown as YoY growth when it is a decline. These are fixed, and content with no official source was removed.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -111,7 +111,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 5: Gross margin down 3.7pp YoY; full benefit of price increases due in H2 FY27</h3>
-<p>Q4 non-GAAP gross margin was 52.4%, down 1.6pp from Q3 and 3.7pp from a year earlier. The company said input costs are rising broadly across wafer fabrication, assembly and test, advanced packaging and memory, and that it is adjusting product prices. The CFO said benefits start in Q2 FY27 and show up in full in the second half, taking the baseline gross margin back to the low end of its historical 48% to 50% range. Custom data center silicon will pull gross margin lower separately but helps operating margin.</p>
+<p>Q4 non-GAAP gross margin was 52.4%, down 1.6pp from Q3 and 3.7pp from a year earlier. The company said input costs are rising broadly across wafer fabrication, assembly and test, advanced packaging and memory, and that it is adjusting product prices. The CFO said benefits start in Q2 FY27 and show up in full in QCT gross margin in the second half, taking the baseline back to the low end of its historical 48% to 50% range. That is a different basis from the 52.4% above, which includes the licensing business. Custom data center silicon will pull gross margin lower separately but helps operating margin.</p>
 </div>
 
 ---
@@ -207,7 +207,7 @@ draft: false
 - **Profit fell more than revenue**: Non-GAAP revenue fell 7.3% and EPS fell 27.7%, with operating margin down to 26.5%.
 - **Q1 guidance is below a year ago**: At the midpoint, revenue is down 11.9% and EPS down 35.7% YoY.
 - **Less cash, more inventory**: Cash and marketable securities fell 24.4%, inventories rose 32.4%, and net debt was about $7.43B at year-end.
-- **What to watch**: Whether Data Center revenue rises each quarter, and whether price increases lift gross margin in H2 FY27.
+- **What to watch**: Whether Data Center revenue rises each quarter, and whether price increases lift QCT gross margin in H2 FY27.
 
 > 💡 **Bottom line**: Qualcomm's automotive growth did not make up for weaker handsets and gross margin, and Q4 non-GAAP EPS fell 27.7%. The key question for FY27 is whether Data Center can reach its $5B target.
 

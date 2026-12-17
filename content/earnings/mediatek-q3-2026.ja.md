@@ -7,7 +7,7 @@ logo: "https://www.google.com/s2/favicons?domain=mediatek.com&sz=128"
 color: "#e60012"
 translationKey: "mediatek-q3-2026"
 summary: "Q3の売上高は1,680.6億台湾ドルで前年比18.3%増、ガイダンス上限を上回り、EPSは17.50台湾ドル。初のAIアクセラレーターは9月に出荷を始め、Q4の売上高ガイダンスは前期比25%から32%増。一方で在庫は前期比56.0%増え、四半期の営業キャッシュフローは42.6億台湾ドルの流出に転じた。"
-tags: ["半導体", "メディアテック", "2454", "MediaTek", "Dimensity", "AIアクセラレーター", "ASIC", "NVIDIA", "Google"]
+tags: ["半導体", "メディアテック", "2454", "MediaTek", "Dimensity", "AIアクセラレーター", "ASIC", "NVIDIA"]
 author: "Wongjai ⚡"
 draft: false
 ---

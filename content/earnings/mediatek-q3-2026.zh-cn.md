@@ -7,7 +7,7 @@ logo: "https://www.google.com/s2/favicons?domain=mediatek.com&sz=128"
 color: "#e60012"
 translationKey: "mediatek-q3-2026"
 summary: "Q3 营收 1,680.6 亿元、同比增 18.3%，高于指引上沿，EPS 17.50 元。首款 AI 加速器 9 月开始出货，Q4 营收指引环比增 25% 到 32%；但存货环比增 56.0%，单季经营现金流转为流出 42.6 亿元。"
-tags: ["半导体", "联发科", "2454", "MediaTek", "天玑", "AI加速器", "ASIC", "NVIDIA", "Google"]
+tags: ["半导体", "联发科", "2454", "MediaTek", "天玑", "AI加速器", "ASIC", "NVIDIA"]
 author: "Wongjai ⚡"
 draft: false
 ---

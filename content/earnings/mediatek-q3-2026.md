@@ -6,7 +6,7 @@ quarter: "2026 Q3"
 logo: "https://www.google.com/s2/favicons?domain=mediatek.com&sz=128"
 color: "#e60012"
 summary: "Q3 營收 1,680.6 億元、年增 18.3%，高於財測上緣，EPS 17.50 元。首款 AI 加速器 9 月開始出貨，Q4 營收財測季增 25% 到 32%；但存貨季增 56.0%，單季營業現金流轉為流出 42.6 億元。"
-tags: ["半導體", "聯發科", "2454", "MediaTek", "天璣", "AI加速器", "ASIC", "NVIDIA", "Google"]
+tags: ["半導體", "聯發科", "2454", "MediaTek", "天璣", "AI加速器", "ASIC", "NVIDIA"]
 author: "Wongjai ⚡"
 draft: false
 ---

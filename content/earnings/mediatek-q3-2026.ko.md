@@ -7,7 +7,7 @@ logo: "https://www.google.com/s2/favicons?domain=mediatek.com&sz=128"
 color: "#e60012"
 translationKey: "mediatek-q3-2026"
 summary: "Q3 매출은 1,680.6억 대만달러로 전년 대비 18.3% 늘어 가이던스 상단을 웃돌았고 EPS는 17.50대만달러였다. 첫 AI 가속기는 9월에 출하를 시작했고 Q4 매출 가이던스는 전분기 대비 25%에서 32% 증가다. 다만 재고가 전분기 대비 56.0% 늘었고 분기 영업현금흐름은 42.6억 대만달러 유출로 돌아섰다."
-tags: ["반도체", "미디어텍", "2454", "MediaTek", "디멘시티", "AI 가속기", "ASIC", "NVIDIA", "Google"]
+tags: ["반도체", "미디어텍", "2454", "MediaTek", "디멘시티", "AI 가속기", "ASIC", "NVIDIA"]
 author: "Wongjai ⚡"
 draft: false
 ---
