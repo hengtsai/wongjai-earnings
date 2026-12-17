@@ -41,7 +41,7 @@ draft: false
 <tr><td><b>Non-GAAP希薄化後EPS（ドル）</b></td><td><b>$0.52</b></td><td>$0.45</td><td class="good">+15.6%</td><td>$0.39</td><td class="good">+33.3%</td><td class="good">🟢 ガイダンス上限の$0.51を上回る</td></tr>
 </tbody></table></div>
 
-> 📌 **年換算契約額（ACV）**：四半期末のACVは**$17.9億ドル**（前年同期比+12%）に達し、世界の大手チップ設計企業によるArmのコンピューティングアーキテクチャへの複数年コミットメントが一段と強まっていることを示す。
+> 📌 **年換算契約額（ACV）**：四半期末のACVは<strong>$17.9億ドル</strong>（前年同期比+12%）に達し、世界の大手チップ設計企業によるArmのコンピューティングアーキテクチャへの複数年コミットメントが一段と強まっていることを示す。
 
 ---
 
@@ -54,7 +54,7 @@ draft: false
 <tr><td><b>ロイヤルティ (Royalty Revenue)</b></td><td><b>$670</b></td><td>$621</td><td class="good"><b>+8.1%</b></td><td>46.4%</td><td class="good">🟢 クラウドサーバーのロイヤルティが倍増、PCへの浸透が加速</td></tr>
 </tbody></table></div>
 
-> 🌍 **最終市場の勢力図の変化**：大手CSP（Amazon、Google、Microsoft、Oracle）のデータセンター向けクラウドサーバー導入に占める比率は**50%**を突破し、2026年末には60%以上に達する見込み。Arm搭載PCのシェアも**20%**の大台を超えた。
+> 🌍 <strong>最終市場の勢力図の変化</strong>：大手CSP（Amazon、Google、Microsoft、Oracle）のデータセンター向けクラウドサーバー導入に占める比率は<strong>50%</strong>を突破し、2026年末には60%以上に達する見込み。Arm搭載PCのシェアも<strong>20%</strong>の大台を超えた。
 
 ---
 

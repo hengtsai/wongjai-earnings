@@ -42,7 +42,7 @@ draft: false
 <tr><td><b>Non-GAAP希薄化後EPS</b></td><td><b>$0.52</b></td><td>$0.42</td><td class="good">+23.8%</td><td>$0.23</td><td class="good">+126.1%</td><td class="good">🟢 ガイダンス（$0.38）を大きく上回る</td></tr>
 </tbody></table></div>
 
-> 📌 **なぜGAAP EPS（$0.60）がNon-GAAP EPS（$0.52）を上回るのか**：主因は、米商務省の1.59億株のエスクロー株（Escrowed Shares）に係るデリバティブ負債について、Q3に**+$1,005M（1株当たり+$0.17）の時価評価益**を計上したことと、持分投資の利益+$330Mで、Non-GAAPではこの非現金の評価変動を除外している（9M26の累計売上高$46.22B、Non-GAAP EPS $1.23）。
+> 📌 **なぜGAAP EPS（$0.60）がNon-GAAP EPS（$0.52）を上回るのか**：主因は、米商務省の1.59億株のエスクロー株（Escrowed Shares）に係るデリバティブ負債について、Q3に<strong>+$1,005M（1株当たり+$0.17）の時価評価益</strong>を計上したことと、持分投資の利益+$330Mで、Non-GAAPではこの非現金の評価変動を除外している（9M26の累計売上高$46.22B、Non-GAAP EPS $1.23）。
 
 ---
 

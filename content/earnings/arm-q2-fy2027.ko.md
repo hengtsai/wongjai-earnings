@@ -54,7 +54,7 @@ draft: false
 <tr><td><b>로열티 (Royalty Revenue)</b></td><td><b>$670</b></td><td>$621</td><td class="good"><b>+8.1%</b></td><td>46.4%</td><td class="good">🟢 클라우드 서버 로열티 두 배, PC 보급 가속</td></tr>
 </tbody></table></div>
 
-> 🌍 **최종 시장 판도 변화**: 주요 CSP(Amazon, Google, Microsoft, Oracle)의 데이터센터 클라우드 서버 배치에서 비중이 **50%**를 넘었고, 2026년 말에는 60% 이상이 될 전망이다. Arm 기반 PC 점유율은 **20%** 선을 넘었다.
+> 🌍 **최종 시장 판도 변화**: 주요 CSP(Amazon, Google, Microsoft, Oracle)의 데이터센터 클라우드 서버 배치에서 비중이 <strong>50%</strong>를 넘었고, 2026년 말에는 60% 이상이 될 전망이다. Arm 기반 PC 점유율은 **20%** 선을 넘었다.
 
 ---
 
