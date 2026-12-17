@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY26 Free Cash Flow</div><div class="value">$136.06B</div><div class="change up">▲ 37.8% YoY | Capex down 29%</div></div>
 </div>
 
-> 📌 **Basis of figures**: Apple uses a 52/53-week fiscal year; Q4 FY26 ended 2026/9/26 (calendar 2026 Q3). Financial data in this article are based on the official Form 10-K (US$ millions) and Q4 diluted shares of 14,630.3M (14,720.3M for the full year).
+> 📌 **Basis of figures**: Apple uses a 52/53-week fiscal year; Q4 FY26 ended 2026/9/26 (calendar 2026 Q3). Financial data in this article are based on the official Form 10-K (US$ millions) and Q4 diluted shares of 14,630.3M (14,720.3M for the full year). **Correction**: Corrected on 2026/12/18. The original gave the big cloud companies' annual capex as $75–100B (the actual range over the last four quarters is $104.4–215.2B). In the peer table it gave NVIDIA's revenue growth as 70–80% (it should be 105.9%), Microsoft's operating margin as about 44.0% (it should be 49.8%) and Alphabet's revenue growth as 14–16% (it should be 24.7%). The forward P/E, five-year average P/E and market-cap rankings, which had no source, were removed.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -101,7 +101,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 4: The asset-light Private Cloud Compute miracle — full-year capex down 29%, with Siri AI monetized via iCloud+</h3>
-<p>While the four big North American CSPs spend $75–100B a year each on capex in the compute race, Apple <b>cut FY26 capex 28.9% to $9.04B (just 1.89% of revenue)</b>, pushing full-year FCF up 37.8% to a massive <b>$136.06B</b>. Apple relies on on-device computing to drive marginal cost to zero; to handle rising server-side (Private Cloud Compute) inference costs, Ternus announced <b>Daily Usage Limits</b> on free cloud Apple Intelligence features (such as advanced Siri AI and photo editing), steering heavy users to upgrade to high-margin <b>iCloud+ subscriptions</b>.</p>
+<p>While Microsoft, Alphabet, Amazon and Meta each spent $104.4–215.2B on capex over the last four quarters in the compute race, Apple <b>cut FY26 capex 28.9% to $9.04B (just 1.89% of revenue)</b>, pushing full-year FCF up 37.8% to a massive <b>$136.06B</b>. Apple relies on on-device computing to drive marginal cost to zero; to handle rising server-side (Private Cloud Compute) inference costs, Ternus announced <b>Daily Usage Limits</b> on free cloud Apple Intelligence features (such as advanced Siri AI and photo editing), steering heavy users to upgrade to high-margin <b>iCloud+ subscriptions</b>.</p>
 </div>
 
 <div class="sb">
@@ -165,31 +165,32 @@ draft: false
 
 ## 5. 📊 Valuation
 
-### AAPL Valuation Metrics vs. Global Tech Giants (as of November 5, 2026)
+### AAPL Valuation Metrics vs. Global Tech Giants (as of November 4, 2026)
 
 <div class="sw"><table>
-<thead><tr><th>Valuation & Financial Metrics</th><th>Current (2026-11-05)</th><th>Calculation Check and Historical Range</th></tr></thead>
+<thead><tr><th>Valuation & Financial Metrics</th><th>Current (2026-11-04)</th><th>Calculation Check and Historical Range</th></tr></thead>
 <tbody>
-<tr><td><b>Latest share price</b></td><td><b>$349.51</b> (intraday high $354.50)</td><td>52-week range: $243.42 – $354.50 (2026 YTD +27.1%)</td></tr>
-<tr><td><b>Market cap / enterprise value (EV)</b></td><td><b>$5.08T</b> / EV $5.02T</td><td class="good">🟢 <b>Back to No. 1 in global market cap</b>; the first consumer tech giant ever above $5T</td></tr>
-<tr><td><b>FY26 actual EPS / TTM P/E</b></td><td><b>$8.98</b> / <b>38.9x</b></td><td class="warn">🟡 Above 5-year average (~29.5x), reflecting the AI upgrade cycle and a rerating for 76% services margins</td></tr>
-<tr><td><b>FY27E EPS / forward P/E</b></td><td>~$10.10 / <b>~34.6x</b></td><td class="warn">🟡 Reflects a full year of iPhone 18/Duo, price increases and ~$850B+ of annual buybacks</td></tr>
+<tr><td><b>Latest share price</b></td><td><b>$349.51</b> (intraday high $354.50)</td><td>52-week range: $243.42 – $354.50 (2026 YTD +28.6%)</td></tr>
+<tr><td><b>Market cap / enterprise value (EV)</b></td><td><b>$5.08T</b> / EV $5.02T</td><td>14.532B shares (10-K cover, 10/23); net cash $56.8B</td></tr>
+<tr><td><b>FY26 actual EPS / TTM P/E</b></td><td><b>$8.98</b> / <b>38.9x</b></td><td>Share price ÷ FY26 GAAP diluted EPS</td></tr>
 <tr><td><b>P/FCF</b></td><td><b>37.3x</b> (FCF yield 2.68%)</td><td class="good">🟢 Market cap $5,079B ÷ FY26 FCF $136.06B; cash generation leads the market</td></tr>
 <tr><td><b>EV / EBITDA & ROE</b></td><td>EV/EBITDA <b>29.3x</b>｜ROE <b>117.9%</b></td><td class="good">🟢 FY26 EBITDA $171.5B; BVPS up from $4.99 to $7.66</td></tr>
 <tr><td><b>Dividend yield + buyback total shareholder yield</b></td><td>Dividend <b>0.31%</b> | Total <b>~2.01%</b></td><td class="good">🟢 $1.08 annualized dividend + $86.39B of buybacks, returning more than $102.1B a year</td></tr>
 </tbody></table></div>
 
 <div class="sw"><table>
-<thead><tr><th>Company (Ticker)</th><th>Latest Price</th><th>Market Cap (US$)</th><th>Global Rank</th><th>Latest Gross Margin</th><th>Latest Operating Margin</th><th>Latest Revenue YoY</th><th>Annual Capex</th><th>TTM PE</th></tr></thead>
+<thead><tr><th>Company (Ticker)</th><th>Price (11/4)</th><th>Market Cap (US$)</th><th>Latest Quarter (ended)</th><th>Gross Margin (GAAP)</th><th>Operating Margin (GAAP)</th><th>Revenue YoY</th><th>Capex (last four quarters)</th><th>P/E (trailing four quarters)</th></tr></thead>
 <tbody>
-<tr><td><b>Apple (AAPL)</b></td><td><b>$349.51</b></td><td><b>$5.08T</b></td><td><b>No. 1 globally</b></td><td><b>47.9%</b></td><td><b>31.1% (33% for the year)</b></td><td class="good"><b>+11.7% (+15% for the year)</b></td><td class="good"><b>Only $9.04B (asset-light)</b></td><td><b>38.9x</b></td></tr>
-<tr><td><b>NVIDIA (NVDA)</b></td><td>$200.13</td><td>$4.83T</td><td>No. 2 globally</td><td>~75.0%</td><td>~63.0%</td><td class="good">+70% ~ +80%</td><td>~$4B – $6B</td><td>~44.0x</td></tr>
-<tr><td><b>Microsoft (MSFT)</b></td><td>$555.80</td><td>$4.13T</td><td>No. 3 globally</td><td>~69.0%</td><td>~44.0%</td><td class="good">+15% ~ +17%</td><td class="warn">~$80B – $90B+</td><td>~36.5x</td></tr>
-<tr><td><b>Alphabet (GOOG)</b></td><td>$287.30</td><td>$3.53T</td><td>No. 4 globally</td><td>~58.0%</td><td>~32.0%</td><td class="good">+14% ~ +16%</td><td class="warn">~$75B – $85B+</td><td>~26.5x</td></tr>
-<tr><td><b>Amazon (AMZN)</b></td><td>$266.03</td><td>$2.88T</td><td>No. 5 globally</td><td>~49.0%</td><td>~11.5%</td><td class="good">+11% ~ +13%</td><td class="warn">~$90B – $105B+</td><td>~34.0x</td></tr>
+<tr><td><b>Apple (AAPL)</b></td><td><b>$349.51</b></td><td><b>$5.08T</b></td><td><b>FY26 Q4 (9/26)</b></td><td><b>47.9%</b></td><td><b>31.1%</b></td><td class="good"><b>+11.7%</b></td><td><b>$9.04B</b></td><td><b>38.9x</b></td></tr>
+<tr><td><b>NVIDIA (NVDA)</b></td><td>$200.13</td><td>$4.82T</td><td>FY27 Q2 (7/26)</td><td>75.0%</td><td>66.2%</td><td class="good">+105.9%</td><td>$7.35B</td><td>25.3x</td></tr>
+<tr><td><b>Microsoft (MSFT)</b></td><td>$555.80</td><td>$4.13T</td><td>FY27 Q1 (9/30)</td><td>67.8%</td><td>49.8%</td><td class="good">+18.8%</td><td>$135.9B</td><td>29.0x</td></tr>
+<tr><td><b>Alphabet (GOOG)</b></td><td>$287.30</td><td>$3.54T</td><td>Q3 2026 (9/30)</td><td>59.7%</td><td>31.8%</td><td class="good">+24.7%</td><td>$159.8B</td><td>15.0x</td></tr>
+<tr><td><b>Amazon (AMZN)</b></td><td>$266.03</td><td>$2.88T</td><td>Q3 2026 (9/30)</td><td>53.2%</td><td>13.9%</td><td class="good">+12.1%</td><td>$215.2B</td><td>21.5x</td></tr>
 </tbody></table></div>
 
-> 📌 **The key difference in capital allocation**: Microsoft, Alphabet and Amazon must each reinvest $75–100B of operating cash flow a year into AI data center capex, whereas Apple spent only **$9.04B of capex (down 28.9% YoY)** to generate **$136.06B of free cash flow** and returned $102.1B directly to shareholders—the underlying logic behind its $5.08T market cap.
+> 📌 **How the peer table is calculated**: Market cap = 11/4 close (Yahoo Finance) × shares on the cover of the latest 10-Q or 10-K; Alphabet's Class A, B and C shares are calculated separately. Gross margin, operating margin and revenue growth are GAAP figures for each company's latest quarter at the time. Capex is purchases of property and equipment in the cash flow statement, excluding finance leases. P/E = share price ÷ the sum of the last four quarters' GAAP diluted EPS: NVIDIA $7.91, Microsoft $19.16, Alphabet $19.16, Amazon $12.37; Alphabet's EPS includes large equity valuation gains, which lowers its P/E.
+
+> 📌 **The key difference in capital allocation**: Microsoft, Alphabet and Amazon spent $135.9B, $159.8B and $215.2B on capex over the last four quarters, whereas Apple spent only **$9.04B of capex (down 28.9% YoY)** to generate **$136.06B of free cash flow** and returned $102.1B directly to shareholders—the underlying logic behind its $5.08T market cap.
 
 ---
 
@@ -197,7 +198,7 @@ draft: false
 
 <div class="sb rl">
 <ul>
-<li><b>FY26 rewrites the record books as market cap tops $5.08T, the world's largest</b>: Q4 revenue of $114.48B and EPS of $2.10 (+13.5% YoY); full-year revenue of $478.83B (+15.1%) and EPS of $8.98 (+20.4%) set records.</li>
+<li><b>FY26 rewrites the record books , with a market cap of $5.08T</b>: Q4 revenue of $114.48B and EPS of $2.10 (+13.5% YoY); full-year revenue of $478.83B (+15.1%) and EPS of $8.98 (+20.4%) set records.</li>
 <li><b>Twin engines of iPhone 18/Duo and Greater China (+21%)</b>: Q4 iPhone up 17.5% and touch Mac up 23.7%, with Greater China up 28% for the year to $82.38B and the top 3 best-sellers in cities.</li>
 <li><b>An ultra-asset-light cash machine: capex down 29% to $9.04B, FCF up to $136.1B</b>: After returning $102.1B to shareholders, retained earnings turned positive (+$13.7B) and net cash rose 68% to $56.82B.</li>
 <li><b>"Unprecedented" memory price increases push Q1 gross margin guidance to 45%–46%</b>: Excluding the $731M tariff refund already received in Q4, underlying gross margin is 46.9%; Apple has raised inventory 154% and purchase commitments to $89.7B to secure supply.</li>
@@ -206,10 +207,10 @@ draft: false
 </div>
 
 <div class="sb rl">
-<p><b>Bottom line: The $5T king is back, using just $9B of asset-light capex to generate $136.1B of free cash flow and an AI-driven upgrade frenzy.</b></p>
+<p><b>Bottom line: With its market cap above $5T, Apple is using just $9B of asset-light capex to generate $136.1B of free cash flow and an AI-driven upgrade frenzy.</b></p>
 </div>
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide any price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: Apple Inc. FY2026 Q4 Form 8-K (2026-11-02), FY2026 Form 10-K annual report (as of 2026-09-26), Q4 FY2026 earnings call Q&A (remarks by CEO John Ternus, CFO Kevan Parekh and COO Sabih Khan), Yahoo Finance, CompaniesMarketCap (data as of 2026-11-05).
+<b>Sources</b>: Apple Inc. FY2026 Q4 Form 8-K (2026-11-02), FY2026 Form 10-K annual report (as of 2026-09-26), Q4 FY2026 earnings call Q&A (remarks by CEO John Ternus, CFO Kevan Parekh and COO Sabih Khan), Yahoo Finance (share prices), the last four quarterly earnings releases and Forms 10-Q of NVIDIA, Microsoft, Alphabet and Amazon (data as of 2026-11-04).
 </div>

@@ -22,7 +22,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY26 自由現金流</div><div class="value">US$1,360.6億</div><div class="change up">▲ 37.8% YoY｜CapEx 降 29%</div></div>
 </div>
 
-> 📌 **口徑說明**：Apple 採 52/53 週會計年度，Q4 FY26 截至 2026/9/26（公曆 2026 Q3）；本文財務數據均依官方 Form 10-K（US$ 百萬）及 Q4 稀釋股數 14,630.3M 股（全年 14,720.3M 股）為準。
+> 📌 **口徑說明**：Apple 採 52/53 週會計年度，Q4 FY26 截至 2026/9/26（公曆 2026 Q3）；本文財務數據均依官方 Form 10-K（US$ 百萬）及 Q4 稀釋股數 14,630.3M 股（全年 14,720.3M 股）為準。**更正**：2026/12/18 更正，原版把大型雲端公司的年度資本支出寫成 750–1,000 億美元（過去四季實際為 1,044–2,152 億），同業表 NVIDIA 營收年增寫成 70–80%（應為 105.9%）、Microsoft 營業利益率寫成約 44.0%（應為 49.8%）、Alphabet 營收年增寫成 14–16%（應為 24.7%）。沒有出處的預估本益比、五年平均本益比與市值排名已刪除。
 
 ## 1. 📈 核心數據速覽
 
@@ -100,7 +100,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 洞察四：輕資產 Private Cloud Compute 奇蹟 — 全年 CapEx 逆勢降 29%，Siri AI 將靠 iCloud+ 變現</h3>
-<p>當北美四大 CSP 每年砸下 750–1,000 億美元 CapEx 進行算力競賽時，Apple <b>FY26 全年 CapEx 逆勢縮減 28.9% 至 $90.4 億（佔營收僅 1.89%）</b>，推動全年 FCF 暴增 37.8% 至 <b>$1,360.6 億</b>天量！Apple 靠裝置端運算將邊際成本歸零；針對伺服器端（Private Cloud Compute）攀升的推論成本，Ternus 宣布將對免費雲端 Apple Intelligence 功能（如高階 Siri AI 與進階修圖）設<b>每日使用額度上限（Daily Usage Limits）</b>，引導重度用戶升級高毛利 <b>iCloud+ 訂閱</b>變現。</p>
+<p>當Microsoft、Alphabet、Amazon 與 Meta 過去四季各投入 1,044–2,152 億美元 CapEx 進行算力競賽時，Apple <b>FY26 全年 CapEx 逆勢縮減 28.9% 至 $90.4 億（佔營收僅 1.89%）</b>，推動全年 FCF 暴增 37.8% 至 <b>$1,360.6 億</b>天量！Apple 靠裝置端運算將邊際成本歸零；針對伺服器端（Private Cloud Compute）攀升的推論成本，Ternus 宣布將對免費雲端 Apple Intelligence 功能（如高階 Siri AI 與進階修圖）設<b>每日使用額度上限（Daily Usage Limits）</b>，引導重度用戶升級高毛利 <b>iCloud+ 訂閱</b>變現。</p>
 </div>
 
 <div class="sb">
@@ -164,31 +164,32 @@ draft: false
 
 ## 5. 📊 估值觀察
 
-### AAPL 估值指標與全球科技巨頭對照（截至 2026 年 11 月 5 日）
+### AAPL 估值指標與全球科技巨頭對照（截至 2026 年 11 月 4 日）
 
 <div class="sw"><table>
-<thead><tr><th>估值與財務指標</th><th>當前數值 (2026-11-05)</th><th>計算邏輯驗證與歷史區間對照</th></tr></thead>
+<thead><tr><th>估值與財務指標</th><th>當前數值 (2026-11-04)</th><th>計算邏輯驗證與歷史區間對照</th></tr></thead>
 <tbody>
-<tr><td><b>最新股價 (Share Price)</b></td><td><b>US$349.51</b>（盤中新高 $354.50）</td><td>52 週區間：US$243.42 – US$354.50（2026 YTD +27.1%）</td></tr>
-<tr><td><b>總市值 / 企業價值 (EV)</b></td><td><b>US$5.08 兆美元</b> / EV $5.02T</td><td class="good">🟢 <b>重登全球第 1 大市值企業</b>，人類史上首家破 5 兆消費科技巨頭</td></tr>
-<tr><td><b>FY26 實際 EPS / TTM PE</b></td><td><b>US$8.98</b> / <b>38.9x</b></td><td class="warn">🟡 高於 5 年均值（~29.5x），反映 AI 換機週期與 76% 服務高毛利重估</td></tr>
-<tr><td><b>FY27E 預估 EPS / Fwd PE</b></td><td>~US$10.10 / <b>~34.6x</b></td><td class="warn">🟡 反映 iPhone 18/Duo 完整年度貢獻、漲價效應與年約 $850B+ 回購</td></tr>
+<tr><td><b>最新股價 (Share Price)</b></td><td><b>US$349.51</b>（盤中新高 $354.50）</td><td>52 週區間：US$243.42 – US$354.50（2026 YTD +28.6%）</td></tr>
+<tr><td><b>總市值 / 企業價值 (EV)</b></td><td><b>US$5.08 兆美元</b> / EV $5.02T</td><td>145.32 億股（10-K 封面，10/23）；淨現金 $56.8B</td></tr>
+<tr><td><b>FY26 實際 EPS / TTM PE</b></td><td><b>US$8.98</b> / <b>38.9x</b></td><td>股價÷FY26 全年 GAAP 稀釋 EPS</td></tr>
 <tr><td><b>P/FCF (自由現金流倍數)</b></td><td><b>37.3x</b>（FCF Yield 2.68%）</td><td class="good">🟢 市值 $5,079B ÷ FY26 FCF $136.06B，現金流創造力領先全市場</td></tr>
 <tr><td><b>EV / EBITDA & ROE</b></td><td>EV/EBITDA <b>29.3x</b>｜ROE <b>117.9%</b></td><td class="good">🟢 FY26 EBITDA $171.5B；每股淨值由 $4.99 躍升至 $7.66</td></tr>
 <tr><td><b>股息率 + 回購總股東殖利率</b></td><td>股息 <b>0.31%</b>｜總回報 <b>~2.01%</b></td><td class="good">🟢 年化股息 $1.08 + 全年 $863.9 億回購，年返還股東逾 1,021 億美元</td></tr>
 </tbody></table></div>
 
 <div class="sw"><table>
-<thead><tr><th>公司名稱 (代號)</th><th>最新股價</th><th>總市值 (US$)</th><th>全球排名</th><th>最新毛利率</th><th>最新營益率</th><th>最新營收 YoY</th><th>年度 CapEx 規模</th><th>TTM PE</th></tr></thead>
+<thead><tr><th>公司名稱 (代號)</th><th>股價（11/4）</th><th>市值 (US$)</th><th>最近一季（截止日）</th><th>毛利率 (GAAP)</th><th>營業利益率 (GAAP)</th><th>營收 YoY</th><th>過去四季 CapEx</th><th>本益比（過去四季）</th></tr></thead>
 <tbody>
-<tr><td><b>Apple 蘋果 (AAPL)</b></td><td><b>$349.51</b></td><td><b>$5.08T</b></td><td><b>全球第 1 大</b></td><td><b>47.9%</b></td><td><b>31.1% (全年33%)</b></td><td class="good"><b>+11.7% (全年+15%)</b></td><td class="good"><b>僅 $9.04B (輕資產)</b></td><td><b>38.9x</b></td></tr>
-<tr><td><b>NVIDIA 輝達 (NVDA)</b></td><td>$200.13</td><td>$4.83T</td><td>全球第 2 大</td><td>~75.0%</td><td>~63.0%</td><td class="good">+70% ~ +80%</td><td>~$4B – $6B</td><td>~44.0x</td></tr>
-<tr><td><b>Microsoft 微軟 (MSFT)</b></td><td>$555.80</td><td>$4.13T</td><td>全球第 3 大</td><td>~69.0%</td><td>~44.0%</td><td class="good">+15% ~ +17%</td><td class="warn">~$80B – $90B+</td><td>~36.5x</td></tr>
-<tr><td><b>Alphabet 谷歌 (GOOG)</b></td><td>$287.30</td><td>$3.53T</td><td>全球第 4 大</td><td>~58.0%</td><td>~32.0%</td><td class="good">+14% ~ +16%</td><td class="warn">~$75B – $85B+</td><td>~26.5x</td></tr>
-<tr><td><b>Amazon 亞馬遜 (AMZN)</b></td><td>$266.03</td><td>$2.88T</td><td>全球第 5 大</td><td>~49.0%</td><td>~11.5%</td><td class="good">+11% ~ +13%</td><td class="warn">~$90B – $105B+</td><td>~34.0x</td></tr>
+<tr><td><b>蘋果 Apple (AAPL)</b></td><td><b>$349.51</b></td><td><b>$5.08T</b></td><td><b>FY26 Q4 (9/26)</b></td><td><b>47.9%</b></td><td><b>31.1%</b></td><td class="good"><b>+11.7%</b></td><td><b>$9.04B</b></td><td><b>38.9x</b></td></tr>
+<tr><td><b>輝達 NVIDIA (NVDA)</b></td><td>$200.13</td><td>$4.82T</td><td>FY27 Q2 (7/26)</td><td>75.0%</td><td>66.2%</td><td class="good">+105.9%</td><td>$7.35B</td><td>25.3x</td></tr>
+<tr><td><b>微軟 Microsoft (MSFT)</b></td><td>$555.80</td><td>$4.13T</td><td>FY27 Q1 (9/30)</td><td>67.8%</td><td>49.8%</td><td class="good">+18.8%</td><td>$135.9B</td><td>29.0x</td></tr>
+<tr><td><b>Alphabet (GOOG)</b></td><td>$287.30</td><td>$3.54T</td><td>Q3 2026 (9/30)</td><td>59.7%</td><td>31.8%</td><td class="good">+24.7%</td><td>$159.8B</td><td>15.0x</td></tr>
+<tr><td><b>亞馬遜 Amazon (AMZN)</b></td><td>$266.03</td><td>$2.88T</td><td>Q3 2026 (9/30)</td><td>53.2%</td><td>13.9%</td><td class="good">+12.1%</td><td>$215.2B</td><td>21.5x</td></tr>
 </tbody></table></div>
 
-> 📌 **跨巨頭資本配置核心差異**：Microsoft、Alphabet 與 Amazon 每年須將 750–1,000 億美元營業現金流重投 AI 資料中心 CapEx；反觀 Apple 全年僅花費 **US$9.04B CapEx（年減 28.9%）** 即撬動 **US$136.06B 自由現金流**，並將 US$102.1B 直接退還股東，構成其支撐 5.08 兆美元市值的底層邏輯。
+> 📌 **同業表算法**：市值＝11/4 收盤價（Yahoo Finance）×最近一季 10-Q 或 10-K 封面股數，Alphabet 依 A、B、C 三類股分別計算。毛利率、營業利益率與營收年增為各公司當時最近一季的 GAAP 數字。CapEx 取現金流量表的購置不動產與設備，不含融資租賃。本益比＝股價÷最近四季 GAAP 稀釋 EPS 合計：NVIDIA 7.91、Microsoft 19.16、Alphabet 19.16、Amazon 12.37 美元；Alphabet 的 EPS 含大額股權評價利益，本益比因此偏低。
+
+> 📌 **跨巨頭資本配置核心差異**：Microsoft、Alphabet 與 Amazon 過去四季的 CapEx 分別為 $135.9B、$159.8B 與 $215.2B；反觀 Apple 全年僅花費 **US$9.04B CapEx（年減 28.9%）** 即撬動 **US$136.06B 自由現金流**，並將 US$102.1B 直接退還股東，構成其支撐 5.08 兆美元市值的底層邏輯。
 
 ---
 
@@ -196,7 +197,7 @@ draft: false
 
 <div class="sb rl">
 <ul>
-<li><b>FY26 全面改寫歷史紀錄，市值破 5.08 兆美元登頂全球第一</b>：Q4 營收 $1,144.8 億、EPS $2.10（年增 13.5%）；全年營收 $4,788.3 億（+15.1%）、EPS $8.98（+20.4%）創高。</li>
+<li><b>FY26 全面改寫歷史紀錄，市值 5.08 兆美元</b>：Q4 營收 $1,144.8 億、EPS $2.10（年增 13.5%）；全年營收 $4,788.3 億（+15.1%）、EPS $8.98（+20.4%）創高。</li>
 <li><b>iPhone 18/Duo 與大中華區（+21%）雙引擎爆發</b>：Q4 iPhone 大增 17.5%、觸控 Mac 暴增 23.7%，大中華區全年狂飆 28% 至 $823.8 億並包辦城市暢銷前 3 名。</li>
 <li><b>極致輕資產印鈔機：CapEx 逆勢降 29% 至 $90.4 億，FCF 飆至 $1,361 億</b>：全年返還股東 $1,021 億後，保留盈餘正式轉正（+$137 億），淨現金逆勢大增 68% 至 $568.2 億。</li>
 <li><b>記憶體「史無前例漲價」壓抑 Q1 毛利率指引至 45%–46%</b>：扣除 Q4 已領畢之 $731M 關稅退稅後基礎毛利率為 46.9%，Apple 已拉升存貨 154% 與採購承諾至 $897 億鎖定貨源。</li>
@@ -205,10 +206,10 @@ draft: false
 </div>
 
 <div class="sb rl">
-<p><b>一句話總結：五兆市值王者歸來，Apple 用 90 億輕資產資本支出撬動 1,361 億自由現金流與 AI 換機狂潮。</b></p>
+<p><b>一句話總結：市值突破五兆美元，Apple 用 90 億輕資產資本支出撬動 1,361 億自由現金流與 AI 換機狂潮。</b></p>
 </div>
 
 <div class="disc">
 <b>免責聲明（Disclaimer）</b>：本報告僅為客觀財務數據整理與產業戰略分析，不構成任何證券之買入、賣出或持有建議，亦不提供任何目標價預測。投資人應獨立判斷並自負投資風險。<br><br>
-<b>資料來源（Sources）</b>：Apple Inc. FY2026 Q4 Form 8-K (2026-11-02)、FY2026 Form 10-K 年報 (截至 2026-09-26)、Q4 FY2026 法說會問答紀要（CEO John Ternus、CFO Kevan Parekh、COO Sabih Khan 發言）、Yahoo Finance、CompaniesMarketCap（數據截至 2026-11-05）。
+<b>資料來源（Sources）</b>：Apple Inc. FY2026 Q4 Form 8-K (2026-11-02)、FY2026 Form 10-K 年報 (截至 2026-09-26)、Q4 FY2026 法說會問答紀要（CEO John Ternus、CFO Kevan Parekh、COO Sabih Khan 發言）、Yahoo Finance（股價）、NVIDIA／Microsoft／Alphabet／Amazon 最近四季財報新聞稿與 Form 10-Q（數據截至 2026-11-04）。
 </div>

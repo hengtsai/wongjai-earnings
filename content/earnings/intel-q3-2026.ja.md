@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q4 売上高ガイダンス</div><div class="value">150-160億ドル</div><div class="change wn">▼ 中央値 -6.1%｜Fab 28の影響</div></div>
 </div>
 
-> 📌 **数値の前提**：Q3は2026-09-26まで、希薄化後株式数は**5,307M**（YoY +17.1%、CHIPS法に基づく出資と8月の$23Bの増資を含む）。データは公式Form 8-Kと10-Qによる。
+> 📌 **数値の前提**：Q3は2026-09-26まで、希薄化後株式数は**5,307M**（YoY +17.1%、CHIPS法に基づく出資と8月の$23Bの増資を含む）。データは公式Form 8-Kと10-Qによる。<strong>訂正</strong>：2026/12/18に訂正した。旧版は2025 Q4のNon-GAAP EPSを$0.13（正しくは$0.15）と記載し、そのためQ4ガイダンスの前年同期比を92.3%（正しくは66.7%）、過去四四半期のPERを42.8x（正しくは42.2x）としていた。同業比較表ではNVIDIAの売上高成長率を70–80%（正しくは105.9%）、Broadcomを40–45%（正しくは85.5%）と記載していた。出典のない同業の予想PERと時価総額順位は削除した。
 
 ## 1. 📈 主要数値の概要
 
@@ -127,7 +127,7 @@ draft: false
 <tr><td><b>GAAP 売上総利益率</b></td><td><b>~37.1%</b></td><td>43.0%</td><td class="bad"><b>-5.9pp</b></td><td class="good">+0.9pp</td><td class="bad">🔴 Fab 28の影響200bps＋PCの稼働率不足</td></tr>
 <tr><td><b>Non-GAAP粗利益率</b></td><td><b>~38.0%</b></td><td>44.1%</td><td class="bad"><b>-6.1pp</b></td><td class="good">+0.2pp</td><td class="bad">🔴 18AラインのIntel 3への改装に伴う遊休費用を含む</td></tr>
 <tr><td><b>GAAP希薄化後EPS</b></td><td><b>US$0.10</b></td><td>US$0.60</td><td class="bad"><b>-$0.50</b></td><td class="good">黒字転換（vs -$0.12）</td><td class="warn">🟡 エスクロー株の今後の株価変動の影響は含まず</td></tr>
-<tr><td><b>Non-GAAP希薄化後EPS</b></td><td><b>US$0.25</b></td><td>US$0.52</td><td class="bad"><b>-51.9%</b></td><td class="good"><b>+92.3% (vs $0.13)</b></td><td class="good">🟢 FY26通期のNon-GAAP EPSは約$1.48</td></tr>
+<tr><td><b>Non-GAAP希薄化後EPS</b></td><td><b>US$0.25</b></td><td>US$0.52</td><td class="bad"><b>-51.9%</b></td><td class="good"><b>+66.7% (vs $0.15)</b></td><td class="good">🟢 FY26通期のNon-GAAP EPSは約$1.48</td></tr>
 <tr><td><b>2027年通期の暫定見通し</b></td><td><b>売上高は成長／プラスのFCFなし</b></td><td>26E CapEx ~$20B</td><td class="warn">CapEx >$20B</td><td class="warn">PC TAM -10%</td><td class="warn">🟡 1Hは制約、2Hに基板+40%が稼働し拡大</td></tr>
 </tbody></table></div>
 
@@ -166,28 +166,30 @@ draft: false
 
 ## 5. 📊 バリュエーション
 
-### INTCのバリュエーション指標と世界の半導体大手の比較（2026年11月5日時点）
+### INTCのバリュエーション指標と世界の半導体大手の比較（2026年11月4日時点）
 
 <div class="sw"><table>
-<thead><tr><th>バリュエーションと財務指標</th><th>現在値（2026-11-05）</th><th>決算前（2026-10-29）</th><th>計算基準と過去のレンジ</th></tr></thead>
+<thead><tr><th>バリュエーションと財務指標</th><th>現在値（2026-11-04）</th><th>決算前（2026-10-29）</th><th>計算基準と過去のレンジ</th></tr></thead>
 <tbody>
 <tr><td><b>最新株価（Stock Price）</b></td><td><b>US$58.27</b></td><td>US$92.07</td><td>52週レンジ：US$32.89〜142.35（決算後に-36.7%下落）</td></tr>
-<tr><td><b>時価総額／企業価値（EV）</b></td><td><b>約US$310B / 約$306B</b></td><td>~$489B / ~$485B</td><td class="warn">🟡 世界47位の上場企業（希薄化後株式数5,307M、ネットキャッシュ$3.9B）</td></tr>
-<tr><td><b>Non-GAAP TTM EPS / PE</b></td><td><b>US$1.36 / 42.8倍</b></td><td>US$1.36 / 67.7倍</td><td class="warn">🟡 GAAP TTM EPSは-$2.41（Q2のエスクロー株の評価損が重荷）</td></tr>
+<tr><td><b>時価総額／企業価値（EV）</b></td><td><b>約US$310B / 約$306B</b></td><td>~$489B / ~$485B</td><td>5,315M株（10-Q表紙、10/23）、ネットキャッシュ$3.9B</td></tr>
+<tr><td><b>Non-GAAP TTM EPS / PE</b></td><td><b>US$1.38 / 42.2倍</b></td><td>US$1.38 / 66.7倍</td><td class="warn">🟡 GAAP TTM EPSは-$2.41（Q2のエスクロー株の評価損が重荷）</td></tr>
 <tr><td><b>FY2026E 予想EPS / PER</b></td><td><b>US$1.48 / 39.4倍</b></td><td>US$1.48 / 62.2倍</td><td class="warn">🟡 9M26の累計Non-GAAP EPS $1.23＋Q4会社ガイダンス$0.25</td></tr>
 <tr><td><b>EV / EBITDA（Q3年換算）</b></td><td><b>~12.2x</b></td><td>~19.3x</td><td class="good">🟢 Q3のNon-GAAP営業利益（$3.23B）＋D&A（$3.04B）を年換算して約$25.1B</td></tr>
 <tr><td><b>P/B Ratio（PBR）</b></td><td><b>2.69倍</b>（BPS $21.65）</td><td>4.25x</td><td class="good">🟢 資本集約型IDMとして妥当なレンジに戻り、高い減価償却が強い営業レバレッジを生む</td></tr>
 </tbody></table></div>
 
 <div class="sw"><table>
-<thead><tr><th>会社名（ティッカー）</th><th>時価総額（ドル）</th><th>世界の時価総額順位</th><th>最新の粗利益率（Non-GAAP）</th><th>最新の営業利益率</th><th>最新の売上高 YoY</th><th>TTM PE</th><th>Forward PE</th></tr></thead>
+<thead><tr><th>会社名（ティッカー）</th><th>時価総額（ドル）</th><th>直近四半期（期末日）</th><th>粗利益率（GAAP）</th><th>営業利益率（GAAP）</th><th>売上高 YoY</th><th>PER（過去4四半期）</th></tr></thead>
 <tbody>
-<tr><td><b>インテル（INTC）</b></td><td><b>~$310B</b></td><td><b>世界47位</b></td><td><b>44.1%</b></td><td><b>19.6%</b></td><td class="good"><b>+21.0% (DCAI +78%)</b></td><td><b>42.8x</b></td><td><b>39.4x (26E)</b></td></tr>
-<tr><td><b>エヌビディア（NVDA）</b></td><td>~$4.83T</td><td>世界2位</td><td>~75.0%</td><td>~63.0%</td><td class="good">+70% ~ +80%</td><td>~42.0x</td><td>~30.0x</td></tr>
-<tr><td><b>TSMC（TSM）</b></td><td>~$2.05T</td><td>世界6位</td><td>66.4% (TIFRS)</td><td>58.7%</td><td class="good">+41.2% (USD)</td><td>25.8x (ADR)</td><td>~22.3x (26E)</td></tr>
-<tr><td><b>ブロードコム（AVGO）</b></td><td>~$1.55T</td><td>世界9位</td><td>~76.0%</td><td>~61.0%</td><td class="good">+40% ~ +45%</td><td>~45.0x</td><td>~28.0x</td></tr>
-<tr><td><b>AMD（AMD）</b></td><td>~$800B</td><td>世界18位</td><td>55.9%</td><td>29.3%</td><td class="good">+44.7%</td><td>~61.0x</td><td>~49.0x</td></tr>
+<tr><td><b>インテル（INTC）</b></td><td><b>$0.31T</b></td><td><b>Q3 2026 (9/26)</b></td><td><b>43.0%</b></td><td><b>15.3%</b></td><td class="good"><b>+21.0%</b></td><td><b>該当なし（赤字）</b></td></tr>
+<tr><td><b>エヌビディア（NVDA）</b></td><td>$4.82T</td><td>FY27 Q2 (7/26)</td><td>75.0%</td><td>66.2%</td><td class="good">+105.9%</td><td>25.3x</td></tr>
+<tr><td><b>TSMC（2330/TSM）</b></td><td>$2.05T</td><td>Q3 2026 (9/30)</td><td>66.4%</td><td>58.7%</td><td class="good">+50.9%</td><td>23.0x（台湾株）</td></tr>
+<tr><td><b>ブロードコム（AVGO）</b></td><td>$1.55T</td><td>FY26 Q3 (8/2)</td><td>69.1%</td><td>53.9%</td><td class="good">+85.5%</td><td>41.6x</td></tr>
+<tr><td><b>AMD（AMD）</b></td><td>$0.80T</td><td>Q3 2026 (9/26)</td><td>53.9%</td><td>21.2%</td><td class="good">+44.7%</td><td>106.3x</td></tr>
 </tbody></table></div>
+
+> 📌 <strong>同業比較表の計算方法</strong>：株価はすべて2026/11/4の終値（Yahoo Finance）。時価総額＝株価×直近10-Qの表紙に記載の株式数。TSMCはADR株価×普通株259.32億株÷5。粗利益率、営業利益率、売上高の前年同期比は、当時の各社の直近四半期決算のGAAP数値で、TSMCはTIFRS、売上高は台湾ドル建て。PER＝株価÷直近四四半期のGAAP希薄化後EPSの合計：NVIDIA 7.91ドル、Broadcom 7.83ドル、AMD 4.60ドル、TSMC 98.26台湾ドル。Intelは-2.41ドルのため記載しない。
 
 ---
 
@@ -199,7 +201,7 @@ draft: false
 <li><b>18Aのコストは40%低下し2製品で出荷、ファウンドリーの外部売上高は4.11億ドル</b>：Clearwater ForestとPanther Lakeが正式出荷し、ファウンドリーの赤字は-$18.53億ドルに縮小。リップブー・タン氏は今後2四半期で新たな外部受託とEMIB-Tの顧客を発表すると予告した。</li>
 <li><b>エスクロー株の評価の霧を見抜く、8月に$95で230億ドルを増資し540億ドルの現金の防波堤を築く</b>：Q3のGAAP EPS（$0.60）がNon-GAAP（$0.52）を上回る主因は商務省エスクロー株の+10.05億ドルの評価益。高値での増資で+38.7億ドルのネットキャッシュに復帰した。</li>
 <li><b>Fab 28のガス爆発とPC向けメモリー不足がQ4ガイダンスを圧迫</b>：イスラエルのFab 28の2週間の停止でQ4とQ1'27の売上高はそれぞれ3億ドル減り、Q4の粗利益率は200bps低下。PCの前期比20%超の減少も重なり、Q4の売上高ガイダンスは$15〜16B、粗利益率は38%に低下した。</li>
-<li><b>2027年は「上期は逼迫、下期は緩和、FCFはプラスにならず」と位置付け、バリュエーションは現実的な検証水準に調整</b>：2027H2の基板の生産能力40%拡大でサーバーの勢いが解放されるが、18A/14Aへの投資拡大で通年のFCFはプラスにならない。株価は$58.27（EV/EBITDA 12.2x、P/B 2.69x）まで下がり、過熱したバリュエーションは消化された。</li>
+<li><b>2027年は「上期は逼迫、下期は緩和、FCFはプラスにならず」と位置付け</b>：2027H2の基板の生産能力40%拡大でサーバーの勢いが解放されるが、18A/14Aへの投資拡大で通年のFCFはプラスにならない。株価は$58.27（EV/EBITDA 12.2x、P/B 2.69x）まで下がった。</li>
 </ul>
 </div>
 
@@ -209,5 +211,5 @@ draft: false
 
 <div class="disc">
 <b>免責事項（Disclaimer）</b>：本レポートは客観的な財務データの整理と業界戦略の分析にすぎず、いかなる有価証券の購入・売却・保有を推奨するものでもなく、目標株価の予測も提供しません。投資家はご自身で判断し、投資リスクを負ってください。<br><br>
-<b>出典（Sources）</b>：Intel Corporation 2026 Q3 財務報告（Form 8-K / Form 10-Q、2026-09-26時点）、2026-10-29決算説明会の質疑要旨（リップブー・タンCEO、デビッド・ジンズナーCFOの発言）、Yahoo Finance、CompaniesMarketCap（データは2026-11-05時点）。
+<b>出典（Sources）</b>：Intel Corporation 2026 Q3 財務報告（Form 8-K / Form 10-Q、2026-09-26時点）、2026-10-29決算説明会の質疑要旨（リップブー・タンCEO、デビッド・ジンズナーCFOの発言）、Yahoo Finance（株価）、NVIDIA・Broadcom・AMD・TSMCの直近四四半期の決算発表と四半期報告書（データは2026-11-04時点）。
 </div>

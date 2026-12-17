@@ -22,7 +22,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q4 營收指引</div><div class="value">US$150-160億</div><div class="change wn">▼ 中位 -6.1%｜Fab 28 衝擊</div></div>
 </div>
 
-> 📌 **口徑說明**：Q3 統計截至 2026-09-26，稀釋流通股數 **5,307M**（YoY +17.1%，含 CHIPS Act 入股與 8 月 $23B 增資），數據取自官方 Form 8-K 與 10-Q。
+> 📌 **口徑說明**：Q3 統計截至 2026-09-26，稀釋流通股數 **5,307M**（YoY +17.1%，含 CHIPS Act 入股與 8 月 $23B 增資），數據取自官方 Form 8-K 與 10-Q。**更正**：2026/12/18 更正，原版把 2025 Q4 的 Non-GAAP EPS 寫成 $0.13（應為 $0.15），Q4 財測年增因此寫成 92.3%（應為 66.7%），過去四季本益比寫成 42.8x（應為 42.2x）；同業表 NVIDIA 營收年增寫成 70–80%（應為 105.9%）、Broadcom 寫成 40–45%（應為 85.5%）。沒有出處的同業預估本益比與市值排名已刪除。
 
 ## 1. 📈 核心數據速覽
 
@@ -126,7 +126,7 @@ draft: false
 <tr><td><b>GAAP 毛利率</b></td><td><b>~37.1%</b></td><td>43.0%</td><td class="bad"><b>-5.9pp</b></td><td class="good">+0.9pp</td><td class="bad">🔴 Fab 28 衝擊 200 bps + PC 稼動不足</td></tr>
 <tr><td><b>Non-GAAP 毛利率</b></td><td><b>~38.0%</b></td><td>44.1%</td><td class="bad"><b>-6.1pp</b></td><td class="good">+0.2pp</td><td class="bad">🔴 含 18A 產線改裝轉 Intel 3 閒置費</td></tr>
 <tr><td><b>GAAP 稀釋 EPS</b></td><td><b>US$0.10</b></td><td>US$0.60</td><td class="bad"><b>-$0.50</b></td><td class="good">虧轉盈 (vs -$0.12)</td><td class="warn">🟡 未計入託管股未來市價波動影響</td></tr>
-<tr><td><b>Non-GAAP 稀釋 EPS</b></td><td><b>US$0.25</b></td><td>US$0.52</td><td class="bad"><b>-51.9%</b></td><td class="good"><b>+92.3% (vs $0.13)</b></td><td class="good">🟢 FY26 全年 Non-GAAP EPS 達 ~$1.48</td></tr>
+<tr><td><b>Non-GAAP 稀釋 EPS</b></td><td><b>US$0.25</b></td><td>US$0.52</td><td class="bad"><b>-51.9%</b></td><td class="good"><b>+66.7% (vs $0.15)</b></td><td class="good">🟢 FY26 全年 Non-GAAP EPS 達 ~$1.48</td></tr>
 <tr><td><b>2027 全年初步展望</b></td><td><b>營收成長 / 無正 FCF</b></td><td>26E CapEx ~$20B</td><td class="warn">CapEx >$20B</td><td class="warn">PC TAM -10%</td><td class="warn">🟡 1H 受限、2H 載板 +40% 開出放量</td></tr>
 </tbody></table></div>
 
@@ -165,28 +165,30 @@ draft: false
 
 ## 5. 📊 估值觀察
 
-### INTC 估值指標與全球半導體巨頭對照（截至 2026 年 11 月 5 日）
+### INTC 估值指標與全球半導體巨頭對照（截至 2026 年 11 月 4 日）
 
 <div class="sw"><table>
-<thead><tr><th>估值與財務指標</th><th>當前數值 (2026-11-05)</th><th>財報前 (2026-10-29)</th><th>計算基準與歷史區間對照</th></tr></thead>
+<thead><tr><th>估值與財務指標</th><th>當前數值 (2026-11-04)</th><th>財報前 (2026-10-29)</th><th>計算基準與歷史區間對照</th></tr></thead>
 <tbody>
 <tr><td><b>最新股價 (Stock Price)</b></td><td><b>US$58.27</b></td><td>US$92.07</td><td>52 週區間：US$32.89–142.35（財報後回調 -36.7%）</td></tr>
-<tr><td><b>總市值 / 企業價值 (EV)</b></td><td><b>~US$310B / ~$306B</b></td><td>~$489B / ~$485B</td><td class="warn">🟡 全球第 47 大上市公司（稀釋股數 5,307M，淨現金 $3.9B）</td></tr>
-<tr><td><b>Non-GAAP TTM EPS / PE</b></td><td><b>US$1.36 / 42.8x</b></td><td>US$1.36 / 67.7x</td><td class="warn">🟡 GAAP TTM EPS 為 -$2.41（受 Q2 託管股評價損失拖累）</td></tr>
+<tr><td><b>總市值 / 企業價值 (EV)</b></td><td><b>~US$310B / ~$306B</b></td><td>~$489B / ~$485B</td><td>5,315M 股（10-Q 封面，10/23）；淨現金 $3.9B</td></tr>
+<tr><td><b>Non-GAAP TTM EPS / PE</b></td><td><b>US$1.38 / 42.2x</b></td><td>US$1.38 / 66.7x</td><td class="warn">🟡 GAAP TTM EPS 為 -$2.41（受 Q2 託管股評價損失拖累）</td></tr>
 <tr><td><b>FY2026E 預估 EPS / PE</b></td><td><b>US$1.48 / 39.4x</b></td><td>US$1.48 / 62.2x</td><td class="warn">🟡 9M26 累計 Non-GAAP EPS $1.23 + Q4 官方指引 $0.25</td></tr>
 <tr><td><b>EV / EBITDA (Q3 年化)</b></td><td><b>~12.2x</b></td><td>~19.3x</td><td class="good">🟢 Q3 Non-GAAP OpInc ($3.23B) + D&A ($3.04B) 年化 ~$25.1B</td></tr>
 <tr><td><b>P/B Ratio (股價淨值比)</b></td><td><b>2.69x</b>（BVPS $21.65）</td><td>4.25x</td><td class="good">🟢 回落至重資本 IDM 合理區間，高折舊具強大營運槓桿</td></tr>
 </tbody></table></div>
 
 <div class="sw"><table>
-<thead><tr><th>公司名稱 (代號)</th><th>市值 (US$)</th><th>全球市值排名</th><th>最新毛利率 (Non-GAAP)</th><th>最新營益率</th><th>最新營收 YoY</th><th>TTM PE</th><th>Forward PE</th></tr></thead>
+<thead><tr><th>公司名稱 (代號)</th><th>市值 (US$)</th><th>最近一季（截止日）</th><th>毛利率 (GAAP)</th><th>營業利益率 (GAAP)</th><th>營收 YoY</th><th>本益比（過去四季）</th></tr></thead>
 <tbody>
-<tr><td><b>Intel 英特爾 (INTC)</b></td><td><b>~$310B</b></td><td><b>全球第 47 大</b></td><td><b>44.1%</b></td><td><b>19.6%</b></td><td class="good"><b>+21.0% (DCAI +78%)</b></td><td><b>42.8x</b></td><td><b>39.4x (26E)</b></td></tr>
-<tr><td><b>NVIDIA 輝達 (NVDA)</b></td><td>~$4.83T</td><td>全球第 2 大</td><td>~75.0%</td><td>~63.0%</td><td class="good">+70% ~ +80%</td><td>~42.0x</td><td>~30.0x</td></tr>
-<tr><td><b>TSMC 台積電 (TSM)</b></td><td>~$2.05T</td><td>全球第 6 大</td><td>66.4% (TIFRS)</td><td>58.7%</td><td class="good">+41.2% (USD)</td><td>25.8x (ADR)</td><td>~22.3x (26E)</td></tr>
-<tr><td><b>Broadcom 博通 (AVGO)</b></td><td>~$1.55T</td><td>全球第 9 大</td><td>~76.0%</td><td>~61.0%</td><td class="good">+40% ~ +45%</td><td>~45.0x</td><td>~28.0x</td></tr>
-<tr><td><b>AMD 超微 (AMD)</b></td><td>~$800B</td><td>全球第 18 大</td><td>55.9%</td><td>29.3%</td><td class="good">+44.7%</td><td>~61.0x</td><td>~49.0x</td></tr>
+<tr><td><b>英特爾 Intel (INTC)</b></td><td><b>$0.31T</b></td><td><b>Q3 2026 (9/26)</b></td><td><b>43.0%</b></td><td><b>15.3%</b></td><td class="good"><b>+21.0%</b></td><td><b>不適用（虧損）</b></td></tr>
+<tr><td><b>輝達 NVIDIA (NVDA)</b></td><td>$4.82T</td><td>FY27 Q2 (7/26)</td><td>75.0%</td><td>66.2%</td><td class="good">+105.9%</td><td>25.3x</td></tr>
+<tr><td><b>台積電 TSMC (2330/TSM)</b></td><td>$2.05T</td><td>Q3 2026 (9/30)</td><td>66.4%</td><td>58.7%</td><td class="good">+50.9%</td><td>23.0x（台股）</td></tr>
+<tr><td><b>博通 Broadcom (AVGO)</b></td><td>$1.55T</td><td>FY26 Q3 (8/2)</td><td>69.1%</td><td>53.9%</td><td class="good">+85.5%</td><td>41.6x</td></tr>
+<tr><td><b>超微 AMD (AMD)</b></td><td>$0.80T</td><td>Q3 2026 (9/26)</td><td>53.9%</td><td>21.2%</td><td class="good">+44.7%</td><td>106.3x</td></tr>
 </tbody></table></div>
+
+> 📌 **同業表算法**：股價都用 2026/11/4 收盤價（Yahoo Finance）。市值＝股價×最近一季 10-Q 封面股數；台積電用 ADR 股價×普通股 259.32 億股÷5。毛利率、營業利益率與營收年增取自各公司當時最近一季財報的 GAAP 數字，台積電為 TIFRS、營收以新台幣計。本益比＝股價÷最近四季 GAAP 稀釋 EPS 合計：NVIDIA 7.91、Broadcom 7.83、AMD 4.60 美元，台積電 98.26 元；Intel 為 -2.41 美元，所以不列。
 
 ---
 
@@ -198,7 +200,7 @@ draft: false
 <li><b>18A 成本大降 40% 且雙線出貨，Foundry 外部營收達 $4.11 億</b>：Clearwater Forest 與 Panther Lake 正式出貨，Foundry 虧損收斂至 -$18.53 億，陳立武預告未來兩季將宣布新外部代工與 EMIB-T 客戶。</li>
 <li><b>看穿託管股評價迷霧，8 月 $95 增資 $230 億築起 540 億現金防波堤</b>：Q3 GAAP EPS ($0.60) 高於 Non-GAAP ($0.52) 主因認列商務部託管股 +$10.05 億評價利益；高檔增資使帳上重返 +$38.7 億淨現金。</li>
 <li><b>Fab 28 氣體爆炸與 PC 記憶體缺貨壓抑 Q4 指引</b>：以色列 Fab 28 停工兩週削減 Q4 與 Q1'27 營收各 $3 億並壓縮 Q4 毛利率 200 bps，疊加 PC 季減 >20%，致 Q4 營收指引回落至 $15–16B、毛利率降至 38%。</li>
-<li><b>2027 年定調「上緊下寬、無正 FCF」，估值回調至務實檢驗區間</b>：2027H2 載板產能擴增 40% 將釋放伺服器動能，但擴大 18A/14A 投資使全年無正 FCF；股價回落至 $58.27（EV/EBITDA 12.2x、P/B 2.69x）已消化過熱評價。</li>
+<li><b>2027 年定調「上緊下寬、無正 FCF」</b>：2027H2 載板產能擴增 40% 將釋放伺服器動能，但擴大 18A/14A 投資使全年無正 FCF；股價回落至 $58.27（EV/EBITDA 12.2x、P/B 2.69x）。</li>
 </ul>
 </div>
 
@@ -208,5 +210,5 @@ draft: false
 
 <div class="disc">
 <b>免責聲明（Disclaimer）</b>：本報告僅為客觀財務數據整理與產業戰略分析，不構成任何證券之買入、賣出或持有建議，亦不提供任何目標價預測。投資人應獨立判斷並自負投資風險。<br><br>
-<b>資料來源（Sources）</b>：Intel Corporation 2026 Q3 財務報告（Form 8-K / Form 10-Q，截至 2026-09-26）、2026-10-29 法說會問答紀要（執行長 Lip-Bu Tan、財務長 David Zinsner 發言）、Yahoo Finance、CompaniesMarketCap（數據截至 2026-11-05）。
+<b>資料來源（Sources）</b>：Intel Corporation 2026 Q3 財務報告（Form 8-K / Form 10-Q，截至 2026-09-26）、2026-10-29 法說會問答紀要（執行長 Lip-Bu Tan、財務長 David Zinsner 發言）、Yahoo Finance（股價）、NVIDIA／Broadcom／AMD／台積電最近四季財報新聞稿與季報（數據截至 2026-11-04）。
 </div>

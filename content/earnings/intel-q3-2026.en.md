@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q4 Revenue Guidance</div><div class="value">$15–16B</div><div class="change wn">▼ Midpoint -6.1% | Fab 28 hit</div></div>
 </div>
 
-> 📌 **Basis of figures**: Q3 ended 2026-09-26, with diluted shares of **5,307M** (YoY +17.1%, including the CHIPS Act stake and the $23B August offering); data come from the official Form 8-K and 10-Q.
+> 📌 **Basis of figures**: Q3 ended 2026-09-26, with diluted shares of **5,307M** (YoY +17.1%, including the CHIPS Act stake and the $23B August offering); data come from the official Form 8-K and 10-Q. **Correction**: Corrected on 2026/12/18. The original gave 2025 Q4 non-GAAP EPS as $0.13 (it should be $0.15), and so gave the Q4 guidance growth as 92.3% (it should be 66.7%) and the trailing P/E as 42.8x (it should be 42.2x). In the peer table it gave NVIDIA's revenue growth as 70–80% (it should be 105.9%) and Broadcom's as 40–45% (it should be 85.5%). Peer forward P/Es and market-cap rankings without a source were removed.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -127,7 +127,7 @@ draft: false
 <tr><td><b>GAAP gross margin</b></td><td><b>~37.1%</b></td><td>43.0%</td><td class="bad"><b>-5.9pp</b></td><td class="good">+0.9pp</td><td class="bad">🔴 Fab 28 hit of 200 bps + low PC utilization</td></tr>
 <tr><td><b>Non-GAAP gross margin</b></td><td><b>~38.0%</b></td><td>44.1%</td><td class="bad"><b>-6.1pp</b></td><td class="good">+0.2pp</td><td class="bad">🔴 Incl. idle costs from converting 18A lines to Intel 3</td></tr>
 <tr><td><b>GAAP diluted EPS</b></td><td><b>$0.10</b></td><td>$0.60</td><td class="bad"><b>-$0.50</b></td><td class="good">Swing to profit (vs. -$0.12)</td><td class="warn">🟡 Excludes future market moves on escrowed shares</td></tr>
-<tr><td><b>Non-GAAP diluted EPS</b></td><td><b>$0.25</b></td><td>$0.52</td><td class="bad"><b>-51.9%</b></td><td class="good"><b>+92.3% (vs $0.13)</b></td><td class="good">🟢 FY26 non-GAAP EPS of ~$1.48</td></tr>
+<tr><td><b>Non-GAAP diluted EPS</b></td><td><b>$0.25</b></td><td>$0.52</td><td class="bad"><b>-51.9%</b></td><td class="good"><b>+66.7% (vs $0.15)</b></td><td class="good">🟢 FY26 non-GAAP EPS of ~$1.48</td></tr>
 <tr><td><b>Preliminary 2027 outlook</b></td><td><b>Revenue growth / no positive FCF</b></td><td>26E CapEx ~$20B</td><td class="warn">CapEx >$20B</td><td class="warn">PC TAM -10%</td><td class="warn">🟡 Constrained in 1H; ramps in 2H as substrates +40% come online</td></tr>
 </tbody></table></div>
 
@@ -166,28 +166,30 @@ draft: false
 
 ## 5. 📊 Valuation
 
-### INTC Valuation Metrics vs. Global Semiconductor Giants (as of November 5, 2026)
+### INTC Valuation Metrics vs. Global Semiconductor Giants (as of November 4, 2026)
 
 <div class="sw"><table>
-<thead><tr><th>Valuation & Financial Metrics</th><th>Current (2026-11-05)</th><th>Before results (2026-10-29)</th><th>Basis and Historical Range</th></tr></thead>
+<thead><tr><th>Valuation & Financial Metrics</th><th>Current (2026-11-04)</th><th>Before results (2026-10-29)</th><th>Basis and Historical Range</th></tr></thead>
 <tbody>
 <tr><td><b>Latest share price</b></td><td><b>$58.27</b></td><td>$92.07</td><td>52-week range: $32.89–142.35 (down 36.7% after results)</td></tr>
-<tr><td><b>Market cap / enterprise value (EV)</b></td><td><b>~$310B / ~$306B</b></td><td>~$489B / ~$485B</td><td class="warn">🟡 World's 47th-largest listed company (diluted shares 5,307M, net cash $3.9B)</td></tr>
-<tr><td><b>Non-GAAP TTM EPS / PE</b></td><td><b>$1.36 / 42.8x</b></td><td>$1.36 / 67.7x</td><td class="warn">🟡 GAAP TTM EPS of -$2.41 (dragged down by the Q2 escrowed-share loss)</td></tr>
+<tr><td><b>Market cap / enterprise value (EV)</b></td><td><b>~$310B / ~$306B</b></td><td>~$489B / ~$485B</td><td>5,315M shares (10-Q cover, 10/23); net cash $3.9B</td></tr>
+<tr><td><b>Non-GAAP TTM EPS / PE</b></td><td><b>$1.38 / 42.2x</b></td><td>$1.38 / 66.7x</td><td class="warn">🟡 GAAP TTM EPS of -$2.41 (dragged down by the Q2 escrowed-share loss)</td></tr>
 <tr><td><b>FY2026E EPS / P/E</b></td><td><b>$1.48 / 39.4x</b></td><td>$1.48 / 62.2x</td><td class="warn">🟡 9M26 non-GAAP EPS $1.23 + Q4 guidance $0.25</td></tr>
 <tr><td><b>EV / EBITDA (Q3 annualized)</b></td><td><b>~12.2x</b></td><td>~19.3x</td><td class="good">🟢 Q3 non-GAAP OpInc ($3.23B) + D&A ($3.04B) annualized ~$25.1B</td></tr>
 <tr><td><b>P/B ratio</b></td><td><b>2.69x</b> (BVPS $21.65)</td><td>4.25x</td><td class="good">🟢 Back in a reasonable range for a capital-heavy IDM; high depreciation gives strong operating leverage</td></tr>
 </tbody></table></div>
 
 <div class="sw"><table>
-<thead><tr><th>Company (Ticker)</th><th>Market Cap (US$)</th><th>Global Market Cap Rank</th><th>Latest Gross Margin (non-GAAP)</th><th>Latest Operating Margin</th><th>Latest Revenue YoY</th><th>TTM PE</th><th>Forward PE</th></tr></thead>
+<thead><tr><th>Company (Ticker)</th><th>Market Cap (US$)</th><th>Latest Quarter (ended)</th><th>Gross Margin (GAAP)</th><th>Operating Margin (GAAP)</th><th>Revenue YoY</th><th>P/E (trailing four quarters)</th></tr></thead>
 <tbody>
-<tr><td><b>Intel (INTC)</b></td><td><b>~$310B</b></td><td><b>No. 47 globally</b></td><td><b>44.1%</b></td><td><b>19.6%</b></td><td class="good"><b>+21.0% (DCAI +78%)</b></td><td><b>42.8x</b></td><td><b>39.4x (26E)</b></td></tr>
-<tr><td><b>NVIDIA (NVDA)</b></td><td>~$4.83T</td><td>No. 2 globally</td><td>~75.0%</td><td>~63.0%</td><td class="good">+70% ~ +80%</td><td>~42.0x</td><td>~30.0x</td></tr>
-<tr><td><b>TSMC (TSM)</b></td><td>~$2.05T</td><td>No. 6 globally</td><td>66.4% (TIFRS)</td><td>58.7%</td><td class="good">+41.2% (USD)</td><td>25.8x (ADR)</td><td>~22.3x (26E)</td></tr>
-<tr><td><b>Broadcom (AVGO)</b></td><td>~$1.55T</td><td>No. 9 globally</td><td>~76.0%</td><td>~61.0%</td><td class="good">+40% ~ +45%</td><td>~45.0x</td><td>~28.0x</td></tr>
-<tr><td><b>AMD (AMD)</b></td><td>~$800B</td><td>No. 18 globally</td><td>55.9%</td><td>29.3%</td><td class="good">+44.7%</td><td>~61.0x</td><td>~49.0x</td></tr>
+<tr><td><b>Intel (INTC)</b></td><td><b>$0.31T</b></td><td><b>Q3 2026 (9/26)</b></td><td><b>43.0%</b></td><td><b>15.3%</b></td><td class="good"><b>+21.0%</b></td><td><b>n/a (loss)</b></td></tr>
+<tr><td><b>NVIDIA (NVDA)</b></td><td>$4.82T</td><td>FY27 Q2 (7/26)</td><td>75.0%</td><td>66.2%</td><td class="good">+105.9%</td><td>25.3x</td></tr>
+<tr><td><b>TSMC (2330/TSM)</b></td><td>$2.05T</td><td>Q3 2026 (9/30)</td><td>66.4%</td><td>58.7%</td><td class="good">+50.9%</td><td>23.0x (Taiwan shares)</td></tr>
+<tr><td><b>Broadcom (AVGO)</b></td><td>$1.55T</td><td>FY26 Q3 (8/2)</td><td>69.1%</td><td>53.9%</td><td class="good">+85.5%</td><td>41.6x</td></tr>
+<tr><td><b>AMD (AMD)</b></td><td>$0.80T</td><td>Q3 2026 (9/26)</td><td>53.9%</td><td>21.2%</td><td class="good">+44.7%</td><td>106.3x</td></tr>
 </tbody></table></div>
+
+> 📌 **How the peer table is calculated**: All share prices are 2026/11/4 closes (Yahoo Finance). Market cap = share price × shares on the cover of the latest 10-Q; for TSMC, ADR price × 25.932B common shares ÷ 5. Gross margin, operating margin and revenue growth are GAAP figures from each company's latest quarterly report at the time; TSMC reports under TIFRS, with revenue in NT$. P/E = share price ÷ the sum of the last four quarters' GAAP diluted EPS: NVIDIA $7.91, Broadcom $7.83, AMD $4.60, TSMC NT$98.26; Intel's sum is -$2.41, so no P/E is shown.
 
 ---
 
@@ -199,7 +201,7 @@ draft: false
 <li><b>18A cost down 40% and shipping on two lines; external Foundry revenue reaches $411M</b>: Clearwater Forest and Panther Lake are shipping, the Foundry loss narrowed to -$1.853B, and Lip-Bu Tan said new external foundry and EMIB-T customers will be announced in the next two quarters.</li>
 <li><b>Seeing through the escrowed-share fog: the $23B August raise at $95 builds a $54B cash breakwater</b>: Q3 GAAP EPS ($0.60) is above non-GAAP ($0.52) mainly because of a +$1.005B gain on Commerce's escrowed shares; the high-priced offering restored +$3.87B of net cash.</li>
 <li><b>Fab 28 gas explosion and PC memory shortages weigh on Q4 guidance</b>: The two-week shutdown at Israel's Fab 28 cuts $300M from both Q4 and Q1'27 revenue and 200 bps from Q4 gross margin; with PC down more than 20% QoQ, Q4 revenue guidance fell to $15–16B and gross margin to 38%.</li>
-<li><b>2027 framed as "tight first half, looser second half, no positive FCF", with the valuation pulled back to a realistic range</b>: A 40% substrate capacity increase in 2027H2 will unlock server momentum, but expanded 18A/14A investment means no positive FCF for the year; the pullback to $58.27 (EV/EBITDA 12.2x, P/B 2.69x) has absorbed the overheated valuation.</li>
+<li><b>2027 framed as "tight first half, looser second half, no positive FCF"</b>: A 40% substrate capacity increase in 2027H2 will unlock server momentum, but expanded 18A/14A investment means no positive FCF for the year; the shares have fallen to $58.27 (EV/EBITDA 12.2x, P/B 2.69x).</li>
 </ul>
 </div>
 
@@ -209,5 +211,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide any price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: Intel Corporation 2026 Q3 financial reports (Form 8-K / Form 10-Q, as of 2026-09-26), 2026-10-29 earnings call Q&A (remarks by CEO Lip-Bu Tan and CFO David Zinsner), Yahoo Finance, CompaniesMarketCap (data as of 2026-11-05).
+<b>Sources</b>: Intel Corporation 2026 Q3 financial reports (Form 8-K / Form 10-Q, as of 2026-09-26), 2026-10-29 earnings call Q&A (remarks by CEO Lip-Bu Tan and CFO David Zinsner), Yahoo Finance (share prices), the last four quarterly earnings releases and quarterly reports of NVIDIA, Broadcom, AMD and TSMC (data as of 2026-11-04).
 </div>

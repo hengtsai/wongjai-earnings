@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q4 매출 가이던스</div><div class="value">150-160억 달러</div><div class="change wn">▼ 중간값 -6.1%｜Fab 28 충격</div></div>
 </div>
 
-> 📌 **수치 기준**: Q3는 2026-09-26 기준이며, 희석 주식 수 **5,307M**(YoY +17.1%, CHIPS법 지분 투자와 8월 $23B 증자 포함), 데이터는 공식 Form 8-K와 10-Q에서 가져왔다.
+> 📌 **수치 기준**: Q3는 2026-09-26 기준이며, 희석 주식 수 **5,307M**(YoY +17.1%, CHIPS법 지분 투자와 8월 $23B 증자 포함), 데이터는 공식 Form 8-K와 10-Q에서 가져왔다. <strong>정정</strong>: 2026/12/18에 정정했다. 이전 버전은 2025 Q4 Non-GAAP EPS를 $0.13(정확한 값은 $0.15)로 적어 Q4 가이던스 증가율을 92.3%(정확한 값은 66.7%), 최근 네 개 분기 PER을 42.8x(정확한 값은 42.2x)로 적었다. 동종업계 표에서는 NVIDIA 매출 증가율을 70–80%(정확한 값은 105.9%), Broadcom을 40–45%(정확한 값은 85.5%)로 적었다. 출처가 없는 동종업계 선행 PER과 시가총액 순위는 삭제했다.
 
 ## 1. 📈 핵심 수치 요약
 
@@ -127,7 +127,7 @@ draft: false
 <tr><td><b>GAAP 매출총이익률</b></td><td><b>~37.1%</b></td><td>43.0%</td><td class="bad"><b>-5.9pp</b></td><td class="good">+0.9pp</td><td class="bad">🔴 Fab 28 충격 200bps + PC 가동률 부족</td></tr>
 <tr><td><b>Non-GAAP 매출총이익률</b></td><td><b>~38.0%</b></td><td>44.1%</td><td class="bad"><b>-6.1pp</b></td><td class="good">+0.2pp</td><td class="bad">🔴 18A 라인 Intel 3 개조에 따른 유휴 비용 포함</td></tr>
 <tr><td><b>GAAP 희석 EPS</b></td><td><b>US$0.10</b></td><td>US$0.60</td><td class="bad"><b>-$0.50</b></td><td class="good">흑자 전환(vs -$0.12)</td><td class="warn">🟡 에스크로 주식의 향후 시가 변동 영향 미반영</td></tr>
-<tr><td><b>Non-GAAP 희석 EPS</b></td><td><b>US$0.25</b></td><td>US$0.52</td><td class="bad"><b>-51.9%</b></td><td class="good"><b>+92.3% (vs $0.13)</b></td><td class="good">🟢 FY26 연간 Non-GAAP EPS 약 $1.48</td></tr>
+<tr><td><b>Non-GAAP 희석 EPS</b></td><td><b>US$0.25</b></td><td>US$0.52</td><td class="bad"><b>-51.9%</b></td><td class="good"><b>+66.7% (vs $0.15)</b></td><td class="good">🟢 FY26 연간 Non-GAAP EPS 약 $1.48</td></tr>
 <tr><td><b>2027 연간 초기 전망</b></td><td><b>매출 성장 / 플러스 FCF 없음</b></td><td>26E CapEx ~$20B</td><td class="warn">CapEx >$20B</td><td class="warn">PC TAM -10%</td><td class="warn">🟡 1H 제약, 2H 기판 +40% 가동 후 확대</td></tr>
 </tbody></table></div>
 
@@ -166,28 +166,30 @@ draft: false
 
 ## 5. 📊 밸류에이션
 
-### INTC 밸류에이션 지표와 글로벌 반도체 대기업 비교(2026년 11월 5일 기준)
+### INTC 밸류에이션 지표와 글로벌 반도체 대기업 비교(2026년 11월 4일 기준)
 
 <div class="sw"><table>
-<thead><tr><th>밸류에이션 및 재무 지표</th><th>현재 수치 (2026-11-05)</th><th>실적 발표 전 (2026-10-29)</th><th>계산 기준과 과거 범위</th></tr></thead>
+<thead><tr><th>밸류에이션 및 재무 지표</th><th>현재 수치 (2026-11-04)</th><th>실적 발표 전 (2026-10-29)</th><th>계산 기준과 과거 범위</th></tr></thead>
 <tbody>
 <tr><td><b>최신 주가 (Stock Price)</b></td><td><b>US$58.27</b></td><td>US$92.07</td><td>52주 범위: US$32.89–142.35(실적 후 -36.7% 조정)</td></tr>
-<tr><td><b>시가총액 / 기업가치 (EV)</b></td><td><b>약 US$310B / 약 $306B</b></td><td>~$489B / ~$485B</td><td class="warn">🟡 세계 47위 상장사(희석 주식 수 5,307M, 순현금 $3.9B)</td></tr>
-<tr><td><b>Non-GAAP TTM EPS / PE</b></td><td><b>US$1.36 / 42.8배</b></td><td>US$1.36 / 67.7배</td><td class="warn">🟡 GAAP TTM EPS -$2.41(Q2 에스크로 주식 평가손실 영향)</td></tr>
+<tr><td><b>시가총액 / 기업가치 (EV)</b></td><td><b>약 US$310B / 약 $306B</b></td><td>~$489B / ~$485B</td><td>5,315M주(10-Q 표지, 10/23), 순현금 $3.9B</td></tr>
+<tr><td><b>Non-GAAP TTM EPS / PE</b></td><td><b>US$1.38 / 42.2배</b></td><td>US$1.38 / 66.7배</td><td class="warn">🟡 GAAP TTM EPS -$2.41(Q2 에스크로 주식 평가손실 영향)</td></tr>
 <tr><td><b>FY2026E 예상 EPS / PER</b></td><td><b>US$1.48 / 39.4배</b></td><td>US$1.48 / 62.2배</td><td class="warn">🟡 9M26 누적 Non-GAAP EPS $1.23 + Q4 공식 가이던스 $0.25</td></tr>
 <tr><td><b>EV / EBITDA(Q3 연환산)</b></td><td><b>~12.2x</b></td><td>~19.3x</td><td class="good">🟢 Q3 Non-GAAP 영업이익($3.23B) + D&A($3.04B) 연환산 약 $25.1B</td></tr>
 <tr><td><b>P/B Ratio(주가순자산비율)</b></td><td><b>2.69배</b>(BPS $21.65)</td><td>4.25x</td><td class="good">🟢 자본집약형 IDM의 합리적 범위로 회귀, 높은 감가상각이 강한 영업 레버리지</td></tr>
 </tbody></table></div>
 
 <div class="sw"><table>
-<thead><tr><th>회사명 (티커)</th><th>시가총액 (US$)</th><th>글로벌 시가총액 순위</th><th>최신 매출총이익률 (Non-GAAP)</th><th>최신 영업이익률</th><th>최신 매출 YoY</th><th>TTM PE</th><th>Forward PE</th></tr></thead>
+<thead><tr><th>회사명 (티커)</th><th>시가총액 (US$)</th><th>최근 분기(종료일)</th><th>매출총이익률 (GAAP)</th><th>영업이익률 (GAAP)</th><th>매출 YoY</th><th>PER(최근 4개 분기)</th></tr></thead>
 <tbody>
-<tr><td><b>인텔 (INTC)</b></td><td><b>~$310B</b></td><td><b>세계 47위</b></td><td><b>44.1%</b></td><td><b>19.6%</b></td><td class="good"><b>+21.0% (DCAI +78%)</b></td><td><b>42.8x</b></td><td><b>39.4x (26E)</b></td></tr>
-<tr><td><b>엔비디아 (NVDA)</b></td><td>~$4.83T</td><td>세계 2위</td><td>~75.0%</td><td>~63.0%</td><td class="good">+70% ~ +80%</td><td>~42.0x</td><td>~30.0x</td></tr>
-<tr><td><b>TSMC (TSM)</b></td><td>~$2.05T</td><td>세계 6위</td><td>66.4% (TIFRS)</td><td>58.7%</td><td class="good">+41.2% (USD)</td><td>25.8x (ADR)</td><td>~22.3x (26E)</td></tr>
-<tr><td><b>브로드컴 (AVGO)</b></td><td>~$1.55T</td><td>세계 9위</td><td>~76.0%</td><td>~61.0%</td><td class="good">+40% ~ +45%</td><td>~45.0x</td><td>~28.0x</td></tr>
-<tr><td><b>AMD (AMD)</b></td><td>~$800B</td><td>세계 18위</td><td>55.9%</td><td>29.3%</td><td class="good">+44.7%</td><td>~61.0x</td><td>~49.0x</td></tr>
+<tr><td><b>인텔 (INTC)</b></td><td><b>$0.31T</b></td><td><b>Q3 2026 (9/26)</b></td><td><b>43.0%</b></td><td><b>15.3%</b></td><td class="good"><b>+21.0%</b></td><td><b>해당 없음(적자)</b></td></tr>
+<tr><td><b>엔비디아 (NVDA)</b></td><td>$4.82T</td><td>FY27 Q2 (7/26)</td><td>75.0%</td><td>66.2%</td><td class="good">+105.9%</td><td>25.3x</td></tr>
+<tr><td><b>TSMC (2330/TSM)</b></td><td>$2.05T</td><td>Q3 2026 (9/30)</td><td>66.4%</td><td>58.7%</td><td class="good">+50.9%</td><td>23.0x(대만 주식)</td></tr>
+<tr><td><b>브로드컴 (AVGO)</b></td><td>$1.55T</td><td>FY26 Q3 (8/2)</td><td>69.1%</td><td>53.9%</td><td class="good">+85.5%</td><td>41.6x</td></tr>
+<tr><td><b>AMD (AMD)</b></td><td>$0.80T</td><td>Q3 2026 (9/26)</td><td>53.9%</td><td>21.2%</td><td class="good">+44.7%</td><td>106.3x</td></tr>
 </tbody></table></div>
+
+> 📌 <strong>동종업계 표 계산 방법</strong>: 주가는 모두 2026/11/4 종가(Yahoo Finance)다. 시가총액＝주가×최근 10-Q 표지의 주식 수이며, TSMC는 ADR 주가×보통주 259.32억 주÷5다. 매출총이익률, 영업이익률, 매출 증가율은 당시 각 회사의 최근 분기 재무보고서 GAAP 수치이고, TSMC는 TIFRS 기준이며 매출은 대만달러 기준이다. PER＝주가÷최근 네 개 분기 GAAP 희석 EPS 합계: NVIDIA 7.91달러, Broadcom 7.83달러, AMD 4.60달러, TSMC 98.26대만달러. Intel은 -2.41달러여서 표시하지 않는다.
 
 ---
 
@@ -199,7 +201,7 @@ draft: false
 <li><b>18A 원가 40% 하락, 두 제품 출하, 파운드리 외부 매출 4.11억 달러</b>: Clearwater Forest와 Panther Lake가 공식 출하됐고 파운드리 손실은 -$18.53억 달러로 줄었으며, 립부 탄은 향후 두 분기 안에 새 외부 파운드리·EMIB-T 고객을 발표하겠다고 예고했다.</li>
 <li><b>에스크로 주식 평가의 안개를 걷어내면, 8월 $95 증자 230억 달러로 540억 달러 현금 방파제 구축</b>: Q3 GAAP EPS($0.60)가 Non-GAAP($0.52)보다 높은 것은 주로 상무부 에스크로 주식 +10.05억 달러 평가이익 때문이며, 고점 증자로 +38.7억 달러 순현금으로 돌아섰다.</li>
 <li><b>Fab 28 가스 폭발과 PC 메모리 부족이 Q4 가이던스 압박</b>: 이스라엘 Fab 28의 2주 가동 중단으로 Q4와 Q1'27 매출이 각 3억 달러 줄고 Q4 매출총이익률은 200bps 압박받으며, PC 전분기 대비 20% 이상 감소까지 겹쳐 Q4 매출 가이던스는 $15–16B, 매출총이익률은 38%로 낮아졌다.</li>
-<li><b>2027년 '상반기 빠듯, 하반기 완화, 플러스 FCF 없음'으로 정리, 밸류에이션은 현실적 검증 구간으로 조정</b>: 2027H2 기판 생산능력 40% 확대로 서버 모멘텀이 풀리겠지만 18A/14A 투자 확대로 연간 플러스 FCF는 없다. 주가는 $58.27(EV/EBITDA 12.2x, P/B 2.69x)로 내려와 과열된 밸류에이션을 소화했다.</li>
+<li><b>2027년 '상반기 빠듯, 하반기 완화, 플러스 FCF 없음'으로 정리</b>: 2027H2 기판 생산능력 40% 확대로 서버 모멘텀이 풀리겠지만 18A/14A 투자 확대로 연간 플러스 FCF는 없다. 주가는 $58.27(EV/EBITDA 12.2x, P/B 2.69x)로 내려왔다.</li>
 </ul>
 </div>
 
@@ -209,5 +211,5 @@ draft: false
 
 <div class="disc">
 <b>면책 조항(Disclaimer)</b>: 본 보고서는 객관적인 재무 데이터 정리와 산업 전략 분석일 뿐이며, 어떠한 증권의 매수·매도·보유를 권유하지 않고 목표주가 전망도 제공하지 않습니다. 투자자는 스스로 판단하고 투자 위험을 부담해야 합니다.<br><br>
-<b>자료 출처(Sources)</b>: Intel Corporation 2026 Q3 재무 보고서(Form 8-K / Form 10-Q, 2026-09-26 기준), 2026-10-29 실적 발표 질의응답 요약(립부 탄 CEO, 데이비드 진스너 CFO 발언), Yahoo Finance, CompaniesMarketCap(데이터 2026-11-05 기준).
+<b>자료 출처(Sources)</b>: Intel Corporation 2026 Q3 재무 보고서(Form 8-K / Form 10-Q, 2026-09-26 기준), 2026-10-29 실적 발표 질의응답 요약(립부 탄 CEO, 데이비드 진스너 CFO 발언), Yahoo Finance(주가), NVIDIA·Broadcom·AMD·TSMC 최근 네 개 분기 실적 보도자료와 분기보고서(데이터 2026-11-04 기준).
 </div>
