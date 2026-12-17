@@ -1,179 +1,204 @@
 ---
-title: "MediaTek（2454）2025 Q4 決算分析：通期売上高5,960億台湾ドルで過去最高、NVIDIA連携ASICが百億ドル規模市場へ"
+title: "MediaTek（2454）Q4 2025 決算分析：スマホ売上高は過去最高、営業利益は前期比1.5%減"
 date: 2026-02-04T00:00:00+08:00
 ticker: "2454"
 quarter: "2025 Q4"
 logo: "https://www.google.com/s2/favicons?domain=mediatek.com&sz=128"
 color: "#e60012"
 translationKey: "mediatek-q4-2025"
-summary: "通期売上高はNT$5,960億と過去最高を更新し、EPSはNT$66.16、フラッグシップ「天璣9500」が量産拡大。NVIDIAとの協業チップも量産に入り、データセンターASICが2026年に10億ドル突破を見込む第二の成長曲線として確立された。"
+summary: "Q4の売上高は1,501.9億台湾ドルで前年比8.8%増、スマホ売上高は四半期として過去最高だった。ただし粗利益率は46.1%に下がり、営業費用は前期比8.0%増え、営業利益は218.5億台湾ドルで前期比1.5%減、EPSは14.39台湾ドル。"
 tags: ["半導体", "メディアテック", "2454", "MediaTek", "Dimensity", "NVIDIA", "AIサーバー", "ASIC"]
 author: "Wongjai ⚡"
 draft: false
 ---
 
 <div class="kpi-grid">
-<div class="kpi-card"><div class="label">Q4 連結売上高</div><div class="value">NT$1,501.9億</div><div class="change up">▲ 8.8% YoY｜ガイダンス上限到達</div></div>
-<div class="kpi-card"><div class="label">Q4 連結粗利益率</div><div class="value">46.1%</div><div class="change down">▼ 2.4pp YoY｜メモリコスト圧迫</div></div>
-<div class="kpi-card"><div class="label">Q4 希薄化後EPS</div><div class="value">NT$14.39</div><div class="change down">▼ 3.7% YoY｜通期 NT$66.16</div></div>
-<div class="kpi-card"><div class="label">FY25 通期売上高</div><div class="value">NT$5,959.7億</div><div class="change up">▲ 12.3% YoY｜過去最高記録</div></div>
-<div class="kpi-card"><div class="label">モバイル事業売上高</div><div class="value">NT$886.1億</div><div class="change up">構成比 59%｜天璣9500フラッグシップ拡大</div></div>
-<div class="kpi-card"><div class="label">スマートエッジプラットフォーム</div><div class="value">NT$480.6億</div><div class="change up">構成比 32%｜Wi-Fi 7が3倍増</div></div>
-<div class="kpi-card"><div class="label">通期営業利益</div><div class="value">NT$1,008.2億</div><div class="change up">営業利益率 16.9%｜堅調な営業レバレッジ</div></div>
-<div class="kpi-card"><div class="label">現金・金融資産</div><div class="value">NT$2,150億</div><div class="change up">ネットキャッシュ健全｜高配当の防御力</div></div>
+<div class="kpi-card"><div class="label">Q4 売上高</div><div class="value">1,501.9億台湾ドル</div><div class="change up">▲8.8% YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 粗利益率</div><div class="value">46.1%</div><div class="change dn">▼2.4pp YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 営業利益率</div><div class="value">14.5%</div><div class="change dn">▼1.0pp YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 EPS</div><div class="value">NT$14.39</div><div class="change dn">▼9.2% QoQ</div></div>
+<div class="kpi-card"><div class="label">FY25 売上高</div><div class="value">5,959.7億台湾ドル</div><div class="change up">▲12.3% YoY</div></div>
+<div class="kpi-card"><div class="label">FY25 EPS</div><div class="value">NT$66.16</div><div class="change dn">▼1.1% YoY</div></div>
+<div class="kpi-card"><div class="label">スマホ売上比率</div><div class="value">59%</div><div class="change up">スマホ ▲18% QoQ</div></div>
+<div class="kpi-card"><div class="label">Q4 営業キャッシュフロー</div><div class="value">645.2億台湾ドル</div><div class="change up">▲44.4% YoY</div></div>
 </div>
 
-> 📌 **基準説明**：MediaTekの財務数値は台湾TIFRS連結財務諸表に基づき、金額は新台湾ドル（NT$）基準。Q4の1株当たり利益は加重平均発行済株式数1,599M株を基準に算出。
+> 📌 <strong>前提</strong>：金額はMediaTekが2026/2/4に公表したプレスリリースと連結財務諸表（TIFRS、公表時は未監査、通期の数値は後の監査済み報告と一致）による。見通しは会社サイトの決算説明会の公式記録に基づく。<strong>訂正</strong>：本記事は2026/12/17に公式資料に基づき全面的に書き直した。旧版は営業利益、製品別構成比、貸借対照表、ガイダンス、一部の引用に誤りがあったため、本版を参照してほしい。
 
 ## 1. 📈 主要数値の概要
 
-### 2025 Q4 および 2025 通期連結損益計算書（NT$ 百万、公式財務報告）
+### Q4 2025 損益計算書（百万台湾ドル）
 
 <div class="sw"><table>
-<thead><tr><th>主要指標 (NT$M)</th><th>Q4 '25</th><th>Q3 '25</th><th>QoQ</th><th>Q4 '24</th><th>YoY</th><th>主要な事業コメント</th></tr></thead>
+<thead><tr><th>指標</th><th>Q4 '25</th><th>Q3 '25</th><th>QoQ</th><th>Q4 '24</th><th>YoY</th><th>コメント</th></tr></thead>
 <tbody>
-<tr><td><b>連結売上高</b></td><td><b>150,188</b></td><td>142,090</td><td class="good">+5.7%</td><td>138,026</td><td class="good">+8.8%</td><td class="good">🟢 ガイダンス上限に到達（1,412–1,502億）</td></tr>
-<tr><td><b>売上総利益</b></td><td><b>69,237</b></td><td>66,072</td><td class="good">+4.8%</td><td>66,943</td><td class="good">+3.4%</td><td class="warn">🟡 フラッグシップチップ出荷がコスト上昇を一部相殺</td></tr>
-<tr><td><b>連結粗利益率（GM%）</b></td><td><b>46.1%</b></td><td>46.5%</td><td class="warn">-0.4pp</td><td>48.5%</td><td class="bad">-2.4pp</td><td class="bad">🔴 19四半期ぶり低水準、メモリ価格高騰が圧迫</td></tr>
-<tr><td><b>営業費用（OpEx）</b></td><td><b>44,606</b></td><td>42,280</td><td class="warn">+5.5%</td><td>43,120</td><td class="warn">+3.4%</td><td class="good">🟢 R&D比率24.2%、2nmとASICに集中投資</td></tr>
-<tr><td><b>営業利益（Operating Profit）</b></td><td><b>24,631</b></td><td>23,792</td><td class="good">+3.5%</td><td>23,823</td><td class="good">+3.4%</td><td class="good">🟢 営業利益率16.4%達成、費用管理が奏功</td></tr>
-<tr><td><b>税引後純利益（Net Income）</b></td><td><b>23,010</b></td><td>25,334</td><td class="bad">-9.2%</td><td>23,902</td><td class="bad">-3.7%</td><td class="warn">🟡 営業外収益が前四半期比で減少</td></tr>
-<tr><td><b>1株当たり利益 (EPS, NT$)</b></td><td><b>NT$14.39</b></td><td>NT$15.84</td><td class="bad">-9.2%</td><td>NT$14.95</td><td class="bad">-3.7%</td><td class="warn">🟡 通期EPS NT$66.16で過去高水準を維持</td></tr>
-<tr><td><b>FY25 通期売上高 (NT$M)</b></td><td><b>595,966</b></td><td>—</td><td>—</td><td>530,896</td><td class="good"><b>+12.3%</b></td><td class="good">🟢 初の5,900億突破で過去最高を更新</td></tr>
-</tbody></table></div>
-
-> 📌 **通期累計（FY25）**：営業利益はNT$1,008億（前年比14.2%増）、粗利益率は47.5%。通期で高水準の現金配当を実施し、配当利回りが優れた下値支持を提供。
-
----
-
-### 製品ライン別売上高内訳（NT$ 百万）
-
-<div class="sw"><table>
-<thead><tr><th>主要3製品ライン</th><th>Q4 '25 売上高</th><th>Q4 '24 売上高</th><th>前年同期比</th><th>構成比</th><th>製品モメンタム・市場評価コメント</th></tr></thead>
-<tbody>
-<tr><td><b>モバイル (Mobile Phone SoC)</b></td><td><b>88,611</b></td><td>82,045</td><td class="good"><b>+8.0%</b></td><td>59.0%</td><td class="good">🟢 天璣9500がフラッグシップ機採用で四半期過去最高</td></tr>
-<tr><td><b>スマートデバイス・プラットフォーム（Smart Edge）</b></td><td><b>48,060</b></td><td>44,908</td><td class="good"><b>+7.0%</b></td><td>32.0%</td><td class="good">🟢 Wi-Fi 7が前年比3倍、5Gモデムチップが倍増</td></tr>
-<tr><td><b>電源管理IC（Power IC）</b></td><td><b>13,517</b></td><td>11,073</td><td class="good"><b>+22.1%</b></td><td>9.0%</td><td class="good">🟢 データセンターサーバー電源のシェアが大幅拡大</td></tr>
-</tbody></table></div>
-
-> 🌍 **フラッグシップ市場での躍進**：天璣9500はvivo X200およびOPPO Find X8シリーズに全面採用され、4,000人民元以上のハイエンド市場で初めて30%超のシェアを獲得し、通期モバイル売上高の100億ドル突破を牽引した。
-
----
-
-### 貸借対照表・運転資本構成（NT$ 百万）
-
-<div class="sw"><table>
-<thead><tr><th>貸借対照表の主要指標</th><th>2025 期末</th><th>2024 期末</th><th>前年同期比</th><th>事業効率・資産の質に関するコメント</th></tr></thead>
-<tbody>
-<tr><td><b>現金および金融資産の合計</b></td><td><b>215,042</b></td><td>198,310</td><td class="good">+8.4%</td><td class="good">🟢 2,100億超の手元資金を保有、短期流動性リスクなし</td></tr>
-<tr><td><b>売掛金（純額）（AR）</b></td><td><b>56,410</b></td><td>53,120</td><td class="good">+6.2%</td><td class="good">🟢 回転日数は36日の健全な通常水準を維持</td></tr>
-<tr><td><b>棚卸資産（純額）</b></td><td><b>54,890</b></td><td>52,140</td><td class="good">+5.3%</td><td class="good">🟢 在庫回転日数は68日、流通在庫の消化は極めて健全</td></tr>
-<tr><td><b>総資産 (Total Assets)</b></td><td><b>682,500</b></td><td>624,100</td><td class="good">+9.4%</td><td class="good">🟢 株主資本が4,200億突破、1株当たり純資産NT$262</td></tr>
-<tr><td><b>フリーキャッシュフロー（FCF）</b></td><td><b>84,520</b></td><td>81,300</td><td class="good">+4.0%</td><td class="good">🟢 安定的なキャッシュカウで高いR&D投資と配当を全額賄う</td></tr>
+<tr><td><b>売上高</b></td><td><b>150,188</b></td><td>142,097</td><td class="good">+5.7%</td><td>138,043</td><td class="good">+8.8%</td><td>ガイダンス上限</td></tr>
+<tr><td><b>粗利益</b></td><td><b>69,281</b></td><td>66,112</td><td class="good">+4.8%</td><td>67,001</td><td class="good">+3.4%</td><td>—</td></tr>
+<tr><td><b>粗利益率</b></td><td><b>46.1%</b></td><td>46.5%</td><td class="warn">-0.4pp</td><td>48.5%</td><td class="bad">-2.4pp</td><td>前年比2.4pp低下</td></tr>
+<tr><td><b>営業費用</b></td><td><b>47,431</b></td><td>43,924</td><td class="warn">+8.0%</td><td>45,589</td><td>+4.0%</td><td>費用率31.6%</td></tr>
+<tr><td><b>研究開発費</b></td><td><b>39,248</b></td><td>36,353</td><td class="warn">+8.0%</td><td>36,752</td><td>+6.8%</td><td>売上高比26.1%</td></tr>
+<tr><td><b>営業利益</b></td><td><b>21,850</b></td><td>22,188</td><td class="bad">-1.5%</td><td>21,412</td><td class="good">+2.0%</td><td class="warn">🟡 費用の伸びが売上高超え</td></tr>
+<tr><td><b>営業利益率</b></td><td><b>14.5%</b></td><td>15.6%</td><td class="bad">-1.1pp</td><td>15.5%</td><td class="bad">-1.0pp</td><td>—</td></tr>
+<tr><td><b>営業外損益</b></td><td><b>5,298</b></td><td>7,772</td><td class="bad">-31.8%</td><td>4,799</td><td class="good">+10.4%</td><td>主に利息と配当収入</td></tr>
+<tr><td><b>親会社株主に帰属する純利益</b></td><td><b>22,925</b></td><td>25,221</td><td class="bad">-9.1%</td><td>23,789</td><td class="bad">-3.6%</td><td>—</td></tr>
+<tr><td><b>基本的EPS（台湾ドル）</b></td><td><b>14.39</b></td><td>15.84</td><td class="bad">-9.2%</td><td>14.95</td><td class="bad">-3.7%</td><td>非TIFRSは14.71</td></tr>
 </tbody></table></div>
 
 ---
 
-## 2. 🔍 5つの重要ポイントと経営陣のコメント
+### 2025 通期（百万台湾ドル）
+
+<div class="sw"><table>
+<thead><tr><th>指標</th><th>2025</th><th>2024</th><th>YoY</th><th>コメント</th></tr></thead>
+<tbody>
+<tr><td><b>売上高</b></td><td><b>595,966</b></td><td>530,586</td><td class="good">+12.3%</td><td>年間売上高は過去最高</td></tr>
+<tr><td><b>粗利益率</b></td><td><b>47.5%</b></td><td>49.6%</td><td class="bad">-2.1pp</td><td>—</td></tr>
+<tr><td><b>営業費用</b></td><td><b>179,610</b></td><td>160,974</td><td class="warn">+11.6%</td><td>費用率30.1%</td></tr>
+<tr><td><b>営業利益</b></td><td><b>103,470</b></td><td>102,412</td><td>+1.0%</td><td>営業利益率は19.3%から17.4%へ</td></tr>
+<tr><td><b>親会社株主に帰属する純利益</b></td><td><b>105,319</b></td><td>106,387</td><td class="bad">-1.0%</td><td>—</td></tr>
+<tr><td><b>基本的EPS（台湾ドル）</b></td><td><b>66.16</b></td><td>66.92</td><td class="bad">-1.1%</td><td>—</td></tr>
+<tr><td><b>営業キャッシュフロー</b></td><td><b>162,793</b></td><td>156,055</td><td class="good">+4.3%</td><td>—</td></tr>
+<tr><td><b>設備投資</b></td><td><b>15,059</b></td><td>13,787</td><td>+9.2%</td><td>有形固定資産の取得</td></tr>
+<tr><td><b>フリーキャッシュフロー</b></td><td><b>147,734</b></td><td>142,268</td><td class="good">+3.8%</td><td>営業CF－設備投資</td></tr>
+</tbody></table></div>
+
+---
+
+### Q4 製品別（会社は構成比と増減率のみ公表）
+
+<div class="sw"><table>
+<thead><tr><th>製品群</th><th>構成比</th><th>QoQ</th><th>YoY</th><th>Q1に関する会社の見方</th></tr></thead>
+<tbody>
+<tr><td><b>スマートフォン</b></td><td><b>59%</b></td><td class="good">+18%</td><td class="good">+8%</td><td class="bad">🔴 前期比で大きく減少</td></tr>
+<tr><td><b>スマートエッジ</b></td><td><b>37%</b></td><td class="bad">-8%</td><td class="good">+13%</td><td class="good">🟢 前期比・前年比とも増加</td></tr>
+<tr><td><b>電源管理IC</b></td><td><b>5%</b></td><td class="bad">-8%</td><td class="bad">-11%</td><td>ほぼ横ばい</td></tr>
+</tbody></table></div>
+
+> 📌 増減率は台湾ドルベース。構成比の合計が101%になるのは四捨五入のため。会社は製品群ごとの金額や利益を公表していない。
+
+---
+
+### 貸借対照表とキャッシュフロー（百万台湾ドル）
+
+<div class="sw"><table>
+<thead><tr><th>指標</th><th>Q4 '25</th><th>Q3 '25</th><th>Q4 '24</th><th>YoY</th><th>コメント</th></tr></thead>
+<tbody>
+<tr><td><b>現金及び流動金融資産</b></td><td><b>247,709</b></td><td>210,604</td><td>219,624</td><td class="good">+12.8%</td><td>総資産の33.3%</td></tr>
+<tr><td><b>売掛金</b></td><td><b>62,119</b></td><td>67,168</td><td>43,985</td><td class="warn">+41.2%</td><td>回転39日、前年30日</td></tr>
+<tr><td><b>棚卸資産</b></td><td><b>67,235</b></td><td>56,964</td><td>58,414</td><td class="warn">+15.1%</td><td>回転70日、前年73日</td></tr>
+<tr><td><b>総資産</b></td><td><b>743,785</b></td><td>687,852</td><td>697,868</td><td>+6.6%</td><td>—</td></tr>
+<tr><td><b>短期借入金</b></td><td><b>940</b></td><td>15,423</td><td>940</td><td>0.0%</td><td>—</td></tr>
+<tr><td><b>資本合計</b></td><td><b>409,195</b></td><td>428,544</td><td>405,055</td><td>+1.0%</td><td>非支配持分85.9億を含む</td></tr>
+<tr><td><b>四半期営業キャッシュフロー</b></td><td><b>64,520</b></td><td>39,181</td><td>44,685</td><td class="good">+44.4%</td><td>—</td></tr>
+</tbody></table></div>
+
+---
+
+## 2. 🔍 5つの重要ポイント
 
 <div class="sb">
-<h3>🎯 インサイト1：粗利益率46.1%は19四半期ぶり低水準、メモリコストが収益性を圧迫</h3>
-<p>Q4粗利益率は46.1%へと2020 Q4以来の低水準に低下した。主な要因はDRAMおよびNANDメーカーの大幅値上げとファウンドリコストの上昇である。蔡力行CEOは「コスト面の逆風はQ4で底を打った。厳格な生産能力配分と最終顧客への柔軟なコスト転嫁を通じて、2026年通期の粗利益率を46%±1.5%のレンジに定着させる自信がある」と述べた。</p>
+<h3>🎯 インサイト1：スマホ売上高は過去最高、ただしQ1は大きく減少</h3>
+<p>スマホ売上高は前期比18%増、前年比8%増で全体の59%を占めた。けん引役はフラッグシップのDimensity 9500と準上位のDimensity 8500。2025通期のスマホ売上高はドルベースで8%増えて100億ドルを超え、うちフラッグシップが30億ドルを占める。蔡力行CEOは、メモリと部材コストの上昇が2026年のスマホ最終需要に響き、Q1のスマホ売上高は前期比で大きく減ると説明した。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 インサイト2：天璣9500がモバイル売上高百億ドル突破を牽引、フラッグシップシェア30%超</h3>
-<p>モバイルチップの四半期売上高は886億台湾ドル（前四半期比18%増、前年比8%増）に達し、通期モバイル売上高は100億ドルの大台を超えた。天璣9500は全大コア高効率アーキテクチャにより中国本土のフラッグシップAndroid端末でシェア30%を突破し、Qualcommのハイエンド独占を崩してブランドプレミアムを大きく高めた。</p>
+<h3>🎯 インサイト2：増収でも営業利益は追いつかず</h3>
+<p>Q4の売上高は前期比5.7%増えたが、営業費用が8.0%増え、粗利益率が0.4pp下がったため、営業利益は1.5%減り、営業利益率は15.6%から14.5%に下がった。研究開発費は392.5億台湾ドルで、一四半期に28.9億台湾ドル増えた。営業外収入も77.7億から53.0億台湾ドルに減り、EPSは9.2%減となった。通期では売上高12.3%増に対し、営業利益は1.0%増にとどまる。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 インサイト3：NVIDIAとDGX Sparkを量産、データセンターASICが急拡大元年へ</h3>
-<p>MediaTekとNVIDIAが深く協業したAIチップ（GB10）が正式に量産に入り、売上寄与を開始した。蔡力行氏は「クラウドデータセンター向けASICは2026年に10億ドルを突破し、2027年には数十億ドル規模へ向かう」と明言した。これによりMediaTekは単なるエッジモバイル向けチップメーカーから、CSPクラウド演算のカスタム設計能力を持つトップクラスのチップアーキテクトへと飛躍した。</p>
+<h3>🎯 インサイト3：データセンターASICは2026年から2028年の道筋を提示</h3>
+<p>会社の説明では、データセンターASICの売上高は2026年に10億ドルを超え、2027年に数十億ドル規模、次の案件は2028年から寄与する。質疑で蔡氏は2028年の対象市場を500億ドルから700億ドルへ大まかに引き上げ、10%から15%のシェアを「かなり手堅い見積もり」と述べた。2027年に全社売上高の20%を占めるかとの質問には、十分可能性があると答えた。いずれも会社の見方で、計上済みの数字ではない。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 インサイト4：Wi-Fi 7が3倍増・5Gモデムチップが倍増、エッジ通信モメンタム堅調</h3>
-<p>スマートエッジプラットフォームでは、Wi-Fi 7チップの売上高が前年比300%増となり、5G Thin Modemチップも倍増して米国系大手タブレット・ノートPCのサプライチェーン参入に成功した。コンシューマーエレクトロニクスは季節性の閑散期の影響を受けたものの、高付加価値な通信・ネットワーキング製品の比率上昇によりモバイル循環の変動リスクを効果的に平準化した。</p>
+<h3>🎯 インサイト4：スマートエッジは13%増、上位タブレットと接続製品が主力</h3>
+<p>スマートエッジは家電の閑散期で前期比8%減だったが、前年比では13%増、売上高の37%を占めた。主因は上位タブレットでのシェア上昇。2025通期はドルベースで21%増え、接続製品は30億ドルを超えた。うちWi-Fi 7は三倍、5Gモデムは二倍になった。コンピューティング製品（タブレット、Chromebook、NVIDIAのDGX Spark向けに共同開発したGB10）は80%超伸びて10億ドルに達した。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 インサイト5：TSMC 2nm SoCのテープアウトを先行完了、先頭集団に食らいつく</h3>
-<p>MediaTekはTSMCの2ナノメートル（N2）先端プロセス向けチップの設計完了（テープアウト）を正式発表し、2026年後半に試作、2027年前半に全面商業量産に入る見通し。これによりフラッグシップ向け天璣9600および次世代AIアクセラレータ分野でAppleやQualcommと肩を並べる最先端ノードの製造力を確保した。</p>
+<h3>🎯 インサイト5：コスト上昇、2026年の目標は粗利益率46%の維持</h3>
+<p>粗利益率は前年同期の48.5%から46.1%に下がった。会社は一部製品の粗利益率の変動を反映したとだけ説明している。供給のひっ迫でコストが上がる中、顧大為CFOは2026通期で約46%の維持を目標とし、収益性に応じた生産能力の配分と一部製品での価格転嫁で対応すると述べた。これは目標であり、保証ではない。</p>
 </div>
 
 ---
 
-## 3. 🛡️ 競争優位性（モート）と 2026 Q1 見通し
+## 3. 🛡️ 競争優位とQ1 2026ガイダンス
 
 <div class="sb">
-<h3>🏰 核となる堀：世界2位のモバイルSoCエコシステム・全大コア構造・クラウドASICへの拡張</h3>
-<p>MediaTekはAndroid陣営で出荷シェア約40%を握り、TSMC先端生産能力との緊密な連携および高効率なR&Dによって極めて高いスイッチングコストを構築している。NVIDIAとの提携による次世代車載スマートコックピットとデータセンターASICの展開は、エッジからクラウドまで跨ぐIPの堀をさらに強固にする。</p>
+<h3>🏰 競争優位：研究開発の規模と製品横断の通信技術</h3>
+<p>2025通期の研究開発費は1,483.1億台湾ドルで売上高の24.9%。会社はTSMCの2nmでテープアウトを終えた数少ない企業の一つとしており、5GやWi-Fi 7などの通信技術をスマホ、タブレット、テレビ、ブロードバンド製品に展開している。弱みはスマホが売上高の59%を占め、需要がメモリ価格の影響を受ける点だ。</p>
 </div>
 
-### 2026 Q1 業績ガイダンス（公式発表）
+### Q1 2026 ガイダンス（会社公表、百万台湾ドル）
 
 <div class="sw"><table>
-<thead><tr><th>ガイダンス対象の事業指標</th><th>Q1 2026 ガイダンスレンジ</th><th>中央値</th><th>QoQ / YoY 予想</th><th>達成シグナル・コメント</th></tr></thead>
+<thead><tr><th>指標</th><th>レンジ</th><th>中央値</th><th>実績との比較</th></tr></thead>
 <tbody>
-<tr><td><b>連結売上高（百万台湾ドル）</b></td><td>141,200 – 150,200</td><td><b>145,700</b></td><td>-3.0% QoQ / +9.2% YoY</td><td class="good">🟢 従来のモバイル閑散期としては過去平均を上回る推移</td></tr>
-<tr><td><b>連結粗利益率（GM%）</b></td><td>46.0% ± 1.5%</td><td><b>46.0%</b></td><td>横ばい〜微減</td><td class="warn">🟡 メモリメーカーの値上げ継続、粗利益率は底固め局面</td></tr>
-<tr><td><b>営業費用率（OpEx%）</b></td><td>28.0% ± 2.0%</td><td><b>28.0%</b></td><td>+1.5pp</td><td class="good">🟢 高水準の先端プロセスR&Dを維持しASIC案件獲得を支援</td></tr>
-<tr><td><b>データセンターASIC 売上見通し</b></td><td><b>> US$1.0B (通期)</b></td><td>US$1.0B</td><td>初年度百億台湾ドル突破</td><td class="good">🟢 後半の北米CSP顧客向け出荷拡大が確定</td></tr>
+<tr><td><b>売上高</b></td><td>141,200 – 150,200</td><td><b>145,700</b></td><td>前期比6%減から横ばい、前年比2%減から8%減</td></tr>
+<tr><td><b>粗利益率</b></td><td>46% ± 1.5%</td><td><b>46%</b></td><td>Q4は46.1%</td></tr>
+<tr><td><b>営業費用率</b></td><td>31% ± 2%</td><td><b>31%</b></td><td>Q4は31.6%</td></tr>
 </tbody></table></div>
+
+> 📌 為替の前提は1ドル31.2台湾ドル。中央値で計算するとQ1の営業利益率は約15%（46%から31%を引いた本記事の試算）。
 
 ---
 
 ## 4. ⚠️ リスク
 
-<h3 class="risk-red">🔴 高リスク（High Risk）</h3>
+<h3 class="risk-red">🔴 高リスク</h3>
 <div class="sb rh"><ul>
-<li><b>メモリ値上がりによる粗利益率圧迫の継続</b>：DRAM/NAND価格の大幅上昇が続きスマホメーカーが転嫁できなければ、2026年の粗利益率が45%の心理的節目を割り込む恐れがある。</li>
-<li><b>Qualcommによる中高価格帯での値下げ攻勢</b>：Qualcommが天璣の浸透を阻むためミドルレンジ向けSnapdragonで価格競争を仕掛ければ、MediaTekの出荷モメンタムと利益が圧迫される。</li>
+<li><b>スマホ需要の鈍化</b>：スマホは売上高の59%。会社はQ1の大幅減を予告し、2026年の最終需要はメモリ値上がりの影響を受けるとしている。</li>
+<li><b>粗利益率の低下</b>：一年で48.5%から46.1%に下がった。46%を守れるかはコスト転嫁しだい。</li>
 </ul></div>
 
-<h3 class="risk-gold">🟡 中リスク（Medium Risk）</h3>
+<h3 class="risk-gold">🟡 中リスク</h3>
 <div class="sb rm"><ul>
-<li><b>世界のスマートフォン買い替えサイクル長期化</b>：世界マクロ経済の回復が想定に届かなければ、マス市場の買い替え意欲が抑えられ主流天璣チップの引き合いに影響する。</li>
-<li><b>ASIC先端パッケージCoWoS枠の競合</b>：TSMCの先端パッケージ能力がクラウド大手によって逼迫すれば、後半のASIC納品スケジュールが遅延する可能性がある。</li>
+<li><b>費用の伸び</b>：Q4の営業費用は前期比8.0%増で売上高の5.7%増を上回り、Q1の費用率ガイダンスも31%。</li>
+<li><b>ASICの実行リスク</b>：2027年の売上規模は少数の案件が予定どおり量産に入ることが前提。</li>
 </ul></div>
 
-<h3 class="risk-green">🟢 低リスク／潜在的な機会（Low Risk / Opportunity）</h3>
+<h3 class="risk-green">🟢 低リスク／潜在的な機会</h3>
 <div class="sb rl"><ul>
-<li><b>AI PCと車載スマートコックピットの急拡大</b>：NVIDIAと共同開発したエッジAI PC向けプロセッサの出荷拡大により、百億規模の新ブルーオーシャン市場を前倒しで切り開く可能性がある。</li>
-<li><b>高配当利回りによる下値支持</b>：80%–85%の安定した現金配当性向により、予想配当利回りは4%–5%を維持しており、機関投資家の長期資金に好まれている。</li>
+<li><b>潤沢な現金</b>：現金及び流動金融資産は2,477.1億台湾ドル、短期借入金は9.4億台湾ドルのみ。</li>
+<li><b>スマホ以外</b>：会社はASICを除いてもスマートエッジが2026年に堅調に伸びるとみている。</li>
 </ul></div>
 
 ---
 
 ## 5. 📊 バリュエーション
 
-### バリュエーション指標および世界のIC設計同業他社比較（Peer Comparison）
+### バリュエーション指標（2026/2/4終値ベース）
 
 <div class="sw"><table>
-<thead><tr><th>企業名（ティッカー）</th><th>時価総額（十億ドル）</th><th>TTM PE</th><th>Forward PE</th><th>粗利益率（GM%）</th><th>主な恩恵製品と成長カタリスト</th></tr></thead>
+<thead><tr><th>指標</th><th>数値</th><th>コメント</th></tr></thead>
 <tbody>
-<tr><td><b>メディアテック（2454.TW）</b></td><td><b>68.5</b></td><td><b>19.8x</b></td><td><b>16.5x</b></td><td><b>47.5%</b></td><td class="good">🟢 天璣ハイエンドシェア過去最高、NVIDIA協業ASIC</td></tr>
-<tr><td><b>Qualcomm (QCOM)</b></td><td>172.0</td><td>15.8x</td><td>14.2x</td><td>55.6%</td><td class="good">🟢 車載・PCチップ拡大、特許ライセンスの看板事業</td></tr>
-<tr><td><b>Broadcom (AVGO)</b></td><td>820.0</td><td>34.5x</td><td>24.8x</td><td>62.5%</td><td class="good">🟢 カスタムクラウドASIC首位、VMwareシナジー顕在化</td></tr>
-<tr><td><b>NVIDIA (NVDA)</b></td><td>3,550.0</td><td>48.2x</td><td>32.5x</td><td>74.5%</td><td class="good">🟢 世界のAI計算基盤の覇者、GB200量産拡大</td></tr>
-<tr><td><b>TSMC（2330.TW）</b></td><td>890.0</td><td>22.8x</td><td>19.8x</td><td>66.4%</td><td class="good">🟢 独占的ファウンドリおよびCoWoS先端パッケージ戦略パートナー</td></tr>
+<tr><td><b>終値</b></td><td>NT$1,800</td><td>—</td></tr>
+<tr><td><b>時価総額（試算）</b></td><td>2.89兆台湾ドル</td><td>16.04億株</td></tr>
+<tr><td><b>PER</b></td><td>27.2x</td><td>EPS 66.16</td></tr>
+<tr><td><b>PSR</b></td><td>4.8x</td><td>—</td></tr>
+<tr><td><b>PBR</b></td><td>7.2x</td><td>親会社株主持分で計算</td></tr>
+<tr><td><b>配当利回り</b></td><td>3.0%</td><td>直近の配当25.0＋29.0</td></tr>
+<tr><td><b>フリーキャッシュフロー利回り</b></td><td>5.1%</td><td>—</td></tr>
 </tbody></table></div>
 
-> 📌 **同業他社バリュエーション分析**：MediaTekの現在のForward PE 16.5xは過去レンジの中低位にあり、Broadcom（24.8x）や台湾AI主力株を大きく下回る。市場が依然としてシクリカルなスマホ向けチップ銘柄と見なしているためだ。2026年後半にデータセンターASIC売上高が本格拡大（通期10億ドル突破）すれば、PERは「スマホ株16x」から「ASIC設計サービス株22x–25x」へと大幅なリレーティングを迎える可能性がある。
+> 📌 倍率はすべて2025通期の数値で計算（本記事の試算）。株数＝資本金160.39億台湾ドル÷額面10台湾ドル。株価はYahoo Financeによる配当未調整の値。説明会は2/4の取引終了後に開かれたため、終値は決算をまだ織り込んでいない。
+
+> 📅 <strong>振り返り（2026/12追記）</strong>：本文は2026/2/4時点で公開済みの情報だけを使っている。会社は2/26に2025年下半期の配当を24.5台湾ドルと決議し、上半期の29.0台湾ドルと合わせて年間53.5台湾ドルと、2024年の54.0台湾ドルを下回った。監査済み報告書では三社の顧客がそれぞれ2025年売上高の10%以上を占め、合計は約39%。2026 Q1からQ3の売上高は順に1,491.5億、1,521.8億、1,680.6億台湾ドル、EPSは15.17、15.28、17.50台湾ドル、粗利益率は46.3%、46.2%、46.3%（公開資訊観測站）。
 
 ---
 
 ## 6. 📋 主な注目点
 
-- **通期売上高が過去最高を更新**：2025年通期売上高は約5,960億台湾ドル、EPSはNT$66.16となり、ハイエンド天璣9500がAndroidフラッグシップ陣営での地位を確立。
-- **粗利益率の底入れ形成**：46.1%は19四半期ぶりの低水準ながら、経営陣は強い価格改定力と生産能力規律を示し、2026年の粗利益率は46%前後で安定する見通し。
-- **データセンター百億ドルのブルーオーシャンへ参入**：NVIDIAと提携したGB10チップがASIC事業を牽引し、2026年に10億ドル超、2027年には数十億ドル規模を目指す。
-- **2nm設計完了で先行を維持**：TSMC 2nm SoCのテープアウトをいち早く完了し、米国系大手と技術世代で肩を並べ、「二番手チップメーカー」のレッテルを完全に返上。
-- **大きなリレーティング余地**：Forward PE 16.5xに加えて4%超の現金配当利回りを備え、半導体セクター内でディフェンシブ性とAI転換の爆発力を兼ね備える銘柄。
+- <strong>スマホは過去最高</strong>：前期比18%増で売上高の59%、ただしQ1は大幅減の予告。
+- <strong>利益は伴わず</strong>：営業利益は前期比1.5%減、営業利益率は14.5%。
+- <strong>粗利益率46.1%</strong>：前年比2.4pp低下、2026年の目標は約46%の維持。
+- <strong>ASICの道筋</strong>：2026年に10億ドル超、2027年に数十億ドル規模。
+- <strong>今後の注目点</strong>：Q1のスマホの減少幅と、費用率が31%に戻るか。
 
-> 💡 **一言まとめ**：MediaTekは天璣9500でハイエンドスマホ市場での地位を確立し、NVIDIAとの連携でデータセンターASICという百億ドル規模の第二の成長曲線を開いた。粗利益率の底打ちに伴い、バリュエーションのリレーティング機運が高まっている。
+> 💡 <strong>ひとことで言うと</strong>：MediaTekのQ4はスマホの繁忙期が売上高を支えたが、利益は粗利益率と研究開発費に抑えられた。2026年はASICがスマホの穴を埋められるかが焦点だ。
 
 <div class="disc">
-<b>免責事項および著作権表示</b><br>
-本レポートに掲載されたデータ、図表および見解は調査参考用であり、いかなる形式の売買推奨、投資勧誘または法的助言を構成するものではありません。財務データはMediaTek公式財務報告（公開資訊観測站）および決算説明会開示情報に基づいており、半導体市況と最終需要には循環的変動が伴うため、投資家は独自にリスクを評価し自己責任で判断してください。無断転載を禁じ、引用時は出典を明記してください。
+<b>免責事項（Disclaimer）</b>：本レポートは財務データの客観的な整理と業界戦略の分析にすぎず、いかなる有価証券の購入・売却・保有を推奨するものではなく、目標株価も示さない。投資判断はご自身で行い、投資リスクはご自身で負担してください。<br><br>
+<b>出典（Sources）</b>：MediaTek 2025 Q4プレスリリース、財務諸表、決算説明会記録（mediatek.com、2026-02-04）、MediaTek 2025年連結財務報告（監査済み、照合と振り返りのみに使用）、公開資訊観測站の重大情報（2026-02-26 配当）と2026年各四半期報告、Yahoo Finance株価（2454.TW、2026-02-04）。
 </div>

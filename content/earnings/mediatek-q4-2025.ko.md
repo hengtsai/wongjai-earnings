@@ -1,179 +1,204 @@
 ---
-title: "미디어텍(2454) Q4 2025 실적 분석: 연간 매출 5,960억 대만달러로 사상 최고, NVIDIA 협력 ASIC으로 백억 달러 시장 진입"
+title: "미디어텍(2454) Q4 2025 실적 분석: 모바일 매출 사상 최고, 영업이익은 전분기 대비 1.5% 감소"
 date: 2026-02-04T00:00:00+08:00
 ticker: "2454"
 quarter: "2025 Q4"
 logo: "https://www.google.com/s2/favicons?domain=mediatek.com&sz=128"
 color: "#e60012"
 translationKey: "mediatek-q4-2025"
-summary: "연간 매출이 NT$5,960억으로 사상 최고치를 경신하고 EPS는 NT$66.16을 기록했으며 플래그십 디멘시티 9500 출하가 확대됐다. NVIDIA와 협력한 칩이 양산에 돌입해 데이터센터 ASIC이 2026년 10억 달러를 돌파하는 제2 성장 곡선으로 자리 잡았다."
+summary: "Q4 매출은 1,501.9억 대만달러로 전년 대비 8.8% 늘었고 모바일 매출은 분기 기준 사상 최고였다. 다만 매출총이익률이 46.1%로 내려가고 영업비용이 전분기 대비 8.0% 늘어 영업이익은 218.5억 대만달러, 전분기 대비 1.5% 줄었다. EPS는 14.39대만달러다."
 tags: ["반도체", "미디어텍", "2454", "MediaTek", "디멘시티", "NVIDIA", "AI 서버", "ASIC"]
 author: "Wongjai ⚡"
 draft: false
 ---
 
 <div class="kpi-grid">
-<div class="kpi-card"><div class="label">Q4 연결 매출</div><div class="value">NT$1,501.9억</div><div class="change up">▲ 8.8% YoY｜가이던스 상단 도달</div></div>
-<div class="kpi-card"><div class="label">Q4 연결 매출총이익률</div><div class="value">46.1%</div><div class="change down">▼ 2.4pp YoY｜메모리 원가 압박</div></div>
-<div class="kpi-card"><div class="label">Q4 희석 EPS</div><div class="value">NT$14.39</div><div class="change down">▼ 3.7% YoY｜연간 NT$66.16</div></div>
-<div class="kpi-card"><div class="label">FY25 연간 매출</div><div class="value">NT$5,959.7억</div><div class="change up">▲ 12.3% YoY｜사상 최고 기록</div></div>
-<div class="kpi-card"><div class="label">모바일 사업 매출</div><div class="value">NT$886.1억</div><div class="change up">비중 59%｜디멘시티 9500 플래그십 확대</div></div>
-<div class="kpi-card"><div class="label">스마트 엣지 플랫폼</div><div class="value">NT$480.6억</div><div class="change up">비중 32%｜Wi-Fi 7 세 배 급증</div></div>
-<div class="kpi-card"><div class="label">연간 영업이익</div><div class="value">NT$1,008.2억</div><div class="change up">영업이익률 16.9%｜견조한 영업 레버리지</div></div>
-<div class="kpi-card"><div class="label">현금 및 금융자산</div><div class="value">NT$2,150억</div><div class="change up">순현금 건전｜고배당 방어력</div></div>
+<div class="kpi-card"><div class="label">Q4 매출</div><div class="value">1,501.9억 대만달러</div><div class="change up">▲8.8% YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 매출총이익률</div><div class="value">46.1%</div><div class="change dn">▼2.4pp YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 영업이익률</div><div class="value">14.5%</div><div class="change dn">▼1.0pp YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 EPS</div><div class="value">NT$14.39</div><div class="change dn">▼9.2% QoQ</div></div>
+<div class="kpi-card"><div class="label">FY25 매출</div><div class="value">5,959.7억 대만달러</div><div class="change up">▲12.3% YoY</div></div>
+<div class="kpi-card"><div class="label">FY25 EPS</div><div class="value">NT$66.16</div><div class="change dn">▼1.1% YoY</div></div>
+<div class="kpi-card"><div class="label">모바일 매출 비중</div><div class="value">59%</div><div class="change up">모바일 ▲18% QoQ</div></div>
+<div class="kpi-card"><div class="label">Q4 영업현금흐름</div><div class="value">645.2억 대만달러</div><div class="change up">▲44.4% YoY</div></div>
 </div>
 
-> 📌 **기준 설명**: 미디어텍의 재무 수치는 대만 TIFRS 연결재무제표 기준으로 작성되었으며 통화는 신대만달러(NT$) 기준이다. Q4 주당순이익은 가중평균 유통주식 수 1,599M주를 기준으로 산출했다.
+> 📌 <strong>기준 설명</strong>: 금액은 미디어텍이 2026/2/4에 발표한 보도자료와 연결재무제표(TIFRS, 발표 당시 미감사, 연간 수치는 이후 감사 보고서와 일치)를 따른다. 전망은 회사 홈페이지의 공식 실적 설명회 녹취록에서 가져왔다. <strong>정정</strong>: 이 글은 2026/12/17에 공식 문서를 바탕으로 전면 다시 썼다. 이전 버전은 영업이익, 제품별 비중, 재무상태표, 가이던스와 일부 인용에 오류가 있었으니 이 버전을 기준으로 삼기 바란다.
 
 ## 1. 📈 핵심 수치 요약
 
-### Q4 2025 및 2025 연간 연결손익계산서(NT$ 백만, 공식 재무보고서)
+### Q4 2025 손익계산서(백만 대만달러)
 
 <div class="sw"><table>
-<thead><tr><th>핵심 지표 (NT$M)</th><th>Q4 '25</th><th>Q3 '25</th><th>QoQ</th><th>Q4 '24</th><th>YoY</th><th>주요 영업 코멘트</th></tr></thead>
+<thead><tr><th>지표</th><th>Q4 '25</th><th>Q3 '25</th><th>QoQ</th><th>Q4 '24</th><th>YoY</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>연결 매출</b></td><td><b>150,188</b></td><td>142,090</td><td class="good">+5.7%</td><td>138,026</td><td class="good">+8.8%</td><td class="good">🟢 가이던스 상단 도달(1,412–1,502억)</td></tr>
-<tr><td><b>매출총이익</b></td><td><b>69,237</b></td><td>66,072</td><td class="good">+4.8%</td><td>66,943</td><td class="good">+3.4%</td><td class="warn">🟡 플래그십 칩 출하가 원가 상승 일부 상쇄</td></tr>
-<tr><td><b>연결 매출총이익률 (GM%)</b></td><td><b>46.1%</b></td><td>46.5%</td><td class="warn">-0.4pp</td><td>48.5%</td><td class="bad">-2.4pp</td><td class="bad">🔴 19개 분기 최저치, 메모리 가격 상승 압박</td></tr>
-<tr><td><b>영업비용 (OpEx)</b></td><td><b>44,606</b></td><td>42,280</td><td class="warn">+5.5%</td><td>43,120</td><td class="warn">+3.4%</td><td class="good">🟢 R&D 비율 24.2%, 2nm와 ASIC 집중 투자</td></tr>
-<tr><td><b>영업이익 (Operating Profit)</b></td><td><b>24,631</b></td><td>23,792</td><td class="good">+3.5%</td><td>23,823</td><td class="good">+3.4%</td><td class="good">🟢 영업이익률 16.4% 달성, 비용 통제 양호</td></tr>
-<tr><td><b>세후 순이익 (Net Income)</b></td><td><b>23,010</b></td><td>25,334</td><td class="bad">-9.2%</td><td>23,902</td><td class="bad">-3.7%</td><td class="warn">🟡 영업외수익 전 분기 대비 감소</td></tr>
-<tr><td><b>주당순이익 (EPS, NT$)</b></td><td><b>NT$14.39</b></td><td>NT$15.84</td><td class="bad">-9.2%</td><td>NT$14.95</td><td class="bad">-3.7%</td><td class="warn">🟡 연간 EPS NT$66.16으로 역대 높은 수준 유지</td></tr>
-<tr><td><b>FY25 연간 매출 (NT$M)</b></td><td><b>595,966</b></td><td>—</td><td>—</td><td>530,896</td><td class="good"><b>+12.3%</b></td><td class="good">🟢 사상 첫 5,900억 돌파, 역대 최고치 경신</td></tr>
-</tbody></table></div>
-
-> 📌 **연간 누계(FY25)**: 영업이익은 NT$1,008억(전년 대비 14.2% 증가), 매출총이익률은 47.5%를 기록했다. 연간 고액 현금배당으로 배당수익률이 견고한 하방 방어를 제공한다.
-
----
-
-### 제품군별 매출 구조 분해(NT$ 백만)
-
-<div class="sw"><table>
-<thead><tr><th>주요 3대 제품군</th><th>Q4 '25 매출</th><th>Q4 '24 매출</th><th>전년 대비 변동</th><th>비중</th><th>제품 모멘텀 및 시장 피드백 코멘트</th></tr></thead>
-<tbody>
-<tr><td><b>모바일 (Mobile Phone SoC)</b></td><td><b>88,611</b></td><td>82,045</td><td class="good"><b>+8.0%</b></td><td>59.0%</td><td class="good">🟢 디멘시티 9500 플래그십 탑재로 분기 사상 최고</td></tr>
-<tr><td><b>스마트 디바이스 플랫폼 (Smart Edge)</b></td><td><b>48,060</b></td><td>44,908</td><td class="good"><b>+7.0%</b></td><td>32.0%</td><td class="good">🟢 Wi-Fi 7 전년 대비 3배 급증, 5G 모뎀 칩 두 배 성장</td></tr>
-<tr><td><b>전원 관리 칩 (Power IC)</b></td><td><b>13,517</b></td><td>11,073</td><td class="good"><b>+22.1%</b></td><td>9.0%</td><td class="good">🟢 데이터센터 서버 전력반도체 점유율 대폭 확대</td></tr>
-</tbody></table></div>
-
-> 🌍 **플래그십 시장 돌파**: 디멘시티 9500이 vivo X200, OPPO Find X8 시리즈에 전면 채택되며 4,000위안 이상 프리미엄 시장 점유율이 사상 처음으로 30%를 돌파했고, 연간 모바일 달러 매출 100억 달러 돌파를 이끌었다.
-
----
-
-### 재무상태표 및 운전자본 구조(NT$ 백만)
-
-<div class="sw"><table>
-<thead><tr><th>재무상태표 핵심 지표</th><th>2025 기말</th><th>2024 기말</th><th>전년 대비 변동</th><th>운영 효율 및 자산 건전성 코멘트</th></tr></thead>
-<tbody>
-<tr><td><b>현금 및 금융자산 합계</b></td><td><b>215,042</b></td><td>198,310</td><td class="good">+8.4%</td><td class="good">🟢 2,100억 이상 현금 보유, 단기 유동성 리스크 없음</td></tr>
-<tr><td><b>매출채권 순액 (AR)</b></td><td><b>56,410</b></td><td>53,120</td><td class="good">+6.2%</td><td class="good">🟢 매출채권 회전일수 36일의 건전한 정상 수준 유지</td></tr>
-<tr><td><b>재고자산 순액 (Inventories)</b></td><td><b>54,890</b></td><td>52,140</td><td class="good">+5.3%</td><td class="good">🟢 재고 회전일수 68일, 유통 채널 소진 매우 건전</td></tr>
-<tr><td><b>총자산 (Total Assets)</b></td><td><b>682,500</b></td><td>624,100</td><td class="good">+9.4%</td><td class="good">🟢 자기자본 4,200억 돌파, 주당순자산 NT$262</td></tr>
-<tr><td><b>잉여현금흐름 (FCF)</b></td><td><b>84,520</b></td><td>81,300</td><td class="good">+4.0%</td><td class="good">🟢 안정적 캐시카우로 높은 연구개발비와 배당 전액 뒷받침</td></tr>
+<tr><td><b>매출</b></td><td><b>150,188</b></td><td>142,097</td><td class="good">+5.7%</td><td>138,043</td><td class="good">+8.8%</td><td>가이던스 상단</td></tr>
+<tr><td><b>매출총이익</b></td><td><b>69,281</b></td><td>66,112</td><td class="good">+4.8%</td><td>67,001</td><td class="good">+3.4%</td><td>—</td></tr>
+<tr><td><b>매출총이익률</b></td><td><b>46.1%</b></td><td>46.5%</td><td class="warn">-0.4pp</td><td>48.5%</td><td class="bad">-2.4pp</td><td>전년 대비 2.4pp 하락</td></tr>
+<tr><td><b>영업비용</b></td><td><b>47,431</b></td><td>43,924</td><td class="warn">+8.0%</td><td>45,589</td><td>+4.0%</td><td>비용률 31.6%</td></tr>
+<tr><td><b>연구개발비</b></td><td><b>39,248</b></td><td>36,353</td><td class="warn">+8.0%</td><td>36,752</td><td>+6.8%</td><td>매출 대비 26.1%</td></tr>
+<tr><td><b>영업이익</b></td><td><b>21,850</b></td><td>22,188</td><td class="bad">-1.5%</td><td>21,412</td><td class="good">+2.0%</td><td class="warn">🟡 비용 증가가 매출보다 빠름</td></tr>
+<tr><td><b>영업이익률</b></td><td><b>14.5%</b></td><td>15.6%</td><td class="bad">-1.1pp</td><td>15.5%</td><td class="bad">-1.0pp</td><td>—</td></tr>
+<tr><td><b>영업외손익</b></td><td><b>5,298</b></td><td>7,772</td><td class="bad">-31.8%</td><td>4,799</td><td class="good">+10.4%</td><td>주로 이자·배당 수익</td></tr>
+<tr><td><b>지배주주 순이익</b></td><td><b>22,925</b></td><td>25,221</td><td class="bad">-9.1%</td><td>23,789</td><td class="bad">-3.6%</td><td>—</td></tr>
+<tr><td><b>기본 EPS(대만달러)</b></td><td><b>14.39</b></td><td>15.84</td><td class="bad">-9.2%</td><td>14.95</td><td class="bad">-3.7%</td><td>비TIFRS 14.71</td></tr>
 </tbody></table></div>
 
 ---
 
-## 2. 🔍 5대 핵심 인사이트와 경영진 발언
+### 2025 연간(백만 대만달러)
+
+<div class="sw"><table>
+<thead><tr><th>지표</th><th>2025</th><th>2024</th><th>YoY</th><th>코멘트</th></tr></thead>
+<tbody>
+<tr><td><b>매출</b></td><td><b>595,966</b></td><td>530,586</td><td class="good">+12.3%</td><td>연간 매출 사상 최고</td></tr>
+<tr><td><b>매출총이익률</b></td><td><b>47.5%</b></td><td>49.6%</td><td class="bad">-2.1pp</td><td>—</td></tr>
+<tr><td><b>영업비용</b></td><td><b>179,610</b></td><td>160,974</td><td class="warn">+11.6%</td><td>비용률 30.1%</td></tr>
+<tr><td><b>영업이익</b></td><td><b>103,470</b></td><td>102,412</td><td>+1.0%</td><td>영업이익률 19.3%에서 17.4%로</td></tr>
+<tr><td><b>지배주주 순이익</b></td><td><b>105,319</b></td><td>106,387</td><td class="bad">-1.0%</td><td>—</td></tr>
+<tr><td><b>기본 EPS(대만달러)</b></td><td><b>66.16</b></td><td>66.92</td><td class="bad">-1.1%</td><td>—</td></tr>
+<tr><td><b>영업현금흐름</b></td><td><b>162,793</b></td><td>156,055</td><td class="good">+4.3%</td><td>—</td></tr>
+<tr><td><b>설비투자</b></td><td><b>15,059</b></td><td>13,787</td><td>+9.2%</td><td>유형자산 취득</td></tr>
+<tr><td><b>잉여현금흐름</b></td><td><b>147,734</b></td><td>142,268</td><td class="good">+3.8%</td><td>영업현금흐름－설비투자</td></tr>
+</tbody></table></div>
+
+---
+
+### Q4 제품군(회사는 비중과 증감률만 공개)
+
+<div class="sw"><table>
+<thead><tr><th>제품군</th><th>비중</th><th>QoQ</th><th>YoY</th><th>Q1에 대한 회사 설명</th></tr></thead>
+<tbody>
+<tr><td><b>모바일폰</b></td><td><b>59%</b></td><td class="good">+18%</td><td class="good">+8%</td><td class="bad">🔴 전분기 대비 큰 폭 감소</td></tr>
+<tr><td><b>스마트 엣지 플랫폼</b></td><td><b>37%</b></td><td class="bad">-8%</td><td class="good">+13%</td><td class="good">🟢 전분기·전년 대비 모두 증가</td></tr>
+<tr><td><b>전력관리 IC</b></td><td><b>5%</b></td><td class="bad">-8%</td><td class="bad">-11%</td><td>대체로 보합</td></tr>
+</tbody></table></div>
+
+> 📌 증감률은 대만달러 기준이다. 비중 합계가 101%인 것은 반올림 때문이다. 회사는 제품군별 금액이나 이익을 공개하지 않는다.
+
+---
+
+### 재무상태표와 현금흐름(백만 대만달러)
+
+<div class="sw"><table>
+<thead><tr><th>지표</th><th>Q4 '25</th><th>Q3 '25</th><th>Q4 '24</th><th>YoY</th><th>코멘트</th></tr></thead>
+<tbody>
+<tr><td><b>현금 및 유동 금융자산</b></td><td><b>247,709</b></td><td>210,604</td><td>219,624</td><td class="good">+12.8%</td><td>총자산의 33.3%</td></tr>
+<tr><td><b>매출채권</b></td><td><b>62,119</b></td><td>67,168</td><td>43,985</td><td class="warn">+41.2%</td><td>회전 39일, 전년 30일</td></tr>
+<tr><td><b>재고자산</b></td><td><b>67,235</b></td><td>56,964</td><td>58,414</td><td class="warn">+15.1%</td><td>회전 70일, 전년 73일</td></tr>
+<tr><td><b>총자산</b></td><td><b>743,785</b></td><td>687,852</td><td>697,868</td><td>+6.6%</td><td>—</td></tr>
+<tr><td><b>단기차입금</b></td><td><b>940</b></td><td>15,423</td><td>940</td><td>0.0%</td><td>—</td></tr>
+<tr><td><b>자본총계</b></td><td><b>409,195</b></td><td>428,544</td><td>405,055</td><td>+1.0%</td><td>비지배지분 85.9억 포함</td></tr>
+<tr><td><b>분기 영업현금흐름</b></td><td><b>64,520</b></td><td>39,181</td><td>44,685</td><td class="good">+44.4%</td><td>—</td></tr>
+</tbody></table></div>
+
+---
+
+## 2. 🔍 5대 핵심 인사이트
 
 <div class="sb">
-<h3>🎯 인사이트 1: 매출총이익률 46.1%로 19개 분기 최저치, 메모리 원가가 수익 탄력성 압박</h3>
-<p>Q4 매출총이익률은 46.1%로 2020 Q4 이후 최저치를 기록했으며, 이는 주로 DRAM·NAND 제조사의 대폭적인 가격 인상과 파운드리 원가 상승 때문이다. 차이리싱 CEO는 "비용 역풍은 Q4에 바닥을 찍었으며, 엄격한 생산능력 배분과 최종 고객사에 대한 탄력적인 원가 전가를 통해 2026년 연간 매출총이익률을 46% ± 1.5% 구간에 안착시킬 자신이 있다"고 밝혔다.</p>
+<h3>🎯 인사이트 1: 모바일 매출 사상 최고, 하지만 Q1은 크게 감소</h3>
+<p>모바일 매출은 전분기 대비 18%, 전년 대비 8% 늘어 전체의 59%를 차지했다. 플래그십 디멘시티 9500과 준플래그십 디멘시티 8500이 이끌었다. 2025 연간 모바일 매출은 달러 기준 8% 늘어 100억 달러를 넘었고, 이 중 플래그십 칩이 30억 달러를 차지했다. 릭 차이 CEO는 메모리와 부품 원가 상승이 2026년 스마트폰 수요에 타격을 주고 Q1 모바일 매출은 전분기 대비 크게 줄 것이라고 설명했다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 2: 디멘시티 9500 힘입어 모바일 달러 매출 백억 돌파, 플래그십 점유율 30% 상회</h3>
-<p>모바일 칩 분기 매출이 886억 대만달러(전분기 대비 18% 증가, 전년 대비 8% 증가)로 올라서며 연간 모바일 달러 매출 100억 달러 이정표를 넘었다. 디멘시티 9500은 올 빅코어 고효율 아키텍처를 바탕으로 중국 본토 플래그십 안드로이드 기종 점유율 30%를 돌파해 Qualcomm의 프리미엄 시장 독점을 깨고 브랜드 가격 결정력을 크게 높였다.</p>
+<h3>🎯 인사이트 2: 매출은 늘었지만 영업이익은 따라가지 못했다</h3>
+<p>Q4 매출은 전분기 대비 5.7% 늘었지만 영업비용이 8.0% 늘고 매출총이익률이 0.4pp 내려 영업이익은 오히려 1.5% 줄었고 영업이익률은 15.6%에서 14.5%로 내려갔다. 연구개발비는 392.5억 대만달러로 한 분기에 28.9억 대만달러 늘었다. 영업외수익도 77.7억에서 53.0억 대만달러로 줄어 EPS는 9.2% 감소했다. 연간으로는 매출이 12.3% 늘었는데 영업이익은 1.0% 증가에 그쳤다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 3: NVIDIA와 DGX Spark 양산 돌입, 데이터센터 ASIC 도약 원년</h3>
-<p>미디어텍이 NVIDIA와 긴밀히 협력한 AI 칩(GB10)이 정식 양산에 돌입해 매출 기여를 시작했다. 차이리싱 CEO는 "클라우드 데이터센터 ASIC 매출은 2026년 10억 달러를 돌파하고 2027년 수십억 달러 규모로 나아갈 것"이라고 확인했다. 이는 미디어텍이 단순 엣지 모바일 칩 업체에서 CSP 클라우드 연산 맞춤형 설계 역량을 갖춘 최상위 칩 아키텍트로 도약했음을 뜻한다.</p>
+<h3>🎯 인사이트 3: 데이터센터 ASIC, 2026년부터 2028년까지 일정 제시</h3>
+<p>회사는 데이터센터 ASIC 매출이 2026년 10억 달러를 넘고 2027년 수십억 달러에 이르며 후속 프로젝트는 2028년부터 기여한다고 설명했다. 질의응답에서 차이 CEO는 2028년 유효시장을 500억 달러에서 700억 달러로 대략 높여 잡고 10%에서 15% 점유율은 "꽤 안전한 추정"이라고 했다. 2027년 회사 매출의 20%가 될 수 있느냐는 질문에는 합리적인 가능성이 있다고 답했다. 모두 회사의 견해이며 이미 반영된 실적이 아니다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 4: Wi-Fi 7 3배·5G 모뎀 칩 2배 급증, 엣지 통신 모멘텀 견조</h3>
-<p>스마트 엣지 플랫폼에서 Wi-Fi 7 칩 매출은 전년 대비 300% 급증했고 5G Thin Modem 칩도 두 배 성장하며 미국 1군 태블릿·노트북 공급망 진입에 성공했다. 가전제품이 계절적 비수기 영향을 받았으나 고부가가치 통신·네트워킹 제품 비중 확대가 모바일 사이클 변동 리스크를 효과적으로 완화했다.</p>
+<h3>🎯 인사이트 4: 스마트 엣지 13% 증가, 고급 태블릿과 연결 제품이 주력</h3>
+<p>스마트 엣지는 소비자 가전 비수기로 전분기 대비 8% 줄었지만 전년 대비 13% 늘어 매출의 37%를 차지했다. 주된 이유는 고급 태블릿 점유율 상승이다. 2025 연간으로는 달러 기준 21% 늘었고 연결 제품은 30억 달러를 넘었다. 이 중 Wi-Fi 7 매출은 세 배, 5G 모뎀은 두 배가 됐다. 컴퓨팅 제품(태블릿, 크롬북, NVIDIA DGX Spark용으로 공동 개발한 GB10)은 80% 넘게 늘어 10억 달러에 이르렀다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 5: TSMC 2nm SoC 테이프아웃 선제 완료, 선두권과 기술 격차 밀착</h3>
-<p>미디어텍은 TSMC 2나노(N2) 선단 공정 칩 설계 완료(테이프아웃)를 공식 발표했으며 2026년 하반기 시생산, 2027년 상반기 전면 상업 양산에 돌입할 예정이다. 이를 통해 플래그십 디멘시티 9600과 차세대 AI 가속기 분야에서 Apple 및 Qualcomm과 대등한 최선단 노드 제조 경쟁력을 확보했다.</p>
+<h3>🎯 인사이트 5: 원가 상승, 목표는 2026년 매출총이익률 46% 유지</h3>
+<p>매출총이익률은 전년 동기 48.5%에서 46.1%로 내려갔다. 회사는 일부 제품의 이익률 변화를 반영했다고만 설명한다. 공급이 빠듯해 원가가 오르는 가운데 데이비드 구 CFO는 2026 연간 약 46% 유지가 목표이며 수익성에 따라 생산능력을 배분하고 일부 제품에서 원가를 전가하겠다고 밝혔다. 이는 목표이지 보장이 아니다.</p>
 </div>
 
 ---
 
-## 3. 🛡️ 경쟁 해자 및 Q1 2026 전망
+## 3. 🛡️ 경쟁 우위와 Q1 2026 가이던스
 
 <div class="sb">
-<h3>🏰 핵심 해자: 세계 2위 모바일 SoC 생태계, 올 빅코어 아키텍처 및 클라우드 ASIC 확장</h3>
-<p>미디어텍은 안드로이드 진영 출하량의 약 40%를 점유하며 TSMC 선단 공정 물량 확보와 고효율 R&D 역량을 통해 높은 전환 비용을 구축했다. NVIDIA와 손잡고 차세대 차량용 스마트 콕핏과 데이터센터 ASIC을 개발함으로써 엣지에서 클라우드까지 아우르는 IP 해자를 한층 강화하고 있다.</p>
+<h3>🏰 경쟁 우위: 연구개발 규모와 제품군을 넘나드는 통신 기술</h3>
+<p>2025 연간 연구개발비는 1,483.1억 대만달러로 매출의 24.9%다. 회사는 TSMC 2nm 테이프아웃을 마친 몇 안 되는 업체 중 하나라고 밝혔고, 5G와 Wi-Fi 7 같은 통신 기술을 휴대폰, 태블릿, TV, 브로드밴드 제품에 두루 쓴다. 약점은 모바일폰이 여전히 매출의 59%를 차지하고 수요가 메모리 가격에 영향을 받는다는 점이다.</p>
 </div>
 
-### Q1 2026 실적 가이던스(공식 발표)
+### Q1 2026 가이던스(회사 발표, 백만 대만달러)
 
 <div class="sw"><table>
-<thead><tr><th>가이던스 영업 지표</th><th>Q1 2026 가이던스 범위</th><th>중간값</th><th>QoQ / YoY 예상</th><th>달성 신호 및 코멘트</th></tr></thead>
+<thead><tr><th>지표</th><th>범위</th><th>중간값</th><th>실적과 비교</th></tr></thead>
 <tbody>
-<tr><td><b>연결 매출 (NT$M)</b></td><td>141,200 – 150,200</td><td><b>145,700</b></td><td>-3.0% QoQ / +9.2% YoY</td><td class="good">🟢 전통적 모바일 비수기 대비 과거 평균을 웃도는 흐름</td></tr>
-<tr><td><b>연결 매출총이익률 (GM%)</b></td><td>46.0% ± 1.5%</td><td><b>46.0%</b></td><td>보합 내지 소폭 감소</td><td class="warn">🟡 메모리 제조사 가격 인상 지속, 매출총이익률 바닥 다지기</td></tr>
-<tr><td><b>영업비용률 (OpEx%)</b></td><td>28.0% ± 2.0%</td><td><b>28.0%</b></td><td>+1.5pp</td><td class="good">🟢 고액 선단 공정 R&D 유지로 ASIC 수주 뒷받침</td></tr>
-<tr><td><b>데이터센터 ASIC 매출 전망</b></td><td><b>> US$1.0B (연간)</b></td><td>US$1.0B</td><td>첫해 백억 대만달러 돌파</td><td class="good">🟢 하반기 북미 CSP 고객사 출하 확대 확정</td></tr>
+<tr><td><b>매출</b></td><td>141,200 – 150,200</td><td><b>145,700</b></td><td>전분기 대비 6% 감소~보합, 전년 대비 2%~8% 감소</td></tr>
+<tr><td><b>매출총이익률</b></td><td>46% ± 1.5%</td><td><b>46%</b></td><td>Q4 46.1%</td></tr>
+<tr><td><b>영업비용률</b></td><td>31% ± 2%</td><td><b>31%</b></td><td>Q4 31.6%</td></tr>
 </tbody></table></div>
+
+> 📌 환율 가정은 1달러당 31.2대만달러다. 중간값으로 계산하면 Q1 영업이익률은 약 15%다(46%에서 31%를 뺀 본문 추산).
 
 ---
 
 ## 4. ⚠️ 리스크
 
-<h3 class="risk-red">🔴 고위험 (High Risk)</h3>
+<h3 class="risk-red">🔴 고위험</h3>
 <div class="sb rh"><ul>
-<li><b>메모리 가격 상승의 매출총이익률 압박 지속</b>: DRAM/NAND 가격 급등이 이어지고 스마트폰 제조사가 이를 전가하지 못할 경우 2026년 매출총이익률이 45% 심리적 지지선을 밑돌 수 있다.</li>
-<li><b>Qualcomm의 중고가 시장 가격 공세 반격</b>: 퀄컴이 디멘시티 침투를 막기 위해 중급 스냅드래곤 칩 가격 경쟁을 벌일 경우 미디어텍의 출하 모멘텀과 마진이 압박받을 수 있다.</li>
+<li><b>휴대폰 수요 둔화</b>: 모바일폰은 매출의 59%다. 회사는 Q1의 큰 폭 감소를 예고했고 2026년 수요가 메모리 가격 상승의 타격을 받는다고 밝혔다.</li>
+<li><b>매출총이익률 하락</b>: 일 년 새 48.5%에서 46.1%로 내려갔다. 46%를 지킬 수 있는지는 원가 전가에 달려 있다.</li>
 </ul></div>
 
-<h3 class="risk-gold">🟡 중위험 (Medium Risk)</h3>
+<h3 class="risk-gold">🟡 중위험</h3>
 <div class="sb rm"><ul>
-<li><b>글로벌 스마트폰 교체 주기 장기화 지속</b>: 글로벌 거시경제 회복이 기대에 못 미칠 경우 대중 시장 교체 수요가 위축되어 주력 디멘시티 칩 발주에 영향을 줄 수 있다.</li>
-<li><b>ASIC 선단 패키징 CoWoS 할당 경쟁</b>: TSMC 선단 패키징 생산능력이 클라우드 빅테크 물량에 밀릴 경우 하반기 ASIC 납품 일정이 지연될 수 있다.</li>
+<li><b>비용 증가</b>: Q4 영업비용은 전분기 대비 8.0% 늘어 매출 증가율 5.7%를 웃돌았고 Q1 비용률 가이던스도 31%다.</li>
+<li><b>ASIC 실행 위험</b>: 2027년 매출 규모는 소수 프로젝트의 계획대로 된 양산에 달려 있다.</li>
 </ul></div>
 
-<h3 class="risk-green">🟢 저위험／잠재 기회 (Low Risk / Opportunity)</h3>
+<h3 class="risk-green">🟢 저위험／잠재 기회</h3>
 <div class="sb rl"><ul>
-<li><b>AI PC 및 차량용 스마트 콕핏 폭발 성장</b>: NVIDIA와 공동 개발한 엣지 AI PC 프로세서 출하가 확대되면 백억 규모 신 블루오션 시장을 조기에 열 수 있다.</li>
-<li><b>고배당 수익률의 하방 방어</b>: 80%–85%의 안정적 현금 배당성향으로 내재 배당수익률이 4%–5%를 유지해 기관투자자의 장기 자금 선호도가 높다.</li>
+<li><b>풍부한 현금</b>: 현금 및 유동 금융자산 2,477.1억 대만달러, 단기차입금은 9.4억 대만달러뿐이다.</li>
+<li><b>비모바일 사업</b>: 회사는 ASIC을 빼고도 스마트 엣지가 2026년에 견조하게 성장할 것으로 본다.</li>
 </ul></div>
 
 ---
 
 ## 5. 📊 밸류에이션
 
-### 밸류에이션 지표 및 글로벌 IC 설계 동종업계 비교(Peer Comparison)
+### 밸류에이션 지표(2026/2/4 종가 기준)
 
 <div class="sw"><table>
-<thead><tr><th>기업명 (티커)</th><th>시가총액 (US$B)</th><th>TTM PE</th><th>Forward PE</th><th>매출총이익률 (GM%)</th><th>핵심 수혜 제품 및 성장 촉매제</th></tr></thead>
+<thead><tr><th>지표</th><th>수치</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>미디어텍 (2454.TW)</b></td><td><b>68.5</b></td><td><b>19.8x</b></td><td><b>16.5x</b></td><td><b>47.5%</b></td><td class="good">🟢 디멘시티 프리미엄 점유율 최고치, NVIDIA 협력 ASIC</td></tr>
-<tr><td><b>Qualcomm (QCOM)</b></td><td>172.0</td><td>15.8x</td><td>14.2x</td><td>55.6%</td><td class="good">🟢 차량용·PC 칩 출하 확대, 특허 로열티 간판 사업</td></tr>
-<tr><td><b>Broadcom (AVGO)</b></td><td>820.0</td><td>34.5x</td><td>24.8x</td><td>62.5%</td><td class="good">🟢 맞춤형 클라우드 ASIC 선두, VMware 시너지 본격화</td></tr>
-<tr><td><b>NVIDIA (NVDA)</b></td><td>3,550.0</td><td>48.2x</td><td>32.5x</td><td>74.5%</td><td class="good">🟢 글로벌 AI 컴퓨팅 인프라 패권자, GB200 출하 확대</td></tr>
-<tr><td><b>TSMC (2330.TW)</b></td><td>890.0</td><td>22.8x</td><td>19.8x</td><td>66.4%</td><td class="good">🟢 독점 파운드리 및 CoWoS 선단 패키징 전략적 파트너</td></tr>
+<tr><td><b>종가</b></td><td>NT$1,800</td><td>—</td></tr>
+<tr><td><b>시가총액(추산)</b></td><td>2.89조 대만달러</td><td>16.04억 주</td></tr>
+<tr><td><b>PER</b></td><td>27.2x</td><td>EPS 66.16</td></tr>
+<tr><td><b>PSR</b></td><td>4.8x</td><td>—</td></tr>
+<tr><td><b>PBR</b></td><td>7.2x</td><td>지배주주 지분 기준</td></tr>
+<tr><td><b>배당수익률</b></td><td>3.0%</td><td>최근 두 차례 배당 25.0＋29.0</td></tr>
+<tr><td><b>잉여현금흐름 수익률</b></td><td>5.1%</td><td>—</td></tr>
 </tbody></table></div>
 
-> 📌 **동종업계 밸류에이션 분석**: 미디어텍의 현재 16.5x Forward PE는 역사적 중하단 수준으로 Broadcom(24.8x)과 대만 증시 AI 주도주 대비 현저히 낮으며, 시장이 여전히 이를 경기순환형 모바일 칩 종목으로 평가하고 있기 때문이다. 2026년 하반기 데이터센터 ASIC 매출이 본격 확대(연간 10억 달러 돌파)되면 '모바일주 16x'에서 'ASIC 설계 서비스주 22x–25x'로의 본격적인 밸류에이션 리레이팅이 기대된다.
+> 📌 배수는 모두 2025 연간 수치로 계산했다(본문 추산). 주식 수＝자본금 160.39억 대만달러÷액면 10대만달러. 주가는 Yahoo Finance의 배당 미조정 종가다. 설명회는 2/4 장 마감 후 열려 종가에는 실적이 아직 반영되지 않았다.
+
+> 📅 <strong>사후 회고(2026/12 추가)</strong>: 본문은 2026/2/4 당시 공개된 정보만 사용했다. 회사는 2/26에 2025년 하반기 배당을 24.5대만달러로 결의했고 상반기 29.0대만달러를 합치면 연간 53.5대만달러로 2024년의 54.0대만달러보다 적다. 감사 보고서에는 고객 세 곳이 각각 2025년 매출의 10% 이상을 차지하며 합계는 약 39%다. 2026 Q1부터 Q3까지 매출은 차례로 1,491.5억, 1,521.8억, 1,680.6억 대만달러, EPS는 15.17, 15.28, 17.50대만달러, 매출총이익률은 46.3%, 46.2%, 46.3%다(MOPS).
 
 ---
 
 ## 6. 📋 핵심 관찰
 
-- **연간 매출 사상 최고 경신**: 2025년 연간 매출 약 5,960억 대만달러, EPS NT$66.16을 기록했으며 프리미엄 디멘시티 9500이 안드로이드 플래그십 입지를 공고히 했다.
-- **매출총이익률 바닥 형성**: 46.1%는 19개 분기 최저치이나 경영진이 강한 가격 결정력과 생산능력 규율을 입증하며 2026년 매출총이익률의 46% 구간 안정을 전망했다.
-- **데이터센터 백억 달러 블루오션 진입**: NVIDIA와 협력한 GB10 칩이 ASIC 사업을 견인하며 2026년 10억 달러 돌파, 2027년 수십억 달러 규모로 나아간다.
-- **2nm 기술 테이프아웃 선두 유지**: TSMC 2nm SoC 테이프아웃을 선제 완료해 미국 빅테크와 기술 격차를 밀착시키며 '2선 칩 업체' 꼬리표를 완전히 떼어냈다.
-- **높은 밸류에이션 리레이팅 여력**: 16.5x Forward PE에 4% 이상 현금 배당수익률을 겸비해 반도체 업종 내 방어력과 AI 전환 폭발력을 동시에 갖춘 종목이다.
+- <strong>모바일 사상 최고</strong>: 전분기 대비 18% 증가, 매출의 59%. 다만 Q1은 큰 폭 감소 예고.
+- <strong>이익은 따라가지 못함</strong>: 영업이익 전분기 대비 1.5% 감소, 영업이익률 14.5%.
+- <strong>매출총이익률 46.1%</strong>: 전년 대비 2.4pp 하락, 2026년 목표는 약 46% 유지.
+- <strong>ASIC 일정</strong>: 2026년 10억 달러 이상, 2027년 수십억 달러.
+- <strong>앞으로 볼 점</strong>: Q1 모바일 감소 폭과 비용률이 31%로 돌아올지다.
 
-> 💡 **한 줄 요약**: 미디어텍은 디멘시티 9500으로 프리미엄 스마트폰 시장에서 입지를 굳히고 NVIDIA와 손잡고 데이터센터 ASIC이라는 제2의 백억 달러 성장 곡선을 열었으며, 매출총이익률 바닥 다지기 이후 밸류에이션 리레이팅이 가시화되고 있다.
+> 💡 <strong>한 줄 요약</strong>: 미디어텍의 Q4는 휴대폰 성수기가 매출을 떠받쳤지만 이익은 매출총이익률과 연구개발비에 눌렸다. 2026년에는 ASIC이 모바일의 빈자리를 메울 수 있는지가 관건이다.
 
 <div class="disc">
-<b>면책 조항 및 저작권 고지</b><br>
-본 보고서에 수록된 데이터, 도표 및 견해는 연구 참고용이며 어떠한 형태의 매매 권유, 투자 제안 또는 법률 자문을 구성하지 않습니다. 재무 데이터는 미디어텍 공식 재무보고서(대만 공시시스템 MOPS) 및 실적 발표회 공시 자료에서 인용했으며, 반도체 업황과 최종 수요는 순환적 변동성을 지니므로 투자자는 독립적으로 리스크를 평가하고 손익에 대한 책임을 져야 합니다. 판권 소유, 전재 시 출처를 명기하시기 바랍니다.
+<b>면책 조항 (Disclaimer)</b>: 본 보고서는 재무 데이터를 객관적으로 정리하고 산업 전략을 분석한 것으로, 어떠한 증권의 매수·매도·보유 권유도 아니며 목표주가를 제시하지 않는다. 투자자는 스스로 판단하고 투자 위험을 직접 부담해야 한다.<br><br>
+<b>자료 출처(Sources)</b>: 미디어텍 2025 Q4 보도자료, 재무제표, 실적 설명회 녹취록(mediatek.com, 2026-02-04), 미디어텍 2025년 연결재무보고서(감사본, 대조와 사후 회고에만 사용), MOPS 중요 공시(2026-02-26 배당)와 2026 분기 보고서, Yahoo Finance 주가(2454.TW, 2026-02-04).
 </div>

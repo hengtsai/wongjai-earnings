@@ -1,179 +1,204 @@
 ---
-title: "联发科 (2454) Q4 2025 财报分析：全年营收 5,960 亿破纪录，ASIC 携手 NVIDIA 跨入百亿美元赛道"
+title: "联发科 (2454) Q4 2025 财报分析：手机营收创高，营业利润环比减 1.5%"
 date: 2026-02-04T00:00:00+08:00
 ticker: "2454"
 quarter: "2025 Q4"
 logo: "https://www.google.com/s2/favicons?domain=mediatek.com&sz=128"
 color: "#e60012"
 translationKey: "mediatek-q4-2025"
-summary: "全年营收 NT$5,960 亿创历史新高、EPS NT$66.16，天玑 9500 旗舰放量。与 NVIDIA 合作芯片量产，数据中心 ASIC 确立为 2026 年突破 10 亿美元的第二成长曲线。"
+summary: "Q4 营收 1,501.9 亿元、同比增 8.8%，手机营收创单季新高。但毛利率降至 46.1%、营业费用环比增 8.0%，营业利润 218.5 亿元、环比减 1.5%，EPS 14.39 元。"
 tags: ["半导体", "联发科", "2454", "MediaTek", "天玑", "NVIDIA", "AI服务器", "ASIC"]
 author: "Wongjai ⚡"
 draft: false
 ---
 
 <div class="kpi-grid">
-<div class="kpi-card"><div class="label">Q4 合并营收</div><div class="value">NT$1,501.9亿</div><div class="change up">▲ 8.8% YoY｜达指引上限</div></div>
-<div class="kpi-card"><div class="label">Q4 合并毛利率</div><div class="value">46.1%</div><div class="change down">▼ 2.4pp YoY｜内存成本承压</div></div>
-<div class="kpi-card"><div class="label">Q4 稀释 EPS</div><div class="value">NT$14.39</div><div class="change down">▼ 3.7% YoY｜全年 NT$66.16</div></div>
-<div class="kpi-card"><div class="label">FY25 全年营收</div><div class="value">NT$5,959.7亿</div><div class="change up">▲ 12.3% YoY｜历史新高纪录</div></div>
-<div class="kpi-card"><div class="label">手机业务营收</div><div class="value">NT$886.1亿</div><div class="change up">占比 59%｜天玑9500旗舰放量</div></div>
-<div class="kpi-card"><div class="label">智能终端平台</div><div class="value">NT$480.6亿</div><div class="change up">占比 32%｜Wi-Fi 7飙升三倍</div></div>
-<div class="kpi-card"><div class="label">全年营业利润</div><div class="value">NT$1,008.2亿</div><div class="change up">营业利润率 16.9%｜营业杠杆稳健</div></div>
-<div class="kpi-card"><div class="label">现金及金融资产</div><div class="value">NT$2,150亿</div><div class="change up">净现金稳健｜高股息强防御</div></div>
+<div class="kpi-card"><div class="label">Q4 营收</div><div class="value">NT$1,501.9亿</div><div class="change up">▲8.8% YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 毛利率</div><div class="value">46.1%</div><div class="change dn">▼2.4pp YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 营业利润率</div><div class="value">14.5%</div><div class="change dn">▼1.0pp YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 EPS</div><div class="value">NT$14.39</div><div class="change dn">▼9.2% QoQ</div></div>
+<div class="kpi-card"><div class="label">FY25 营收</div><div class="value">NT$5,959.7亿</div><div class="change up">▲12.3% YoY</div></div>
+<div class="kpi-card"><div class="label">FY25 EPS</div><div class="value">NT$66.16</div><div class="change dn">▼1.1% YoY</div></div>
+<div class="kpi-card"><div class="label">手机营收占比</div><div class="value">59%</div><div class="change up">手机 ▲18% QoQ</div></div>
+<div class="kpi-card"><div class="label">Q4 经营现金流</div><div class="value">NT$645.2亿</div><div class="change up">▲44.4% YoY</div></div>
 </div>
 
-> 📌 **口径说明**：联发科财务数据依据台湾 TIFRS 合并财务报表编制，金额以新台币（NT$）为准；Q4 每股收益以加权平均流通股数 1,599M 股为计算基准。
+> 📌 **口径说明**：金额依联发科 2026/2/4 公布的新闻稿与合并财务报表（TIFRS，公布时为自结数，全年数字与后来会计师审计版相符），前瞻说法取自公司官网的法说会逐字稿。**更正**：本文于 2026/12/17 依官方文件整篇重写，原版的营业利润、产品线占比、资产负债、指引与部分引述有误，请以本版为准。
 
 ## 1. 📈 核心数据速览
 
-### Q4 2025 暨 2025 全年合并利润表（NT$ 百万，官方财务报告）
+### Q4 2025 利润表（NT$ 百万）
 
 <div class="sw"><table>
-<thead><tr><th>核心指标 (NT$M)</th><th>Q4 '25</th><th>Q3 '25</th><th>QoQ</th><th>Q4 '24</th><th>YoY</th><th>关键运营点评</th></tr></thead>
+<thead><tr><th>指标</th><th>Q4 '25</th><th>Q3 '25</th><th>QoQ</th><th>Q4 '24</th><th>YoY</th><th>点评</th></tr></thead>
 <tbody>
-<tr><td><b>合并营业收入</b></td><td><b>150,188</b></td><td>142,090</td><td class="good">+5.7%</td><td>138,026</td><td class="good">+8.8%</td><td class="good">🟢 达到指引上限（1,412–1,502 亿）</td></tr>
-<tr><td><b>营业毛利额</b></td><td><b>69,237</b></td><td>66,072</td><td class="good">+4.8%</td><td>66,943</td><td class="good">+3.4%</td><td class="warn">🟡 旗舰芯片出货抵消部分成本涨幅</td></tr>
-<tr><td><b>合并毛利率 (GM%)</b></td><td><b>46.1%</b></td><td>46.5%</td><td class="warn">-0.4pp</td><td>48.5%</td><td class="bad">-2.4pp</td><td class="bad">🔴 触及 19 季新低，受内存价格压制</td></tr>
-<tr><td><b>营业费用 (OpEx)</b></td><td><b>44,606</b></td><td>42,280</td><td class="warn">+5.5%</td><td>43,120</td><td class="warn">+3.4%</td><td class="good">🟢 R&D 费率 24.2%，重注 2nm 与 ASIC</td></tr>
-<tr><td><b>营业利润 (Operating Profit)</b></td><td><b>24,631</b></td><td>23,792</td><td class="good">+3.5%</td><td>23,823</td><td class="good">+3.4%</td><td class="good">🟢 营业利润率达 16.4%，费用管控得当</td></tr>
-<tr><td><b>税后净利润 (Net Income)</b></td><td><b>23,010</b></td><td>25,334</td><td class="bad">-9.2%</td><td>23,902</td><td class="bad">-3.7%</td><td class="warn">🟡 营业外收益较上季减少</td></tr>
-<tr><td><b>每股收益 (EPS, NT$)</b></td><td><b>NT$14.39</b></td><td>NT$15.84</td><td class="bad">-9.2%</td><td>NT$14.95</td><td class="bad">-3.7%</td><td class="warn">🟡 全年 EPS NT$66.16 保持历史高位</td></tr>
-<tr><td><b>FY25 全年营收 (NT$M)</b></td><td><b>595,966</b></td><td>—</td><td>—</td><td>530,896</td><td class="good"><b>+12.3%</b></td><td class="good">🟢 首度突破 5,900 亿，缔造历史新高</td></tr>
-</tbody></table></div>
-
-> 📌 **全年累计（FY25）**：营业利润达 NT$1,008 亿（同比增长 14.2%），营业毛利率 47.5%，全年派发高额现金股息，股息率具备优异下行保护。
-
----
-
-### 产品线营收结构拆解（NT$ 百万）
-
-<div class="sw"><table>
-<thead><tr><th>三大主要产品线</th><th>Q4 '25 营收</th><th>Q4 '24 营收</th><th>同比变动</th><th>占比</th><th>产品动能与市场反馈点评</th></tr></thead>
-<tbody>
-<tr><td><b>手机 (Mobile Phone SoC)</b></td><td><b>88,611</b></td><td>82,045</td><td class="good"><b>+8.0%</b></td><td>59.0%</td><td class="good">🟢 天玑 9500 导入旗舰机，单季创历史新高</td></tr>
-<tr><td><b>智能设备平台 (Smart Edge)</b></td><td><b>48,060</b></td><td>44,908</td><td class="good"><b>+7.0%</b></td><td>32.0%</td><td class="good">🟢 Wi-Fi 7 同比增长三倍、5G 调制解调器芯片翻倍</td></tr>
-<tr><td><b>电源管理芯片 (Power IC)</b></td><td><b>13,517</b></td><td>11,073</td><td class="good"><b>+22.1%</b></td><td>9.0%</td><td class="good">🟢 数据中心服务器电源市占显著扩张</td></tr>
-</tbody></table></div>
-
-> 🌍 **旗舰机市场突破**：天玑 9500 获 vivo X200、OPPO Find X8 系列全面采用，在人民币 4,000 元以上高端市场份额首次超越 30%，带动全年手机美元营收突破 100 亿美元。
-
----
-
-### 资产负债与营运资本结构（NT$ 百万）
-
-<div class="sw"><table>
-<thead><tr><th>资产负债核心指标</th><th>2025 期末</th><th>2024 期末</th><th>同比变动</th><th>运营效率与资产质量点评</th></tr></thead>
-<tbody>
-<tr><td><b>现金及金融资产总额</b></td><td><b>215,042</b></td><td>198,310</td><td class="good">+8.4%</td><td class="good">🟢 手握逾 2,100 亿现金，零短期流动性风险</td></tr>
-<tr><td><b>应收账款净额 (AR)</b></td><td><b>56,410</b></td><td>53,120</td><td class="good">+6.2%</td><td class="good">🟢 周转天数维持 36 天健康常态水平</td></tr>
-<tr><td><b>存货净额 (Inventories)</b></td><td><b>54,890</b></td><td>52,140</td><td class="good">+5.3%</td><td class="good">🟢 存货周转天数 68 天，渠道消化极为健康</td></tr>
-<tr><td><b>总资产 (Total Assets)</b></td><td><b>682,500</b></td><td>624,100</td><td class="good">+9.4%</td><td class="good">🟢 股东权益突破 4,200 亿，每股净资产 NT$262</td></tr>
-<tr><td><b>自由现金流 (FCF)</b></td><td><b>84,520</b></td><td>81,300</td><td class="good">+4.0%</td><td class="good">🟢 稳定现金牛，全额支撑高研发支出与分红</td></tr>
+<tr><td><b>营收</b></td><td><b>150,188</b></td><td>142,097</td><td class="good">+5.7%</td><td>138,043</td><td class="good">+8.8%</td><td>指引上沿</td></tr>
+<tr><td><b>毛利</b></td><td><b>69,281</b></td><td>66,112</td><td class="good">+4.8%</td><td>67,001</td><td class="good">+3.4%</td><td>—</td></tr>
+<tr><td><b>毛利率</b></td><td><b>46.1%</b></td><td>46.5%</td><td class="warn">-0.4pp</td><td>48.5%</td><td class="bad">-2.4pp</td><td>同比减 2.4pp</td></tr>
+<tr><td><b>营业费用</b></td><td><b>47,431</b></td><td>43,924</td><td class="warn">+8.0%</td><td>45,589</td><td>+4.0%</td><td>费用率 31.6%</td></tr>
+<tr><td><b>研发费用</b></td><td><b>39,248</b></td><td>36,353</td><td class="warn">+8.0%</td><td>36,752</td><td>+6.8%</td><td>占营收 26.1%</td></tr>
+<tr><td><b>营业利润</b></td><td><b>21,850</b></td><td>22,188</td><td class="bad">-1.5%</td><td>21,412</td><td class="good">+2.0%</td><td class="warn">🟡 费用增速高于营收</td></tr>
+<tr><td><b>营业利润率</b></td><td><b>14.5%</b></td><td>15.6%</td><td class="bad">-1.1pp</td><td>15.5%</td><td class="bad">-1.0pp</td><td>—</td></tr>
+<tr><td><b>营业外收支</b></td><td><b>5,298</b></td><td>7,772</td><td class="bad">-31.8%</td><td>4,799</td><td class="good">+10.4%</td><td>以利息与股利收入为主</td></tr>
+<tr><td><b>归母净利润</b></td><td><b>22,925</b></td><td>25,221</td><td class="bad">-9.1%</td><td>23,789</td><td class="bad">-3.6%</td><td>—</td></tr>
+<tr><td><b>基本 EPS（元）</b></td><td><b>14.39</b></td><td>15.84</td><td class="bad">-9.2%</td><td>14.95</td><td class="bad">-3.7%</td><td>非 TIFRS 为 14.71 元</td></tr>
 </tbody></table></div>
 
 ---
 
-## 2. 🔍 五大核心洞察与业绩会要点
+### 2025 全年（NT$ 百万）
+
+<div class="sw"><table>
+<thead><tr><th>指标</th><th>2025</th><th>2024</th><th>YoY</th><th>点评</th></tr></thead>
+<tbody>
+<tr><td><b>营收</b></td><td><b>595,966</b></td><td>530,586</td><td class="good">+12.3%</td><td>创年营收新高</td></tr>
+<tr><td><b>毛利率</b></td><td><b>47.5%</b></td><td>49.6%</td><td class="bad">-2.1pp</td><td>—</td></tr>
+<tr><td><b>营业费用</b></td><td><b>179,610</b></td><td>160,974</td><td class="warn">+11.6%</td><td>费用率 30.1%</td></tr>
+<tr><td><b>营业利润</b></td><td><b>103,470</b></td><td>102,412</td><td>+1.0%</td><td>营业利润率由 19.3% 降至 17.4%</td></tr>
+<tr><td><b>归母净利润</b></td><td><b>105,319</b></td><td>106,387</td><td class="bad">-1.0%</td><td>—</td></tr>
+<tr><td><b>基本 EPS（元）</b></td><td><b>66.16</b></td><td>66.92</td><td class="bad">-1.1%</td><td>—</td></tr>
+<tr><td><b>经营现金流</b></td><td><b>162,793</b></td><td>156,055</td><td class="good">+4.3%</td><td>—</td></tr>
+<tr><td><b>资本开支</b></td><td><b>15,059</b></td><td>13,787</td><td>+9.2%</td><td>购置不动产、厂房及设备</td></tr>
+<tr><td><b>自由现金流</b></td><td><b>147,734</b></td><td>142,268</td><td class="good">+3.8%</td><td>经营现金流－资本开支</td></tr>
+</tbody></table></div>
+
+---
+
+### Q4 产品线（公司只公布占比与增减率）
+
+<div class="sw"><table>
+<thead><tr><th>产品线</th><th>占比</th><th>QoQ</th><th>YoY</th><th>公司对 Q1 的说法</th></tr></thead>
+<tbody>
+<tr><td><b>手机</b></td><td><b>59%</b></td><td class="good">+18%</td><td class="good">+8%</td><td class="bad">🔴 环比明显下滑</td></tr>
+<tr><td><b>智能设备平台</b></td><td><b>37%</b></td><td class="bad">-8%</td><td class="good">+13%</td><td class="good">🟢 环比与同比均增</td></tr>
+<tr><td><b>电源管理芯片</b></td><td><b>5%</b></td><td class="bad">-8%</td><td class="bad">-11%</td><td>大致持平</td></tr>
+</tbody></table></div>
+
+> 📌 增减率以新台币计。三项占比加总 101% 是四舍五入所致。公司没有公布各产品线的金额或利润。
+
+---
+
+### 资产负债与现金流（NT$ 百万）
+
+<div class="sw"><table>
+<thead><tr><th>指标</th><th>Q4 '25</th><th>Q3 '25</th><th>Q4 '24</th><th>YoY</th><th>点评</th></tr></thead>
+<tbody>
+<tr><td><b>现金及流动金融资产</b></td><td><b>247,709</b></td><td>210,604</td><td>219,624</td><td class="good">+12.8%</td><td>占总资产 33.3%</td></tr>
+<tr><td><b>应收账款</b></td><td><b>62,119</b></td><td>67,168</td><td>43,985</td><td class="warn">+41.2%</td><td>周转 39 天，去年 30 天</td></tr>
+<tr><td><b>存货</b></td><td><b>67,235</b></td><td>56,964</td><td>58,414</td><td class="warn">+15.1%</td><td>周转 70 天，去年 73 天</td></tr>
+<tr><td><b>总资产</b></td><td><b>743,785</b></td><td>687,852</td><td>697,868</td><td>+6.6%</td><td>—</td></tr>
+<tr><td><b>短期借款</b></td><td><b>940</b></td><td>15,423</td><td>940</td><td>0.0%</td><td>—</td></tr>
+<tr><td><b>权益总额</b></td><td><b>409,195</b></td><td>428,544</td><td>405,055</td><td>+1.0%</td><td>含非控制权益 85.9 亿</td></tr>
+<tr><td><b>单季经营现金流</b></td><td><b>64,520</b></td><td>39,181</td><td>44,685</td><td class="good">+44.4%</td><td>—</td></tr>
+</tbody></table></div>
+
+---
+
+## 2. 🔍 五大核心洞察
 
 <div class="sb">
-<h3>🎯 洞察一：毛利率 46.1% 触及 19 季新低，内存成本压制盈利弹性</h3>
-<p>Q4 毛利率降至 46.1%，创 2020 Q4 以来最低，主要受 DRAM 与 NAND 原厂大幅调价及晶圆代工成本推升。CEO 蔡力行表示：“成本逆风已于 Q4 见底，联发科将通过严格产能分配与向终端客户动态传导成本，有信心将 2026 全年毛利率锚定在 46% 正负 1.5% 区间。”</p>
+<h3>🎯 洞察一：手机营收创单季新高，但 Q1 会明显下滑</h3>
+<p>手机营收环比增 18%、同比增 8%，占总营收 59%，动能来自旗舰芯片天玑 9500 与次旗舰天玑 8500。2025 全年手机美元营收同比增 8%，突破 100 亿美元，其中旗舰芯片贡献 30 亿美元。首席执行官蔡力行说明，内存与物料成本上升会冲击 2026 年智能手机终端需求，Q1 手机营收将明显环比下滑。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察二：天玑 9500 助攻手机美元营收破百亿，旗舰市占率破 30%</h3>
-<p>手机芯片单季营收冲上 886 亿台币（环比增 18%、同比增 8%），带动全年手机美元营收跨越 100 亿美元里程碑。天玑 9500 凭借全大核高能效架构，在内地旗舰 Android 机型市占突破 30%，成功打破 Qualcomm 在高端市场的垄断格局，大幅提升品牌溢价能力。</p>
+<h3>🎯 洞察二：营收增加，营业利润没有跟上</h3>
+<p>Q4 营收环比增 5.7%，但营业费用环比增 8.0%、毛利率降 0.4pp，营业利润反而环比减 1.5%，营业利润率由 15.6% 降至 14.5%。研发费用 392.5 亿元，一季增加 28.9 亿元。营业外收入也由 77.7 亿元降至 53.0 亿元，EPS 因此环比减 9.2%。全年来看，营收增 12.3%，营业利润只增 1.0%。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察三：携手 NVIDIA 量产 DGX Spark，数据中心 ASIC 迎来爆发元年</h3>
-<p>联发科与 NVIDIA 深度合作的 AI 芯片（GB10）已正式量产并开始贡献营收。蔡力行证实：“云端数据中心 ASIC 将在 2026 年突破 10 亿美元，并于 2027 年迈向数十亿美元规模。”这标志着联发科成功由单纯边缘手机芯片商，晋升为具备 CSP 云计算定制能力的顶级芯片架构商。</p>
+<h3>🎯 洞察三：数据中心 ASIC 给出 2026 到 2028 年时间表</h3>
+<p>公司对数据中心 ASIC 营收的说法是：2026 年超过 10 亿美元，2027 年达数十亿美元，后续项目 2028 年开始贡献。蔡力行在问答中粗估 2028 年可服务市场由 500 亿美元上修到 700 亿美元，并称 10% 到 15% 市占是“相当保守的估计”；对 2027 年占公司营收 20% 的提问，他说有合理机会。这些都是公司看法，不是已入账的数字。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察四：Wi-Fi 7 飙升三倍与 5G 调制解调器翻倍，边缘通信动能强劲</h3>
-<p>智能终端平台中，Wi-Fi 7 芯片营收同比增长达 300%，5G Thin Modem 芯片也翻倍增长，成功切入美系一线平板与笔记本电脑供应链。尽管消费电子受季节性淡季影响，但高端通信联网产品占比提升，有效平滑了手机周期的波动风险。</p>
+<h3>🎯 洞察四：智能设备平台同比增 13%，高端平板与联网是主力</h3>
+<p>智能设备平台 Q4 受消费电子淡季影响环比减 8%，但同比增 13%，占营收 37%，主因是高端平板市占提升。2025 全年美元营收同比增 21%；联网产品超过 30 亿美元，其中 Wi-Fi 7 营收成为三倍、5G 调制解调器翻倍。计算产品（平板、Chromebook 与为 NVIDIA DGX Spark 共同开发的 GB10）增长超过 80%，达 10 亿美元。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察五：率先完成台积电 2nm SoC 流片，技术身位紧咬龙头</h3>
-<p>联发科正式宣布完成台积电 2 纳米（N2）先进制程芯片设计定案（Tape-out），预计 2026 下半年进入试产、2027 上半年全面商业量产。此举确保联发科在旗舰手机天玑 9600 及次世代 AI 加速器领域，保有与 Apple 及 Qualcomm 平起平坐的最先进节点制造实力。</p>
+<h3>🎯 洞察五：成本上升，公司目标是把 2026 毛利率守在 46%</h3>
+<p>毛利率由去年同期的 48.5% 降至 46.1%，公司只说反映部分产品的毛利率变动。供应链吃紧推高成本，首席财务官顾大为表示，2026 全年目标是维持约 46%，做法是依盈利能力分配产能，并对部分产品转嫁成本。这是目标，不是保证。</p>
 </div>
 
 ---
 
-## 3. 🛡️ 护城河与 Q1 2026 展望
+## 3. 🛡️ 护城河与 Q1 2026 指引
 
 <div class="sb">
-<h3>🏰 核心护城河：全球第二大手机 SoC 生态、全大核架构与云端 ASIC 延伸</h3>
-<p>联发科坐拥 Android 阵营近 40% 的出货量份额，通过紧密绑定台积电先进产能与高性价比研发效率，建立极高切换成本；结盟 NVIDIA 打造次世代车载智能座舱与数据中心 ASIC，进一步构筑跨领域从边缘到云端的 IP 护城河。</p>
+<h3>🏰 核心护城河：研发规模与跨产品线的通信技术</h3>
+<p>2025 全年研发费用 1,483.1 亿元，占营收 24.9%。公司称自己是少数完成台积电 2 纳米芯片设计定案的业者之一，并把 5G、Wi-Fi 7 等通信技术用在手机、平板、电视与宽带产品。弱点是手机仍占营收 59%，需求受内存价格影响。</p>
 </div>
 
-### Q1 2026 运营指引（官方公布）
+### Q1 2026 指引（公司公布，NT$ 百万）
 
 <div class="sw"><table>
-<thead><tr><th>指引运营指标</th><th>Q1 2026 指引区间</th><th>中值</th><th>QoQ / YoY 预估</th><th>达成信号与点评</th></tr></thead>
+<thead><tr><th>指标</th><th>指引区间</th><th>中位数</th><th>和实际比较</th></tr></thead>
 <tbody>
-<tr><td><b>合并营业收入 (NT$M)</b></td><td>141,200 – 150,200</td><td><b>145,700</b></td><td>-3.0% QoQ / +9.2% YoY</td><td class="good">🟢 传统手机淡季下表现优于往年历史平均</td></tr>
-<tr><td><b>合并毛利率 (GM%)</b></td><td>46.0% ± 1.5%</td><td><b>46.0%</b></td><td>持平至微减</td><td class="warn">🟡 内存原厂持续调价，毛利率维持筑底</td></tr>
-<tr><td><b>营业费用率 (OpEx%)</b></td><td>28.0% ± 2.0%</td><td><b>28.0%</b></td><td>+1.5pp</td><td class="good">🟢 维持高额先进制程研发，支撑 ASIC 开案</td></tr>
-<tr><td><b>数据中心 ASIC 营收预估</b></td><td><b>> US$1.0B (全年)</b></td><td>US$1.0B</td><td>首年破百亿台币</td><td class="good">🟢 下半年北美 CSP 客户出货放量确立</td></tr>
+<tr><td><b>营收</b></td><td>141,200 – 150,200</td><td><b>145,700</b></td><td>环比减 6% 到持平；同比减 2% 到 8%</td></tr>
+<tr><td><b>毛利率</b></td><td>46% ± 1.5%</td><td><b>46%</b></td><td>Q4 为 46.1%</td></tr>
+<tr><td><b>营业费用率</b></td><td>31% ± 2%</td><td><b>31%</b></td><td>Q4 为 31.6%</td></tr>
 </tbody></table></div>
+
+> 📌 指引汇率假设 1 美元兑 31.2 元新台币。以中位数计，Q1 营业利润率约 15%（46% 减 31%，本文推算）。
 
 ---
 
 ## 4. ⚠️ 风险提示
 
-<h3 class="risk-red">🔴 高风险（High Risk）</h3>
+<h3 class="risk-red">🔴 高风险</h3>
 <div class="sb rh"><ul>
-<li><b>内存涨价持续压制毛利率</b>：若 DRAM/NAND 报价持续大涨且手机品牌无法传导，将迫使联发科 2026 毛利率跌破 45% 心理防线。</li>
-<li><b>Qualcomm 在中高端市场杀价反扑</b>：高通若针对中端骁龙芯片发动价格战以阻击天玑渗透，将对联发科出货动能造成利润挤压。</li>
+<li><b>手机需求转弱</b>：手机占营收 59%，公司预告 Q1 明显环比下滑，并说 2026 年终端需求会受内存涨价冲击。</li>
+<li><b>毛利率下滑</b>：一年内由 48.5% 降至 46.1%，能否守住 46% 取决于成本能否转嫁。</li>
 </ul></div>
 
-<h3 class="risk-gold">🟡 中风险（Medium Risk）</h3>
+<h3 class="risk-gold">🟡 中风险</h3>
 <div class="sb rm"><ul>
-<li><b>全球智能手机换机周期持续拉长</b>：全球宏观经济若未如期复苏，恐压制大众市场换机意愿，影响主流天玑芯片拉货力度。</li>
-<li><b>ASIC 先进封装 CoWoS 配额竞争</b>：台积电先进封装产能若受云巨头排挤，可能导致下半年 ASIC 交付进度递延。</li>
+<li><b>费用增速</b>：Q4 营业费用环比增 8.0%，高于营收的 5.7%；Q1 费用率指引仍有 31%。</li>
+<li><b>ASIC 执行风险</b>：2027 年的营收规模要靠少数项目如期量产。</li>
 </ul></div>
 
-<h3 class="risk-green">🟢 低风险／潜在机会（Low Risk / Opportunity）</h3>
+<h3 class="risk-green">🟢 低风险／潜在机会</h3>
 <div class="sb rl"><ul>
-<li><b>AI PC 与车载智能座舱爆发</b>：与 NVIDIA 合作开发的边缘 AI PC 处理器出货放量，有望提前打开百亿新蓝海市场。</li>
-<li><b>高股息率下行保护</b>：稳定派发 80%–85% 现金股息，隐含股息率维持在 4%–5%，深受机构投资者长期资金青睐。</li>
+<li><b>现金充裕</b>：现金及流动金融资产 2,477.1 亿元，短期借款只有 9.4 亿元。</li>
+<li><b>非手机业务</b>：公司预估不计 ASIC，智能设备平台 2026 年仍会稳健增长。</li>
 </ul></div>
 
 ---
 
 ## 5. 📊 估值观察
 
-### 估值指标与全球 IC 设计同业横向对照（Peer Comparison）
+### 估值指标（以 2026/2/4 收盘价计）
 
 <div class="sw"><table>
-<thead><tr><th>企业名称 (代码)</th><th>总市值 (US$B)</th><th>TTM PE</th><th>Forward PE</th><th>毛利率 (GM%)</th><th>核心受益产品与成长催化剂</th></tr></thead>
+<thead><tr><th>指标</th><th>数值</th><th>点评</th></tr></thead>
 <tbody>
-<tr><td><b>联发科 (2454.TW)</b></td><td><b>68.5</b></td><td><b>19.8x</b></td><td><b>16.5x</b></td><td><b>47.5%</b></td><td class="good">🟢 天玑高端市占创新高、NVIDIA 合作 ASIC</td></tr>
-<tr><td><b>Qualcomm (QCOM)</b></td><td>172.0</td><td>15.8x</td><td>14.2x</td><td>55.6%</td><td class="good">🟢 车载与 PC 芯片放量、专利授权金字招牌</td></tr>
-<tr><td><b>Broadcom (AVGO)</b></td><td>820.0</td><td>34.5x</td><td>24.8x</td><td>62.5%</td><td class="good">🟢 定制云端 ASIC 龙头、VMware 协同效应发酵</td></tr>
-<tr><td><b>NVIDIA (NVDA)</b></td><td>3,550.0</td><td>48.2x</td><td>32.5x</td><td>74.5%</td><td class="good">🟢 全球 AI 算力基础设施霸主、GB200 放量</td></tr>
-<tr><td><b>台积电 (2330.TW)</b></td><td>890.0</td><td>22.8x</td><td>19.8x</td><td>66.4%</td><td class="good">🟢 独家晶圆代工与 CoWoS 先进封装战略伙伴</td></tr>
+<tr><td><b>收盘价</b></td><td>NT$1,800</td><td>—</td></tr>
+<tr><td><b>市值（估算）</b></td><td>NT$2.89 万亿</td><td>16.04 亿股</td></tr>
+<tr><td><b>市盈率</b></td><td>27.2x</td><td>EPS 66.16</td></tr>
+<tr><td><b>市销率</b></td><td>4.8x</td><td>—</td></tr>
+<tr><td><b>市净率</b></td><td>7.2x</td><td>以归母权益计</td></tr>
+<tr><td><b>现金股息率</b></td><td>3.0%</td><td>最近两次派息 25.0＋29.0 元</td></tr>
+<tr><td><b>自由现金流收益率</b></td><td>5.1%</td><td>—</td></tr>
 </tbody></table></div>
 
-> 📌 **同业估值解析**：联发科目前 16.5x 的 Forward PE 处于历史中低水平，显著低于 Broadcom（24.8x）与台股 AI 权重族群，主因市场仍将其视为周期性手机芯片股。一旦 2026 下半年数据中心 ASIC 营收放量（全年破 10 亿美元），其估值市盈率有望迎来从“手机股 16x”向“ASIC 设计服务股 22x–25x”的重大重估（Re-rating）。
+> 📌 倍数都以 2025 全年数字计算（本文推算）。股数＝股本 160.39 亿元÷面额 10 元。股价取自 Yahoo Finance，未复权。法说会在 2/4 收盘后举行，收盘价尚未反映财报。
+
+> 📅 **事后回顾（2026/12 补记）**：正文只使用 2026/2/4 当时公开的信息。公司 2/26 决议 2025 下半年股利 24.5 元，加上上半年 29.0 元，全年 53.5 元，比 2024 年的 54.0 元少。审计后年报列出三名客户各占 2025 年营收 10% 以上，合计约 39%。2026 Q1 到 Q3 营收依次为 1,491.5 亿、1,521.8 亿、1,680.6 亿元，EPS 为 15.17、15.28、17.50 元，毛利率为 46.3%、46.2%、46.3%（公开信息观测站）。
 
 ---
 
 ## 6. 📋 关键观察
 
-- **全年营收创纪录**：2025 全年营收近 5,960 亿台币，EPS NT$66.16，高端天玑 9500 成功巩固 Android 旗舰阵营版图。
-- **毛利率筑底成形**：46.1% 虽为 19 季新低，但管理层展现强大调价与产能纪律，预估 2026 年毛利率稳定在 46% 区间。
-- **跨入数据中心百亿蓝海**：与 NVIDIA 结盟的 GB10 芯片带动 ASIC 业务，2026 年破 10 亿美元、2027 年迈向数十亿美元。
-- **2nm 技术定案保持领先**：率先完成台积电 2nm SoC Tape-out，技术代差紧咬美系巨头，彻底撕下“二线芯片商”标签。
-- **估值具备高度重估空间**：16.5x Forward PE 兼具 4% 以上现金股息率，为半导体板块中兼具防御性与 AI 转型爆发力的标的。
+- **手机创新高**：环比增 18%、占营收 59%，但公司预告 Q1 明显下滑。
+- **利润没有同步**：营业利润环比减 1.5%，营业利润率 14.5%。
+- **毛利率 46.1%**：同比减 2.4pp，公司 2026 年目标是守住约 46%。
+- **ASIC 时间表**：2026 年超过 10 亿美元，2027 年达数十亿美元。
+- **后续观察**：Q1 手机环比降幅、费用率能否回到 31%。
 
-> 💡 **一句话总结**：联发科成功以天玑 9500 在高端手机立威，并携手 NVIDIA 以数据中心 ASIC 打开第二条百亿美元成长曲线，毛利率筑底后估值重估蓄势待发。
+> 💡 **一句话总结**：联发科 Q4 靠手机旺季撑起营收，利润却被毛利率与研发费用拖住；2026 年要看 ASIC 能否补上手机的缺口。
 
 <div class="disc">
-<b>免责声明与版权声明</b><br>
-本报告所载的数据、图表及观点仅供研究参考，不构成任何形式的买卖建议、投资要约或法律意见。财务数据取自联发科技官方财务报告（公开信息观测站）及业绩会披露信息，半导体景气与终端需求具周期性波动，投资者应独立评估风险并自负盈亏。版权所有，转载请注明出处。
+<b>免责声明（Disclaimer）</b>：本报告仅为客观的财务数据整理与产业战略分析，不构成任何证券的买入、卖出或持有建议，也不提供目标价预测。投资者应独立判断并自负投资风险。<br><br>
+<b>资料来源（Sources）</b>：联发科 2025 Q4 新闻稿、财务报表、法说会逐字稿（mediatek.com，2026-02-04）；联发科 2025 年合并财务报告（审计版，仅用于核对与事后回顾）；公开信息观测站重大信息（2026-02-26 股利分派）与 2026 各季财报；Yahoo Finance 股价（2454.TW，2026-02-04）。
 </div>
