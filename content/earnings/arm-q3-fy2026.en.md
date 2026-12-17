@@ -79,7 +79,7 @@ draft: false
 <tr><td><b>9M related-party revenue</b></td><td><b>1,088</b></td><td>601</td><td class="warn">🟡 Up 81% YoY</td></tr>
 </tbody></table></div>
 
-> 📌 **Financial quality**: Q3 free cash flow fell 52% YoY to $169M due to R&D investment and working capital swings, though trailing 12-month FCF of $893M was still up 56% YoY. Arm carries no bank borrowings or corporate bonds.
+> 📌 **Financial quality**: Q3 free cash flow fell 52% YoY to $169M as capital spending rose from $63M to $179M and operating cash flow fell by $58M, though trailing 12-month FCF of $893M was still up 56% YoY. Arm carries no bank borrowings or corporate bonds.
 
 ---
 
@@ -102,7 +102,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 4: R&D jumps 46%, cutting operating margin by 4pp</h3>
-<p>Non-GAAP R&D surged 46% YoY to $512M due to engineering headcount growth; Non-GAAP operating expenses rose 37% YoY—outpacing 26% revenue growth—and pulled Non-GAAP operating margin down from 45.0% to 40.7%. GAAP operating margin was 14.9% as stock-based compensation drove GAAP net income down 12% YoY, while Non-GAAP EPS of $0.43 still rose 10% YoY and topped guidance.</p>
+<p>Non-GAAP R&D surged 46% YoY to $512M due to engineering headcount growth; Non-GAAP operating expenses rose 37% YoY—outpacing 26% revenue growth—and pulled Non-GAAP operating margin down from 45.0% to 40.7%. GAAP operating margin was 14.9% as lower equity investment gains and other non-operating income took GAAP net income down 12% YoY, while Non-GAAP EPS of $0.43 still rose 10% YoY and topped guidance.</p>
 </div>
 
 <div class="sb">
@@ -153,7 +153,7 @@ draft: false
 
 <h3 class="risk-green">🟢 Low Risk / Opportunity</h3>
 <div class="sb rl"><ul>
-<li><b>Data center expansion</b>: Data center royalties grew triple digits, with share at top hyperscalers nearing 50%.</li>
+<li><b>Data center expansion</b>: Data center royalties grew triple digits, with share at top hyperscalers expected to reach nearly 50%.</li>
 <li><b>CSS lifts royalty rates</b>: 21 CSS licenses signed, with all top 4 Android OEMs shipping.</li>
 </ul></div>
 
@@ -184,7 +184,7 @@ draft: false
 <thead><tr><th>Topic</th><th>Bull view</th><th>Bear view</th><th>This quarter's evidence</th></tr></thead>
 <tbody>
 <tr><td><b>Royalties</b></td><td>Quarterly record</td><td>Handset cycle</td><td class="good">🟢 +27%</td></tr>
-<tr><td><b>Data Center</b></td><td>Triple-digit growth</td><td>Still a small base</td><td class="good">🟢 Share near 50%</td></tr>
+<tr><td><b>Data Center</b></td><td>Triple-digit growth</td><td>Still a small base</td><td class="good">🟢 Share expected near 50%</td></tr>
 <tr><td><b>Margins</b></td><td>Gross margin 98%</td><td>R&D surge</td><td class="warn">🟡 Op. margin 40.7%</td></tr>
 <tr><td><b>Licensing</b></td><td>ACV +28%</td><td>RPO -8%</td><td class="warn">🟡 Lumpy timing</td></tr>
 <tr><td><b>Guidance</b></td><td>Q4 +18% QoQ</td><td>YoY slowing</td><td class="good">🟢 EPS 0.58</td></tr>

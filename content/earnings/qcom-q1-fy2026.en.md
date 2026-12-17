@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q2 Revenue Guide</div><div class="value">$10.2–11.0B</div><div class="change dn">Memory shortage</div></div>
 </div>
 
-> 📌 **Basis**: This is an older article refreshed in 2026/11 to the v3.0 format. Figures were rechecked against Qualcomm's SEC Form 8-K press release filed 2026/2/4 (U.S. GAAP, in $ millions). The prior version stated Q2 revenue guidance as $10.3B–$11.2B (actually $10.2B–$11.0B) and listed "Q2 gross margin 55–57%" and other items absent from the release, which were corrected or removed. Qualcomm's fiscal year ends in late September; FY26 Q1 ended 2025/12/28. Remarks are from the press release. Share prices are from Yahoo Finance.
+> 📌 **Basis**: This is an older article refreshed in 2026/11 to the v3.0 format. Figures were rechecked against Qualcomm's SEC Form 8-K press release filed 2026/2/4 (U.S. GAAP, in $ millions). The prior version stated Q2 revenue guidance as $10.3B–$11.2B (actually $10.2B–$11.0B) and listed "Q2 gross margin 55–57%" and other items absent from the release, which were corrected or removed. Qualcomm's fiscal year ends in late September; FY26 Q1 ended 2025/12/28. Remarks are from the press release. Share prices are from Yahoo Finance. **Correction (2026/12/17)**: The first version attributed the whole $2.8B goodwill increase and $1.09B acquisition outflow to Alphawave. Per the 10-Q, Alphawave accounted for $2.21B of goodwill and $0.30B of cash.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -73,7 +73,7 @@ draft: false
 <tr><td><b>Cash & marketable securities</b></td><td><b>11,822</b></td><td>10,155</td><td class="good">🟢 Up $1.7B QoQ</td></tr>
 <tr><td><b>Accounts receivable</b></td><td><b>4,153</b></td><td>4,315</td><td>Down 3.8% QoQ</td></tr>
 <tr><td><b>Inventory</b></td><td><b>6,665</b></td><td>6,526</td><td>Up 2.1% QoQ</td></tr>
-<tr><td><b>Goodwill</b></td><td><b>14,183</b></td><td>11,358</td><td class="warn">🟡 Alphawave added</td></tr>
+<tr><td><b>Goodwill</b></td><td><b>14,183</b></td><td>11,358</td><td class="warn">🟡 $2.21B from Alphawave</td></tr>
 <tr><td><b>Long-term debt</b></td><td><b>14,817</b></td><td>14,811</td><td>Flat</td></tr>
 <tr><td><b>Stockholders' equity</b></td><td><b>23,073</b></td><td>21,206</td><td class="good">🟢 Up 8.8% QoQ</td></tr>
 <tr><td><b>Q1 operating cash flow</b></td><td><b>4,965</b></td><td>4,587 a year ago</td><td class="good">🟢 Up 8.2% YoY</td></tr>
@@ -81,7 +81,7 @@ draft: false
 <tr><td><b>Q1 capital returns</b></td><td><b>3,600</b></td><td>Dividends $950M</td><td>15M shares repurchased</td></tr>
 </tbody></table></div>
 
-> 📌 **Financial quality**: Free cash flow = $4.965B operating cash flow − $549M capex (our calculation). Restricted cash of $2.32B at end-September fell to zero by quarter-end; net acquisitions and other investing cash outflows of $1.09B mainly reflect closing the Alphawave deal. Equity = $53.03B total assets − $29.96B total liabilities.
+> 📌 **Financial quality**: Free cash flow = $4.965B operating cash flow − $549M capex (our calculation). Restricted cash of $2.32B at end-September fell to zero by quarter-end; net acquisitions and other investing cash outflows were $1.09B; cash paid for Alphawave was only $0.30B, with most of the rest for four other acquisitions (10-Q). Equity = $53.03B total assets − $29.96B total liabilities.
 
 ---
 
@@ -104,7 +104,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 4: Alphawave acquisition closes, expanding into data centers</h3>
-<p>Qualcomm closed its acquisition of Alphawave Semi during the quarter, which the release said will accelerate expansion into data centers; goodwill rose $2.8B QoQ alongside $1.09B in net acquisition and investing cash outflows. Alphawave sits in non-reportable data center operations and is included in Q2 guidance. SG&A rose 20% YoY and R&D rose 10%, pulling operating margin down from 30.5% to 27.5%.</p>
+<p>Qualcomm closed its acquisition of Alphawave Semi during the quarter, which the release said will accelerate expansion into data centers; the price was about $2.3B, of which about $1.8B was paid in stock. Goodwill rose $2.8B QoQ, $2.21B of it from Alphawave. Alphawave sits in non-reportable data center operations and is included in Q2 guidance. SG&A rose 20% YoY and R&D rose 10%, pulling operating margin down from 30.5% to 27.5%.</p>
 </div>
 
 <div class="sb">
@@ -150,7 +150,7 @@ draft: false
 <h3 class="risk-gold">🟡 Medium Risk</h3>
 <div class="sb rm"><ul>
 <li><b>Margin compression</b>: Gross margin slipped 1.2pp YoY and operating margin dropped from 30.5% to 27.5%.</li>
-<li><b>M&A integration</b>: Alphawave added $2.8B in goodwill while data center expansion remains early-stage.</li>
+<li><b>M&A integration</b>: Alphawave added $2.21B in goodwill and four other deals added $0.61B, while data center expansion remains early-stage.</li>
 <li><b>Expense growth</b>: SG&A grew 20% YoY and R&D 10%, outpacing revenue.</li>
 </ul></div>
 
@@ -203,7 +203,7 @@ draft: false
 - **Record revenue**: Revenue reached $12.25B (+5%), with Non-GAAP EPS of $3.50 at the top of guidance.
 - **Strong automotive**: Automotive reached $1.10B (+15%), above $1B for two straight quarters, while IoT rose 9% YoY.
 - **Memory headwind**: Industry memory shortages weigh on handset customers, putting Q2 guidance down ~3% YoY.
-- **Data center push**: Closed Alphawave acquisition, adding $2.8B to goodwill.
+- **Data center push**: Closed the Alphawave acquisition; goodwill rose $2.8B in total, $2.21B of it from Alphawave.
 - **Steady returns**: $3.6B returned in Q1, share count down 3.8% YoY, ~2.6% dividend yield.
 
 > 💡 **Bottom line**: Qualcomm delivered record revenue and automotive results, but memory shortages prompted handset customers to pull back, turning Q2 guidance negative YoY and sending shares down 8.5% on day one.

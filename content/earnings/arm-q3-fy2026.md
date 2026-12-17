@@ -78,7 +78,7 @@ draft: false
 <tr><td><b>前三季關係人營收</b></td><td><b>1,088</b></td><td>601</td><td class="warn">🟡 年增 81%</td></tr>
 </tbody></table></div>
 
-> 📌 **財務品質**：Q3 自由現金流 1.69 億、年減 52%，研發投入與營運資金變化使季度現金流波動；近 12 個月自由現金流 8.93 億仍年增 56%。Arm 沒有銀行借款或公司債。
+> 📌 **財務品質**：Q3 自由現金流 1.69 億、年減 52%，主因是不動產與設備支出由 0.63 億增到 1.79 億，營業現金流也減少 0.58 億；近 12 個月自由現金流 8.93 億仍年增 56%。Arm 沒有銀行借款或公司債。
 
 ---
 
@@ -101,7 +101,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 洞察四：研發增 46%，營益率降 4 個百分點</h3>
-<p>Non-GAAP 研發 5.12 億、年增 46%，股東信說是增加工程人力；Non-GAAP 營業費用年增 37%，快於營收的 26%，Non-GAAP 營益率由 45.0% 降到 40.7%。GAAP 營益率 14.9%，股權獎酬使 GAAP 淨利年減 12%，但 Non-GAAP EPS 0.43 美元仍年增 10%、高於財測。</p>
+<p>Non-GAAP 研發 5.12 億、年增 46%，股東信說是增加工程人力；Non-GAAP 營業費用年增 37%，快於營收的 26%，Non-GAAP 營益率由 45.0% 降到 40.7%。GAAP 營益率 14.9%，股權投資收益與其他業外收入減少，使 GAAP 淨利年減 12%，但 Non-GAAP EPS 0.43 美元仍年增 10%、高於財測。</p>
 </div>
 
 <div class="sb">
@@ -152,7 +152,7 @@ draft: false
 
 <h3 class="risk-green">🟢 低風險／潛在機會（Low Risk / Opportunity）</h3>
 <div class="sb rl"><ul>
-<li><b>資料中心擴張</b>：資料中心權利金三位數成長，超大型雲端佔比接近 50%。</li>
+<li><b>資料中心擴張</b>：資料中心權利金三位數成長，公司預估在頂級超大型雲端的佔比將接近 50%。</li>
 <li><b>CSS 提升權利金率</b>：21 個 CSS 授權，前四大 Android 廠出貨。</li>
 </ul></div>
 
@@ -183,7 +183,7 @@ draft: false
 <thead><tr><th>議題</th><th>多方看法</th><th>空方看法</th><th>本季證據</th></tr></thead>
 <tbody>
 <tr><td><b>權利金</b></td><td>單季新高</td><td>手機週期</td><td class="good">🟢 +27%</td></tr>
-<tr><td><b>資料中心</b></td><td>三位數成長</td><td>基期仍小</td><td class="good">🟢 佔比近 50%</td></tr>
+<tr><td><b>資料中心</b></td><td>三位數成長</td><td>基期仍小</td><td class="good">🟢 佔比預估近 50%</td></tr>
 <tr><td><b>獲利率</b></td><td>毛利率 98%</td><td>研發大增</td><td class="warn">🟡 營益率 40.7%</td></tr>
 <tr><td><b>授權</b></td><td>ACV +28%</td><td>RPO -8%</td><td class="warn">🟡 時點波動</td></tr>
 <tr><td><b>財測</b></td><td>Q4 季增 18%</td><td>年增放緩</td><td class="good">🟢 EPS 0.58</td></tr>

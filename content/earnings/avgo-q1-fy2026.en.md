@@ -80,7 +80,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 3: AI starts diluting gross margin; cost control makes up for it</h3>
-<p>Non-GAAP gross margin was 77.0%, 2.1pp below last year's 79.1% and 0.9pp below last quarter's 77.9%, as custom accelerators carry lower margins than software and traditional chips. But non-GAAP operating expenses rose only 3.8%, so operating margin actually rose from 65.9% to 66.4%. The CFO said: <b>"In Q2 we expect revenue growth to increase 47% year-over-year to $22.0 billion, with adjusted EBITDA of 68%."</b></p>
+<p>Non-GAAP gross margin was 77.0%, 2.1pp below last year's 79.1% and 0.9pp below last quarter's 77.9%, as semiconductors made up more of revenue; the 10-Q says their gross margins are generally lower than software. But non-GAAP operating expenses rose only 3.8%, so operating margin actually rose from 65.9% to 66.4%. The CFO said: <b>"In Q2 we expect revenue growth to increase 47% year-over-year to $22.0 billion, with adjusted EBITDA of 68%."</b></p>
 </div>
 
 <div class="sb">
@@ -89,8 +89,8 @@ draft: false
 </div>
 
 <div class="sb">
-<h3>🎯 Insight 5: Inventory up 30% QoQ, stocking up for a Q2 shipment surge</h3>
-<p>Inventory rose from $2.27B to $2.96B, up 30% QoQ, and receivables rose 18% QoQ, both faster than revenue's 7% QoQ growth. Given Q2 revenue guidance of +47% YoY and AI revenue up about 27% QoQ, the stocking is for next quarter's heavy shipments, not unsold goods. What to watch is whether Q2 revenue arrives as planned and brings inventory days back down.</p>
+<h3>🎯 Insight 5: Inventory up 30% QoQ, faster than revenue's 7%</h3>
+<p>Inventory rose from $2.27B to $2.96B, up 30% QoQ, and receivables rose 18% QoQ, both faster than revenue's 7% QoQ growth. Given Q2 revenue guidance of +47% YoY and AI revenue up about 27% QoQ, the inventory build is consistent with higher sales ahead, but the company gave no reason for it. What to watch is whether Q2 revenue arrives as planned and brings inventory days back down.</p>
 </div>
 
 ---
@@ -99,7 +99,7 @@ draft: false
 
 <div class="sb">
 <h3>🏰 Core moat: custom AI accelerators + enterprise software</h3>
-<p>Broadcom designs custom AI accelerators for large cloud customers and supplies AI networking chips, and customers who adopt them tend to stay for several generations; infrastructure software such as VMware provides steady subscription cash flow. Together they let the company achieve a 66% operating margin on about $2B of non-GAAP operating expenses per quarter.</p>
+<p>Broadcom designs custom AI accelerators for large cloud customers and supplies AI networking chips; infrastructure software such as VMware provides steady subscription cash flow. Together they let the company achieve a 66% operating margin on about $2B of non-GAAP operating expenses per quarter.</p>
 </div>
 
 ### FY26 Q2 Official Guidance
@@ -186,7 +186,7 @@ draft: false
 - **Non-AI stalling**: Software +1% and non-AI semiconductors flat, so revenue growth comes almost entirely from AI.
 - **Gross margin slipping**: Non-GAAP gross margin of 77.0% (-2.1pp), with cost control lifting operating margin to 66.4%.
 - **Big shareholder returns**: Dividends plus buybacks of $10.9B exceeded free cash flow, and a new $10B buyback program was announced.
-- **Q2 acceleration**: Revenue guidance of $22B (+47%) and AI of $10.7B, with inventory up 30% QoQ to prepare for shipments.
+- **Q2 acceleration**: Revenue guidance of $22B (+47%) and AI of $10.7B; inventory rose 30% QoQ with no reason given.
 
 > 💡 **Bottom line**: This quarter Broadcom proved that demand for custom AI chips is even stronger than it expected, but also exposed that its business outside AI has stopped growing; this is a company increasingly dependent on a few AI customers.
 

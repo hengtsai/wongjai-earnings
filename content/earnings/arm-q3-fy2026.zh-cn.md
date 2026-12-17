@@ -79,7 +79,7 @@ draft: false
 <tr><td><b>前三季关联方营收</b></td><td><b>1,088</b></td><td>601</td><td class="warn">🟡 同比增 81%</td></tr>
 </tbody></table></div>
 
-> 📌 **财务质量**：Q3 自由现金流 1.69 亿、同比减 52%，研发投入与营运资金变化使季度现金流波动；近 12 个月自由现金流 8.93 亿仍同比增 56%。Arm 没有银行借款或公司债。
+> 📌 **财务质量**：Q3 自由现金流 1.69 亿、同比减 52%，主因是不动产与设备支出由 0.63 亿增到 1.79 亿，经营现金流也减少 0.58 亿；近 12 个月自由现金流 8.93 亿仍同比增 56%。Arm 没有银行借款或公司债。
 
 ---
 
@@ -102,7 +102,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 洞察四：研发增 46%，营业利润率降 4 个百分点</h3>
-<p>Non-GAAP 研发 5.12 亿、同比增 46%，股东信称是增加工程人力；Non-GAAP 营业费用同比增 37%，快于营收的 26%，Non-GAAP 营业利润率由 45.0% 降至 40.7%。GAAP 营业利润率 14.9%，股权激励使 GAAP 净利润同比减 12%，但 Non-GAAP EPS 0.43 美元仍同比增 10%、高于指引。</p>
+<p>Non-GAAP 研发 5.12 亿、同比增 46%，股东信称是增加工程人力；Non-GAAP 营业费用同比增 37%，快于营收的 26%，Non-GAAP 营业利润率由 45.0% 降至 40.7%。GAAP 营业利润率 14.9%，股权投资收益与其他营业外收入减少，使 GAAP 净利润同比减 12%，但 Non-GAAP EPS 0.43 美元仍同比增 10%、高于指引。</p>
 </div>
 
 <div class="sb">
@@ -153,7 +153,7 @@ draft: false
 
 <h3 class="risk-green">🟢 低风险／潜在机会（Low Risk / Opportunity）</h3>
 <div class="sb rl"><ul>
-<li><b>数据中心扩张</b>：数据中心权利金三位数增长，超大规模云厂商占比接近 50%。</li>
+<li><b>数据中心扩张</b>：数据中心权利金三位数增长，公司预估在顶级超大规模云厂商的占比将接近 50%。</li>
 <li><b>CSS 提升权利金率</b>：21 个 CSS 授权，前四大 Android 厂商均已出货。</li>
 </ul></div>
 
@@ -184,7 +184,7 @@ draft: false
 <thead><tr><th>议题</th><th>多方观点</th><th>空方观点</th><th>本季证据</th></tr></thead>
 <tbody>
 <tr><td><b>特许权使用费</b></td><td>单季新高</td><td>手机周期</td><td class="good">🟢 +27%</td></tr>
-<tr><td><b>数据中心</b></td><td>三位数增长</td><td>基数仍小</td><td class="good">🟢 占比近 50%</td></tr>
+<tr><td><b>数据中心</b></td><td>三位数增长</td><td>基数仍小</td><td class="good">🟢 占比预估近 50%</td></tr>
 <tr><td><b>利润率</b></td><td>毛利率 98%</td><td>研发大增</td><td class="warn">🟡 营业利润率 40.7%</td></tr>
 <tr><td><b>授权</b></td><td>ACV +28%</td><td>RPO -8%</td><td class="warn">🟡 时点波动</td></tr>
 <tr><td><b>指引</b></td><td>Q4 环比增 18%</td><td>同比增速放缓</td><td class="good">🟢 EPS 0.58</td></tr>
