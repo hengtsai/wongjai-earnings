@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q4 AI Accelerator Revenue Target</div><div class="value">US$2.5B</div><div class="change up">Shipping since Sept.</div></div>
 </div>
 
-> 📌 **Basis**: Figures are from MediaTek's press release of 2026/10/30 and its Q3 consolidated financial report (TIFRS). Forward-looking comments come from the official call transcript on the company website, and convertible bond terms from the MOPS announcement and the notes to the report. **Correction**: This article was fully rewritten from official documents on 2026/12/17. The original had wrong comparison columns, product group amounts, balance sheet, guidance changes, customer and bond descriptions and valuation, and some wrong quotes; please use this version.
+> 📌 **Basis**: Figures are from MediaTek's press release of 2026/10/30 and its Q3 consolidated financial report (TIFRS). Forward-looking comments come from the official call transcript on the company website, and convertible bond terms from the MOPS announcement and the notes to the report. **Correction**: This article was fully rewritten from official documents on 2026/12/17. The original had wrong comparison columns, product group amounts, balance sheet, guidance changes, customer and bond descriptions and valuation, and some wrong quotes.
 
 ## 1. 📈 Key Figures at a Glance
 

@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY25 Free Cash Flow</div><div class="value">NT$52.8B</div><div class="change up">▲33.7% YoY</div></div>
 </div>
 
-> 📌 **Basis**: Figures are from Delta's audited consolidated financial statements (IFRS), approved by the board on 2026/2/25. Q4 equals full-year 2025 minus the first three quarters and matches the 2/26 analyst meeting slides; segment figures come from those slides. **Correction**: This article was fully rewritten from official documents on 2026/12/17. The original version had wrong figures for revenue, segments, dividend, balance sheet and cash flow; please use this version.
+> 📌 **Basis**: Figures are from Delta's audited consolidated financial statements (IFRS), approved by the board on 2026/2/25. Q4 equals full-year 2025 minus the first three quarters and matches the 2/26 analyst meeting slides; segment figures come from those slides. **Correction**: This article was fully rewritten from official documents on 2026/12/17. The original version had wrong figures for revenue, segments, dividend, balance sheet and cash flow.
 
 ## 1. 📈 Key Figures at a Glance
 

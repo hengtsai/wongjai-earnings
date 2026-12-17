@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY27 Revenue Guide</div><div class="value">$5.87–5.93B</div><div class="change up">Up 22–23% YoY</div></div>
 </div>
 
-> 📌 **Basis of data**: This is an older article refreshed to the v3.0 format in 2026/11, with figures rechecked against CrowdStrike's SEC Form 8-K press release filed on 2026/3/3 (US GAAP, in $ millions). CrowdStrike's fiscal year ends in late January; FY26 Q4 ended 2026/1/31. The company carried out a 4-for-1 stock split in 2026/7, and share prices and per-share figures here are on a pre-split basis (Yahoo adjusted prices × 4). Quotes come from the press release (the Chinese versions are our translations).
+> 📌 **Basis of data**: This is an older article refreshed to the v3.0 format in 2026/11, with figures rechecked against CrowdStrike's SEC Form 8-K press release filed on 2026/3/3 (US GAAP, in $ millions). CrowdStrike's fiscal year ends in late January; FY26 Q4 ended 2026/1/31. The company carried out a 4-for-1 stock split in 2026/7, and share prices and per-share figures here are on a pre-split basis (Yahoo adjusted prices × 4). Quotes come from the press release (the Chinese versions are our translations). **Correction** (2026/12/17): The original version said Q4 GAAP net income was positive for the first time. That was wrong: GAAP net income for the first three quarters of FY25 was already positive at $73M.
 
 ## 1. 📈 Key Figures at a Glance
 
@@ -37,7 +37,7 @@ draft: false
 <tr><td><b>GAAP subscription gross margin</b></td><td><b>79%</b></td><td>77%</td><td class="good">+2pp</td><td>Non-GAAP 81%</td></tr>
 <tr><td><b>GAAP operating income</b></td><td><b>-6.9</b></td><td>-79.3</td><td class="good">Loss narrowing</td><td>Near breakeven</td></tr>
 <tr><td><b>Non-GAAP operating income</b></td><td><b>325.8</b></td><td>224.8</td><td class="good">+45%</td><td class="good">🟢 Operating margin 24.9%</td></tr>
-<tr><td><b>GAAP net income</b></td><td><b>38.7</b></td><td>-86.3</td><td class="good">Turned profitable</td><td class="good">🟢 First time positive</td></tr>
+<tr><td><b>GAAP net income</b></td><td><b>38.7</b></td><td>-86.3</td><td class="good">Turned profitable</td><td class="good">🟢 Back to profit</td></tr>
 <tr><td><b>Diluted EPS (GAAP / non-GAAP)</b></td><td><b>$0.15/$1.12</b></td><td>-$0.35/$0.81</td><td class="good">Non-GAAP +38%</td><td>—</td></tr>
 <tr><td><b>Ending ARR</b></td><td><b>5,250</b></td><td>About 4,234</td><td class="good">+24%</td><td class="good">🟢 Growth accelerating</td></tr>
 <tr><td><b>Net new ARR</b></td><td><b>330.7</b></td><td>About 225</td><td class="good">+47%</td><td class="good">🟢 Quarterly record</td></tr>
@@ -98,7 +98,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 Insight 3: GAAP profit for the quarter, loss for the year</h3>
-<p>Q4 GAAP operating loss narrowed to $6.9M, GAAP net income was $38.7M — positive for the first time — and non-GAAP operating income was $326M, up 45% YoY. But the full-year GAAP net loss was $163M, wider than last year, mainly because of $1.1B in stock-based compensation, up 27% YoY. The gap between non-GAAP and GAAP remains key to assessing true profitability.</p>
+<p>Q4 GAAP operating loss narrowed to $6.9M, GAAP net income was $38.7M, versus a loss a year earlier, and non-GAAP operating income was $326M, up 45% YoY. But the full-year GAAP net loss was $163M, wider than last year, mainly because of $1.1B in stock-based compensation, up 27% YoY. The gap between non-GAAP and GAAP remains key to assessing true profitability.</p>
 </div>
 
 <div class="sb">
@@ -202,11 +202,11 @@ draft: false
 
 - **ARR accelerating**: Ending ARR of $5.25B, up 24% YoY; Q4 net new ARR hit a record $331M, and the full year topped $1B for the first time.
 - **Platformization**: Falcon Flex ARR of $1.69B, up more than 120% YoY; half of customers use 6 or more modules.
-- **GAAP profit**: Q4 GAAP net income of $38.7M was positive for the first time, but $1.1B of full-year stock-based compensation kept the year in a GAAP loss.
+- **GAAP profit**: Q4 GAAP net income of $38.7M compared with a loss a year earlier, but $1.1B of full-year stock-based compensation kept the year in a GAAP loss.
 - **Strong cash flow**: Full-year free cash flow of $1.24B, deferred revenue up 27% YoY.
 - **Guidance raised**: FY27 ARR of $6.47–6.52B and revenue of $5.87–5.93B; long-term target of $20B ARR in FY36.
 
-> 💡 **Bottom line**: With ARR growth accelerating to 24% and GAAP net income turning positive for the first time, CrowdStrike has put the outage behind it; but a non-GAAP P/E above 100x and $1.1B in stock-based compensation make the valuation highly dependent on continued growth.
+> 💡 **Bottom line**: With ARR growth accelerating to 24% and GAAP net income turning positive, CrowdStrike has put the outage behind it; but a non-GAAP P/E above 100x and $1.1B in stock-based compensation make the valuation highly dependent on continued growth.
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>

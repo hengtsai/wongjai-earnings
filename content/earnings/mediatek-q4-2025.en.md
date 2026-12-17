@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">Q4 Operating Cash Flow</div><div class="value">NT$64.5B</div><div class="change up">▲44.4% YoY</div></div>
 </div>
 
-> 📌 **Basis**: Figures are from MediaTek's press release and consolidated statements of 2026/2/4 (TIFRS, unaudited at release; full-year figures match the later audited report). Forward-looking comments come from the official call transcript on the company website. **Correction**: This article was fully rewritten from official documents on 2026/12/17. The original had wrong figures for operating income, product mix, balance sheet and guidance, and some wrong quotes; please use this version.
+> 📌 **Basis**: Figures are from MediaTek's press release and consolidated statements of 2026/2/4 (TIFRS, unaudited at release; full-year figures match the later audited report). Forward-looking comments come from the official call transcript on the company website. **Correction**: This article was fully rewritten from official documents on 2026/12/17. The original had wrong figures for operating income, product mix, balance sheet and guidance, and some wrong quotes.
 
 ## 1. 📈 Key Figures at a Glance
 

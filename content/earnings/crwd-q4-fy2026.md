@@ -22,7 +22,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY27 營收財測</div><div class="value">US$58.7–59.3億</div><div class="change up">年增 22–23%</div></div>
 </div>
 
-> 📌 **口徑說明**：本文為 2026/11 依 v3.0 格式翻新的舊文，數字已用 CrowdStrike 2026/3/3 提交之 SEC Form 8-K 新聞稿（美國 GAAP，單位百萬美元）重新核對。CrowdStrike 會計年度截至 1 月底，FY26 Q4 截至 2026/1/31。公司 2026/7 進行 1 拆 4 股票分割，本文股價與每股數字皆為分割前口徑（Yahoo 調整後股價 ×4）。引言取自新聞稿，中譯為本文翻譯。
+> 📌 **口徑說明**：本文為 2026/11 依 v3.0 格式翻新的舊文，數字已用 CrowdStrike 2026/3/3 提交之 SEC Form 8-K 新聞稿（美國 GAAP，單位百萬美元）重新核對。CrowdStrike 會計年度截至 1 月底，FY26 Q4 截至 2026/1/31。公司 2026/7 進行 1 拆 4 股票分割，本文股價與每股數字皆為分割前口徑（Yahoo 調整後股價 ×4）。引言取自新聞稿，中譯為本文翻譯。 **更正**（2026/12/17）：原版寫 Q4 GAAP 淨利「首度轉正」有誤，FY25 前三季累計 GAAP 淨利為 7,300 萬美元，已是正數。
 
 ## 1. 📈 核心數據速覽
 
@@ -36,7 +36,7 @@ draft: false
 <tr><td><b>GAAP 訂閱毛利率</b></td><td><b>79%</b></td><td>77%</td><td class="good">+2pp</td><td>Non-GAAP 81%</td></tr>
 <tr><td><b>GAAP 營業利益</b></td><td><b>-6.9</b></td><td>-79.3</td><td class="good">虧損收斂</td><td>接近損益兩平</td></tr>
 <tr><td><b>Non-GAAP 營業利益</b></td><td><b>325.8</b></td><td>224.8</td><td class="good">+45%</td><td class="good">🟢 營益率 24.9%</td></tr>
-<tr><td><b>GAAP 淨利</b></td><td><b>38.7</b></td><td>-86.3</td><td class="good">轉盈</td><td class="good">🟢 首度轉正</td></tr>
+<tr><td><b>GAAP 淨利</b></td><td><b>38.7</b></td><td>-86.3</td><td class="good">轉盈</td><td class="good">🟢 虧轉盈</td></tr>
 <tr><td><b>稀釋 EPS（GAAP／Non-GAAP）</b></td><td><b>$0.15／$1.12</b></td><td>-$0.35／$0.81</td><td class="good">Non-GAAP +38%</td><td>—</td></tr>
 <tr><td><b>期末 ARR</b></td><td><b>5,250</b></td><td>約 4,234</td><td class="good">+24%</td><td class="good">🟢 成長加速</td></tr>
 <tr><td><b>淨新增 ARR</b></td><td><b>330.7</b></td><td>約 225</td><td class="good">+47%</td><td class="good">🟢 單季新高</td></tr>
@@ -97,7 +97,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 洞察三：GAAP 單季轉盈，全年仍虧</h3>
-<p>Q4 GAAP 營業虧損收斂到 690 萬，GAAP 淨利 3,870 萬、首度轉正，Non-GAAP 營業利益 3.26 億、年增 45%。但全年 GAAP 淨虧 1.63 億、比去年擴大，主因股權獎酬 11 億、年增 27%。Non-GAAP 與 GAAP 的差距，仍是評估真實獲利的關鍵。</p>
+<p>Q4 GAAP 營業虧損收斂到 690 萬，GAAP 淨利 3,870 萬、由虧轉盈，Non-GAAP 營業利益 3.26 億、年增 45%。但全年 GAAP 淨虧 1.63 億、比去年擴大，主因股權獎酬 11 億、年增 27%。Non-GAAP 與 GAAP 的差距，仍是評估真實獲利的關鍵。</p>
 </div>
 
 <div class="sb">
@@ -201,11 +201,11 @@ draft: false
 
 - **ARR 加速**：期末 ARR 52.5 億、年增 24%，Q4 淨新增 3.31 億創新高，全年首破 10 億。
 - **平台化**：Falcon Flex ARR 16.9 億、年增逾 120%，一半客戶用 6 個以上模組。
-- **GAAP 轉盈**：Q4 GAAP 淨利 3,870 萬首度轉正，但全年股權獎酬 11 億讓 GAAP 仍虧損。
+- **GAAP 轉盈**：Q4 GAAP 淨利 3,870 萬、由虧轉盈，但全年股權獎酬 11 億讓 GAAP 仍虧損。
 - **現金流強**：全年自由現金流 12.4 億、遞延收入年增 27%。
 - **財測上調**：FY27 ARR 64.7–65.2 億、營收 58.7–59.3 億，長期目標 FY36 ARR 200 億。
 
-> 💡 **一句話總結**：CrowdStrike 用加速到 24% 的 ARR 與首度轉正的 GAAP 淨利宣告走出當機陰霾，但逾百倍的 Non-GAAP 本益比與 11 億股權獎酬，讓估值高度依賴成長延續。
+> 💡 **一句話總結**：CrowdStrike 用加速到 24% 的 ARR 與轉盈的 GAAP 淨利宣告走出當機陰霾，但逾百倍的 Non-GAAP 本益比與 11 億股權獎酬，讓估值高度依賴成長延續。
 
 <div class="disc">
 <b>免責聲明（Disclaimer）</b>：本報告僅為客觀財務數據整理與產業戰略分析，不構成任何證券之買入、賣出或持有建議，亦不提供目標價預測。投資人應獨立判斷並自負投資風險。<br><br>

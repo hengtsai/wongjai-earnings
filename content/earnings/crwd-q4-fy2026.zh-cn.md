@@ -23,7 +23,7 @@ draft: false
 <div class="kpi-card"><div class="label">FY27 营收指引</div><div class="value">US$58.7–59.3亿</div><div class="change up">同比增 22–23%</div></div>
 </div>
 
-> 📌 **口径说明**：本文为 2026/11 依 v3.0 格式翻新的旧文，数字已用 CrowdStrike 2026/3/3 提交的 SEC Form 8-K 新闻稿（美国 GAAP，单位百万美元）重新核对。CrowdStrike 会计年度截至 1 月底，FY26 Q4 截至 2026/1/31。公司 2026/7 进行 1 拆 4 股票拆分，本文股价与每股数字均为拆分前口径（Yahoo 调整后股价 ×4）。引言取自新闻稿，中译为本文翻译。
+> 📌 **口径说明**：本文为 2026/11 依 v3.0 格式翻新的旧文，数字已用 CrowdStrike 2026/3/3 提交的 SEC Form 8-K 新闻稿（美国 GAAP，单位百万美元）重新核对。CrowdStrike 会计年度截至 1 月底，FY26 Q4 截至 2026/1/31。公司 2026/7 进行 1 拆 4 股票拆分，本文股价与每股数字均为拆分前口径（Yahoo 调整后股价 ×4）。引言取自新闻稿，中译为本文翻译。 **更正**（2026/12/17）：原版写 Q4 GAAP 净利润“首次转正”有误，FY25 前三季累计 GAAP 净利润为 7,300 万美元，已是正数。
 
 ## 1. 📈 核心数据速览
 
@@ -37,7 +37,7 @@ draft: false
 <tr><td><b>GAAP 订阅毛利率</b></td><td><b>79%</b></td><td>77%</td><td class="good">+2pp</td><td>Non-GAAP 81%</td></tr>
 <tr><td><b>GAAP 营业利润</b></td><td><b>-6.9</b></td><td>-79.3</td><td class="good">亏损收窄</td><td>接近盈亏平衡</td></tr>
 <tr><td><b>Non-GAAP 营业利润</b></td><td><b>325.8</b></td><td>224.8</td><td class="good">+45%</td><td class="good">🟢 营业利润率 24.9%</td></tr>
-<tr><td><b>GAAP 净利润</b></td><td><b>38.7</b></td><td>-86.3</td><td class="good">扭亏为盈</td><td class="good">🟢 首次转正</td></tr>
+<tr><td><b>GAAP 净利润</b></td><td><b>38.7</b></td><td>-86.3</td><td class="good">扭亏为盈</td><td class="good">🟢 亏转盈</td></tr>
 <tr><td><b>稀释 EPS（GAAP／Non-GAAP）</b></td><td><b>$0.15／$1.12</b></td><td>-$0.35／$0.81</td><td class="good">Non-GAAP +38%</td><td>—</td></tr>
 <tr><td><b>期末 ARR</b></td><td><b>5,250</b></td><td>约 4,234</td><td class="good">+24%</td><td class="good">🟢 增长加速</td></tr>
 <tr><td><b>净新增 ARR</b></td><td><b>330.7</b></td><td>约 225</td><td class="good">+47%</td><td class="good">🟢 单季新高</td></tr>
@@ -98,7 +98,7 @@ draft: false
 
 <div class="sb">
 <h3>🎯 洞察三：GAAP 单季扭亏，全年仍亏</h3>
-<p>Q4 GAAP 营业亏损收窄到 690 万，GAAP 净利润 3,870 万、首次转正，Non-GAAP 营业利润 3.26 亿、同比增 45%。但全年 GAAP 净亏损 1.63 亿、比去年扩大，主因股权激励 11 亿、同比增 27%。Non-GAAP 与 GAAP 的差距，仍是评估真实盈利的关键。</p>
+<p>Q4 GAAP 营业亏损收窄到 690 万，GAAP 净利润 3,870 万、扭亏为盈，Non-GAAP 营业利润 3.26 亿、同比增 45%。但全年 GAAP 净亏损 1.63 亿、比去年扩大，主因股权激励 11 亿、同比增 27%。Non-GAAP 与 GAAP 的差距，仍是评估真实盈利的关键。</p>
 </div>
 
 <div class="sb">
@@ -202,11 +202,11 @@ draft: false
 
 - **ARR 加速**：期末 ARR 52.5 亿、同比增 24%，Q4 净新增 3.31 亿创新高，全年首次突破 10 亿。
 - **平台化**：Falcon Flex ARR 16.9 亿、同比增逾 120%，一半客户使用 6 个以上模块。
-- **GAAP 扭亏**：Q4 GAAP 净利润 3,870 万首次转正，但全年股权激励 11 亿让 GAAP 仍亏损。
+- **GAAP 扭亏**：Q4 GAAP 净利润 3,870 万、扭亏为盈，但全年股权激励 11 亿让 GAAP 仍亏损。
 - **现金流强劲**：全年自由现金流 12.4 亿、递延收入同比增 27%。
 - **指引上调**：FY27 ARR 64.7–65.2 亿、营收 58.7–59.3 亿，长期目标 FY36 ARR 200 亿。
 
-> 💡 **一句话总结**：CrowdStrike 用加速到 24% 的 ARR 与首次转正的 GAAP 净利润宣告走出宕机阴霾，但逾百倍的 Non-GAAP 市盈率与 11 亿股权激励，让估值高度依赖增长延续。
+> 💡 **一句话总结**：CrowdStrike 用加速到 24% 的 ARR 与扭亏的 GAAP 净利润宣告走出宕机阴霾，但逾百倍的 Non-GAAP 市盈率与 11 亿股权激励，让估值高度依赖增长延续。
 
 <div class="disc">
 <b>免责声明（Disclaimer）</b>：本报告仅为客观的财务数据整理与产业战略分析，不构成任何证券的买入、卖出或持有建议，也不提供目标价预测。投资者应独立判断并自负投资风险。<br><br>
