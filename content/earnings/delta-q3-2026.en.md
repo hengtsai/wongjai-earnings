@@ -67,10 +67,10 @@ draft: false
 <div class="sw"><table>
 <thead><tr><th>Metric</th><th>2026/9/30</th><th>2025/12/31</th><th>Comment</th></tr></thead>
 <tbody>
-<tr><td><b>Cash & cash equivalents</b></td><td><b>209,022.7</b></td><td>151,172.2</td><td class="good">🟢 Up NT$57.8B</td></tr>
+<tr><td><b>Cash & cash equivalents</b></td><td><b>209,022.7</b></td><td>151,172.2</td><td class="good">🟢 Up NT$57.9B</td></tr>
 <tr><td><b>Accounts receivable</b></td><td><b>148,561.3</b></td><td>119,225.0</td><td>+25%</td></tr>
 <tr><td><b>Inventory</b></td><td><b>168,202.4</b></td><td>101,478.3</td><td class="warn">🟡 +66%</td></tr>
-<tr><td><b>Borrowings + corporate bonds</b></td><td><b>84,163.9</b></td><td>59,067.4</td><td>Net cash NT$124.9B</td></tr>
+<tr><td><b>Borrowings + corporate bonds</b></td><td><b>84,164.0</b></td><td>59,067.4</td><td>Net cash NT$124.9B</td></tr>
 <tr><td><b>Equity attributable to parent</b></td><td><b>318,197.3</b></td><td>268,058.0</td><td>—</td></tr>
 <tr><td><b>9M operating cash flow</b></td><td><b>90,156.9</b></td><td>Last year 60,317.2</td><td class="good">🟢 +49%</td></tr>
 <tr><td><b>9M capex</b></td><td><b>44,878.0</b></td><td>Last year 29,523.2</td><td>Capacity Expansion</td></tr>
@@ -113,7 +113,7 @@ draft: false
 
 <div class="sb">
 <h3>🏰 Core moat: power efficiency and scale</h3>
-<p>Delta is the world's leading power supply maker, with years of accumulated expertise in high-efficiency power and thermal technology and customers across cloud and industrial markets. R&D spending is 8.3% of revenue, NT$45.8B over the first nine months, continually strengthening its technology; scale lets the expense ratio fall as revenue grows.</p>
+<p>Delta's main businesses are Power Electronics, Infrastructure, Automation and Mobility; in Q3 Power Electronics was 54% of revenue and Infrastructure 33%. R&D spending is 8.3% of revenue, NT$45.8B over the first nine months, continually strengthening its technology; scale lets the expense ratio fall as revenue grows.</p>
 </div>
 
 ### Operating Metrics (no company guidance)
@@ -129,7 +129,7 @@ draft: false
 <tr><td><b>Guidance</b></td><td><b>Not provided</b></td><td>—</td><td>—</td><td>—</td></tr>
 </tbody></table></div>
 
-> 📌 Q1 figures = first half − Q2 (our estimate): Q1 revenue 159,352.6, gross profit 58,960.9 and operating income 28,417.3 (NT$ millions).
+> 📌 Q1 figures = first half − Q2 (our estimate): Q1 revenue 159,352.7, gross profit 58,960.9 and operating income 28,417.3 (NT$ millions).
 
 ---
 
@@ -145,7 +145,7 @@ draft: false
 <div class="sb rm"><ul>
 <li><b>Falling gross margin</b>: Gross margin has fallen for two straight quarters, down 1.6pp QoQ in Q3.</li>
 <li><b>Non-operating volatility</b>: Other gains and losses turned to a loss, weighing on net income.</li>
-<li><b>Currency</b>: A high share of overseas revenue means NT dollar appreciation would hurt profits.</li>
+<li><b>Currency</b>: Moves in the NT dollar exchange rate affect profits.</li>
 </ul></div>
 
 <h3 class="risk-green">🟢 Low Risk / Opportunity</h3>
@@ -185,7 +185,7 @@ draft: false
 <tr><td><b>EPS</b></td><td>Nine months above last full year</td><td>Down QoQ in Q3</td><td class="warn">🟡 NT$9.04</td></tr>
 <tr><td><b>Inventory</b></td><td>Stocking for shipments</td><td>Write-down risk</td><td class="warn">🟡 +66%</td></tr>
 <tr><td><b>Cash</b></td><td>Net cash NT$124.9B</td><td>Capex rising</td><td class="good">🟢 FCF NT$45.3B</td></tr>
-<tr><td><b>Valuation</b></td><td>Leader Premium</td><td>P/E 44x</td><td class="bad">🔴 -4.5% on day one</td></tr>
+<tr><td><b>Valuation</b></td><td>Revenue up 31% YoY</td><td>P/E 44x</td><td class="bad">🔴 -4.5% on day one</td></tr>
 </tbody></table></div>
 
 > 📅 **Looking back (added 2026/11)**: This article was written in November 2026 and uses only information public as of 10/29. The stock closed at NT$1,120 on 2026/11/16, about 24.3% below 2026/10/29.
@@ -195,7 +195,7 @@ draft: false
 ## 6. 📋 Key Takeaways
 
 - **Revenue growth**: Q3 revenue of NT$197.06B (+31%, +7.5% QoQ) and operating income of NT$32.62B (+31.5%).
-- **EPS at record levels**: Nine-month EPS of NT$26.64 already exceeds full-year 2025's NT$23.14.
+- **Nine-month EPS above last full year**: Nine-month EPS of NT$26.64 already exceeds full-year 2025's NT$23.14.
 - **Falling gross margin**: Q3 gross margin of 34.1% is down for two straight quarters, with a lower expense ratio holding operating margin steady.
 - **Inventory surge**: Inventory up 66% from the start of the year to NT$168.2B, and contract liabilities up to NT$18.2B.
 - **Strong cash**: Nine-month free cash flow of about NT$45.3B and net cash of about NT$124.9B.
@@ -204,5 +204,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: Market Observation Post System — Delta Electronics' consolidated financial statements for Q3 and Q2 of ROC year 115 and Q4 of ROC year 114; Market Observation Post System material information (board approval of results on 2026-10-28); Yahoo Finance share prices (2308.TW, as of 2026-11-16).
+<b>Sources</b>: Market Observation Post System — Delta Electronics' consolidated financial statements for Q3 and Q2 of ROC year 115 and Q4 of ROC year 114; Market Observation Post System material information (board approval of results on 2026-10-28); company presentation (2026-10-29, revenue share by segment); Yahoo Finance share prices (2308.TW, as of 2026-11-16).
 </div>

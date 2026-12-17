@@ -32,7 +32,7 @@ draft: false
 <div class="sw"><table>
 <thead><tr><th>Metric</th><th>Q2 '26</th><th>Q1 '26</th><th>Q2 '25</th><th>YoY</th><th>Comment</th></tr></thead>
 <tbody>
-<tr><td><b>Revenue</b></td><td><b>183,256.1</b></td><td>159,352.6</td><td>124,035.1</td><td>+47.7%</td><td class="good">🟢 Up 15% QoQ</td></tr>
+<tr><td><b>Revenue</b></td><td><b>183,256.1</b></td><td>159,352.7</td><td>124,035.1</td><td>+47.7%</td><td class="good">🟢 Up 15% QoQ</td></tr>
 <tr><td><b>Gross margin</b></td><td><b>35.64%</b></td><td>37.00%</td><td>35.51%</td><td>+0.1pp</td><td class="warn">🟡 Down 1.4pp QoQ</td></tr>
 <tr><td><b>Operating expenses</b></td><td><b>34,737.9</b></td><td>30,543.6</td><td>25,380.1</td><td>+36.9%</td><td>Opex ratio 19.0%</td></tr>
 <tr><td><b>Operating income</b></td><td><b>30,570.0</b></td><td>28,417.3</td><td>18,668.8</td><td>+63.8%</td><td class="good">🟢 Operating margin 16.7%</td></tr>
@@ -70,7 +70,7 @@ draft: false
 <tr><td><b>Cash & cash equivalents</b></td><td><b>182,350.2</b></td><td>151,172.2</td><td>+21%</td></tr>
 <tr><td><b>Accounts receivable</b></td><td><b>140,007.9</b></td><td>119,225.0</td><td>+17%</td></tr>
 <tr><td><b>Inventory</b></td><td><b>139,394.2</b></td><td>101,478.3</td><td class="warn">🟡 +37%</td></tr>
-<tr><td><b>Borrowings + corporate bonds</b></td><td><b>64,332.9</b></td><td>59,067.4</td><td>Net cash NT$118.0B</td></tr>
+<tr><td><b>Borrowings + corporate bonds</b></td><td><b>64,333.0</b></td><td>59,067.4</td><td>Net cash NT$118.0B</td></tr>
 <tr><td><b>Short-term borrowings</b></td><td><b>16,301.6</b></td><td>2,364.1</td><td class="warn">🟡 Up NT$13.9B</td></tr>
 <tr><td><b>H1 operating cash flow</b></td><td><b>63,100.6</b></td><td>43,593.6 a year ago</td><td class="good">🟢 +45%</td></tr>
 <tr><td><b>H1 capex</b></td><td><b>27,252.4</b></td><td>19,041.2 a year ago</td><td>+43%</td></tr>
@@ -113,7 +113,7 @@ draft: false
 
 <div class="sb">
 <h3>🏰 Core moat: power efficiency and scale</h3>
-<p>Delta is the global leader in power supplies, with years of accumulated expertise in high-efficiency power and thermal management. Scale lowers its expense ratio as revenue grows, and R&D stays above 8% of revenue, forming a competitive barrier.</p>
+<p>Delta's main businesses are Power Electronics, Infrastructure, Automation and Mobility; in Q2 Power Electronics was 53% of revenue and Infrastructure 34%. Scale lowers its expense ratio as revenue grows, and R&D stays above 8% of revenue, forming a competitive barrier.</p>
 </div>
 
 ### Operating Metrics (no company guidance)
@@ -173,7 +173,7 @@ draft: false
 <tr><td><b>P/E (first half annualized)</b></td><td>~43.5x</td><td>17.59×2</td></tr>
 </tbody></table></div>
 
-> 📌 Market cap is estimated as share capital of NT$25.975B ÷ NT$10 par = 2.598B shares (period-end capital ÷ par = period-end shares; EPS uses weighted average shares, so the two differ slightly). TTM = 2025 Q3 to 2026 Q2: revenue 150,317.6 + 161,613.1 + 159,352.6 + 183,256.1 = 654,539.4 million; EPS 7.16 + 6.67 + 7.91 + 9.68 = NT$31.42; operating income 24,808.8 + 26,418.5 + 28,417.3 + 30,570.0 = 110,214.6 million (our estimate). EV = market cap + borrowings and bonds of NT$64.33B + non-controlling interests of NT$56.51B − cash of NT$182.35B; operating income includes subsidiaries in full, so non-controlling interests are added (net cash NT$118.0B). The stock closed at NT$1,495 on 7/29 and NT$1,530 on 7/30.
+> 📌 Market cap is estimated as share capital of NT$25.975B ÷ NT$10 par = 2.598B shares (period-end capital ÷ par = period-end shares; EPS uses weighted average shares, so the two differ slightly). TTM = 2025 Q3 to 2026 Q2: revenue 150,317.6 + 161,613.1 + 159,352.7 + 183,256.1 = 654,539.4 million; EPS 7.16 + 6.67 + 7.91 + 9.68 = NT$31.42; operating income 24,808.8 + 26,418.5 + 28,417.3 + 30,570.0 = 110,214.6 million (our estimate). EV = market cap + borrowings and bonds of NT$64.33B + non-controlling interests of NT$56.51B − cash of NT$182.35B; operating income includes subsidiaries in full, so non-controlling interests are added (net cash NT$118.0B). The stock closed at NT$1,495 on 7/29 and NT$1,530 on 7/30.
 
 ### Bull vs. Bear
 
@@ -185,7 +185,7 @@ draft: false
 <tr><td><b>EPS</b></td><td>Up 80% YoY</td><td>Includes non-operating</td><td class="good">🟢 NT$9.68</td></tr>
 <tr><td><b>Inventory</b></td><td>Stocking for shipments</td><td>Write-down risk</td><td class="warn">🟡 +37%</td></tr>
 <tr><td><b>Cash</b></td><td>Net cash NT$118.0B</td><td>Short-term debt up</td><td class="good">🟢 FCF NT$35.8B</td></tr>
-<tr><td><b>Valuation</b></td><td>Leader Premium</td><td>P/E near 50x</td><td class="warn">🟡 +2.3% on day one</td></tr>
+<tr><td><b>Valuation</b></td><td>Revenue up 48% YoY</td><td>P/E near 50x</td><td class="warn">🟡 +2.3% on day one</td></tr>
 </tbody></table></div>
 
 > 📅 **Looking back (added 2026/11)**: This article was written in November 2026, and the main text uses only information public as of 7/30. Q3 revenue was NT$197.06B (+31%) and EPS NT$9.04; gross margin fell to 34.1% and inventory rose to NT$168.2B (MOPS). The stock closed at NT$1,120 on 2026/11/16, down about 26.8% from 2026/7/30.
@@ -204,5 +204,5 @@ draft: false
 
 <div class="disc">
 <b>Disclaimer</b>: This report is an objective compilation of financial data and industry strategy analysis. It is not a recommendation to buy, sell or hold any security and does not provide price targets. Investors should make their own judgments and bear their own investment risk.<br><br>
-<b>Sources</b>: Delta Electronics consolidated financial reports for Q2 and Q3 of ROC year 115 and Q4 of ROC year 114 on MOPS; MOPS material announcement (board approval of results, 2026-07-29); Yahoo Finance share prices (2308.TW, as of 2026-11-16).
+<b>Sources</b>: Delta Electronics consolidated financial reports for Q2 and Q3 of ROC year 115 and Q4 of ROC year 114 on MOPS; MOPS material announcement (board approval of results, 2026-07-29); company presentation (2026-07-30, revenue share by segment); Yahoo Finance share prices (2308.TW, as of 2026-11-16).
 </div>
