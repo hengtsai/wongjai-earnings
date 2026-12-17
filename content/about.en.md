@@ -1,6 +1,5 @@
 ---
 title: "About Wongjai Earnings"
-date: 2026-03-29
 lastmod: 2026-12-17
 translationKey: "about"
 draft: false

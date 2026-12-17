@@ -88,3 +88,21 @@
   for = "/fonts/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# 各語言打錯網址時顯示該語言的 404（Challenger 驗收 2026-12-17）。沒有 force：只在網址真的不存在時才套用。
+[[redirects]]
+  from = "/zh-cn/*"
+  to = "/zh-cn/404.html"
+  status = 404
+[[redirects]]
+  from = "/en/*"
+  to = "/en/404.html"
+  status = 404
+[[redirects]]
+  from = "/ja/*"
+  to = "/ja/404.html"
+  status = 404
+[[redirects]]
+  from = "/ko/*"
+  to = "/ko/404.html"
+  status = 404

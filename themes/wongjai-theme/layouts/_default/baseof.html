@@ -32,7 +32,7 @@
   <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:type" content="{{ if and .IsPage (in (slice "earnings" "posts") .Section) }}article{{ else }}website{{ end }}">
   <meta property="og:locale" content="{{ index $locales .Language.Lang | default "zh_TW" }}">
-  <meta property="og:image" content="{{ "og-default.png" | absURL }}">
+  <meta property="og:image" content="{{ "og-default.png" | absURL }}?v=20261217">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">

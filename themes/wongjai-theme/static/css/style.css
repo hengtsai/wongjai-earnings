@@ -201,7 +201,7 @@ button { font: inherit; color: inherit; }
 .search-input {
   flex: 1 1 220px; min-width: 0; height: 38px; padding: 0 14px;
   border: 1px solid var(--border-subtle); border-radius: 10px; background: var(--bg-surface); color: var(--text-primary);
-  font: inherit; font-size: .92rem;
+  font: inherit; font-size: 16px;   /* 小於 16px 時 iPhone 點了會自動放大（Challenger 驗收） */
 }
 .search-input::placeholder { color: var(--text-muted); }
 .chips { display: flex; gap: 8px; overflow-x: auto; padding: 6px 0 10px; scrollbar-width: none; }
@@ -463,12 +463,13 @@ button { font: inherit; color: inherit; }
   .container { padding: 0 14px; }
   .navbar-inner { padding: 0 12px; gap: 8px; }
   .navbar-brand { gap: 8px; font-size: .98rem; }
-  .brand-w { display: none; }                 /* 手機品牌只顯示「Earnings」 */
+  /* 手機品牌：完整站名分兩行（Steve 驗收 2026-12-17：不要只寫 Earnings） */
+  .brand-text { display: inline-flex; flex-direction: column; line-height: 1.05; font-size: .86rem; }
+  .brand-w { display: block; font-size: .7rem; font-weight: 600; color: var(--text-muted); }
   .nav-links { gap: 0; }
   .nav-links a { padding: 6px 8px; font-size: .92rem; }
   .nav-links .nav-secondary { display: none; }  /* 手機導覽列最多 2 個主連結，其餘在頁尾 */
   .nav-links { flex: none; }
-  :lang(en) .brand-text { display: none; }      /* 英文選單字比較長：手機只留 W 標，不和「Earnings」連結重複 */
   .nav-tools { gap: 6px; }
   .theme-toggle, .lang-switch > summary { height: 34px; min-width: 34px; padding: 0 8px; font-size: .84rem; }
   .lang-switch .ls-full { display: none; }
@@ -530,8 +531,15 @@ button { font: inherit; color: inherit; }
 }
 
 /* ---------- 窄手機（≤380px）：品牌只留 W 標、語言鈕不顯示地球圖示 ---------- */
+/* 英文選單字比較長（Earnings、Companies）：手機收窄間距，放得下完整站名 */
+@media (max-width: 640px) {
+  :lang(en) .navbar-inner { gap: 6px; padding: 0 10px; }
+  :lang(en) .nav-links a { padding: 6px 5px; font-size: .86rem; }
+  :lang(en) .nav-tools { gap: 4px; }
+  :lang(en) .theme-toggle, :lang(en) .lang-switch > summary { min-width: 32px; padding: 0 6px; }
+}
 @media (max-width: 380px) {
-  .brand-text { display: none; }
+  .navbar-brand { gap: 6px; }
   .lang-switch > summary svg { display: none; }
   .nav-links a { padding: 6px 7px; }
 }
@@ -539,6 +547,11 @@ button { font: inherit; color: inherit; }
 /* ---------- 2026-12-17 三站清單（Steve／Challenger）---------- */
 /* 首頁統計列：三段各自不斷行（E9） */
 .hs-part { white-space: nowrap; }
+@media (max-width: 640px) {
+  .hero-stats { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; background: none; border-radius: 0; }
+  .hero-stats .hs-sep { display: none; }
+  .hero-stats .hs-part { padding: 3px 10px; border-radius: 999px; background: var(--bg-subtle); }
+}
 .hs-sep { color: var(--text-muted); }
 /* 卡片：公司名放在代號旁（E7） */
 .card-co { font-size: .8rem; font-weight: 600; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 12em; }
@@ -566,6 +579,7 @@ button { font: inherit; color: inherit; }
 /* 手機章節導覽（E4）：1100px 以下側欄不見時才出現，捲動時黏在導覽列下方，顯示目前在第幾節 */
 .toc-m { display: none; }
 @media (max-width: 1100px) {
+  html { scroll-padding-top: calc(var(--nav-h) + 64px); }   /* 導覽列＋章節列（約 44px）＋16px（Challenger EA1） */
   .toc-m:not([hidden]) {
     display: block; position: sticky; top: var(--nav-h); z-index: 20; margin: 14px 0;
     background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-md); box-shadow: var(--shadow-card);
@@ -605,8 +619,8 @@ button { font: inherit; color: inherit; }
 @media (max-width: 600px) {
   .article-content table.has-notes .note-col { display: none; }
   /* 點評移走後，表頭與數字格可以在空白、連字號處換行，盡量塞進手機寬度 */
-  .article-content table.has-notes th { white-space: normal; word-break: keep-all; }
-  .article-content table.has-notes td.num { white-space: normal; word-break: keep-all; }
+  .article-content table.has-notes th { white-space: normal; }
+  .article-content table.has-notes td.num { white-space: normal; }
   .article-content table.has-notes th, .article-content table.has-notes td { padding-left: 7px; padding-right: 7px; }
   .article-content table.has-notes .c0 { width: 104px; min-width: 96px; }
   .article-content table.has-notes tr.note-row { display: table-row; }

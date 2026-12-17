@@ -40,7 +40,8 @@
     {{- $l := partial "localized.html" (dict "page" . "lang" $lang) }}
     <li><a href="{{ $l.url }}"{{ if $l.fallback }} hreflang="{{ $l.page.Language.LanguageCode }}" title="{{ i18n "original_badge_title" }}"{{ end }}>
       <span><span class="quarter-badge">{{ partial "quarter.html" .Params.quarter }}</span></span>
-      <span class="tl-title">{{ $l.page.Title }}</span>
+      {{- $t := $l.page.Title -}}{{- if findRE `：|: ` $t 1 }}{{ $r := replaceRE `^.*?(：|: )` "" $t 1 }}{{ if gt (len $r) 8 }}{{ $t = $r }}{{ end }}{{ end }}
+      <span class="tl-title"{{ if ne $t $l.page.Title }} title="{{ $l.page.Title }}"{{ end }}>{{ $t }}</span>
       <span class="tl-date">{{ if $l.fallback }}<span class="lang-badge">{{ i18n "original_badge" }}</span>{{ end }}{{ .Date.Format "2006-01-02" }}</span>
     </a></li>
   {{- end }}

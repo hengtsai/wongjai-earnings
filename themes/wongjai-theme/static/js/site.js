@@ -33,16 +33,16 @@
   }
 
   /* ---------- 手機表格：最後一欄是「點評」時，改成每列下方一行（Steve E1、Challenger D 節，2026-12-17）----------
-     只處理最後一欄表頭正好是 點評／点评／Comment／コメント／코멘트 的表；有 rowspan／colspan 的表跳過。
+     只處理最後一欄表頭含 點評／点评／评／Comment／コメント／코멘트、而且是文字欄（不是靠右的數字欄）的表；有 rowspan／colspan 的表跳過。
      複製一份到下方的說明列（.note-row），CSS 只在 ≤600px 顯示說明列、藏原本那一欄；桌機與列印不變。 */
-  var NOTE_HEAD = /^(?:點評|点评|comments?|コメント|코멘트)$/i;
+  var NOTE_HEAD = /點評|点评|评|comment|コメント|코멘트/i;
   function noteRows(t) {
     var rows = t.rows; if (!rows.length || !t.tHead) return;
     for (var r = 0; r < rows.length; r++) for (var i = 0; i < rows[r].cells.length; i++) {
       if (rows[r].cells[i].rowSpan > 1 || rows[r].cells[i].colSpan > 1) return;
     }
     var hr = t.tHead.rows[t.tHead.rows.length - 1], n = hr.cells.length;
-    if (n < 3 || !NOTE_HEAD.test(hr.cells[n - 1].textContent.replace(/\s+/g, ' ').trim())) return;
+    if (n < 3 || !NOTE_HEAD.test(hr.cells[n - 1].textContent) || hr.cells[n - 1].classList.contains('num')) return;
     t.classList.add('has-notes');
     hr.cells[n - 1].classList.add('note-col');
     Array.prototype.forEach.call(t.tBodies, function (tb) {
@@ -113,6 +113,11 @@
       var sum = doc.createElement('summary'); sum.textContent = b.textContent.replace(/[:：]\s*$/, '').trim();
       det.appendChild(sum);
       bq.parentNode.insertBefore(det, bq); det.appendChild(bq);
+      var after = b.nextSibling;
+      if (after && after.nodeType === 3) after.nodeValue = after.nodeValue.replace(/^\s*[:：]\s*/, '');
+      var walk = doc.createTreeWalker(bq, NodeFilter.SHOW_TEXT), tn;
+      while ((tn = walk.nextNode())) { if (tn.nodeValue.trim()) { tn.nodeValue = tn.nodeValue.replace(/^\s*📌\s*/, ''); break; } }
+      b.parentNode.removeChild(b);
       try { if (window.matchMedia('(min-width: 641px)').matches) det.open = true; } catch (e) {}
       return true;
     });
@@ -192,11 +197,23 @@
       h.appendChild(b);
       var set = function (open) { g.classList.toggle('collapsed', !open); b.setAttribute('aria-expanded', open ? 'true' : 'false'); };
       set(i < 2);
-      b.addEventListener('click', function () { set(g.classList.contains('collapsed')); });
+      b.addEventListener('click', function () {
+        if (scope.classList.contains('filtering')) return;   // 搜尋／篩選中全部展開，點了不偷改清除後的狀態
+        set(g.classList.contains('collapsed'));
+      });
     });
+    function syncToggles() {
+      var f = scope.classList.contains('filtering');
+      groups.forEach(function (g) {
+        var b = $('.month-toggle', g); if (!b) return;
+        b.setAttribute('aria-expanded', (f || !g.classList.contains('collapsed')) ? 'true' : 'false');
+        if (f) b.setAttribute('aria-disabled', 'true'); else b.removeAttribute('aria-disabled');
+      });
+    }
     function applyFilter() {
       var q = state.q.trim().toLowerCase(), shown = 0;
       scope.classList.toggle('filtering', !!(q || state.market || state.industry || state.translated));
+      syncToggles();
       items.forEach(function (el) {
         var ok = (!state.market || el.dataset.market === state.market)
           && (!state.industry || el.dataset.industry === state.industry)
