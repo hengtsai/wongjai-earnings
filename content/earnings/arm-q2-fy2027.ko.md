@@ -1,176 +1,206 @@
 ---
-title: "Arm(ARM) FY27 Q2 실적 분석: 매출 14.4억 달러로 가이던스 상회, 라이선스 50% 급증, 자체 AGI 칩 20억 달러 목표"
-date: 2026-11-04T00:00:00+08:00
+title: "Arm(ARM) FY27 Q2 실적 분석: 매출 27% 증가, 로열티는 전분기 대비 6% 감소"
+date: 2026-11-05T00:00:00+08:00
 ticker: "ARM"
 quarter: "FY2027 Q2"
 logo: "https://www.google.com/s2/favicons?domain=arm.com&sz=128"
 color: "#0091BD"
 translationKey: "arm-q2-fy2027"
-summary: "Q2 매출은 $14.43억으로 전년 대비 27% 늘어 가이던스 상단을 넘었고, 라이선스 수입은 50% 급증, Non-GAAP EPS는 $0.52다. 하이퍼스케일 데이터센터 채택률이 50%를 넘었고, 자체 AGI CPU의 2년 매출 목표를 처음으로 20억 달러로 올렸다."
+summary: "Q2 매출은 14.43억 달러로 전년 대비 27.1%, 라이선스·기타 매출은 7.73억 달러로 50.1% 늘었고 Non-GAAP EPS는 0.52달러다. 반면 로열티는 6.70억 달러로 전분기 대비 6.3% 줄었고, 잉여현금흐름은 전년 동기 4.11억 달러에서 1.10억 달러로 감소했다."
 tags: ["반도체", "ARM", "ArmHoldings", "IP 라이선스", "데이터센터", "AI 칩", "클라우드 컴퓨팅", "SoftBank"]
 author: "Wongjai ⚡"
 draft: false
 ---
 
 <div class="kpi-grid">
-<div class="kpi-card"><div class="label">Q2 분기 총매출</div><div class="value">$1,443M</div><div class="change up">▲ 27.0% YoY｜가이던스 상단 돌파</div></div>
-<div class="kpi-card"><div class="label">라이선스 및 기타 수입</div><div class="value">$773M</div><div class="change up">▲ 50.1% YoY｜ATA 계약 급증</div></div>
-<div class="kpi-card"><div class="label">로열티 수입</div><div class="value">$670M</div><div class="change up">▲ 8.1% YoY｜Armv9 보급 가속</div></div>
-<div class="kpi-card"><div class="label">Non-GAAP 영업이익률</div><div class="value">44.2%</div><div class="change up">▲ 300bps YoY｜영업 레버리지 확대</div></div>
-<div class="kpi-card"><div class="label">Non-GAAP 희석 EPS</div><div class="value">$0.52</div><div class="change up">▲ 33.3% YoY</div></div>
-<div class="kpi-card"><div class="label">분기 칩 출하량</div><div class="value">100억 개</div><div class="change up">▲ 전년 대비 15억 개 증가｜사상 최고</div></div>
-<div class="kpi-card"><div class="label">AGI CPU 목표 매출</div><div class="value">$2.0B</div><div class="change up">2년 목표 상향｜Q4 FY27 출하</div></div>
-<div class="kpi-card"><div class="label">Q3 FY27 매출 가이던스</div><div class="value">$1.54B</div><div class="change up">▲ 24% YoY｜전분기 대비 약 7% 증가</div></div>
+<div class="kpi-card"><div class="label">Q2 매출</div><div class="value">14.43억 달러</div><div class="change up">▲27.1% YoY</div></div>
+<div class="kpi-card"><div class="label">라이선스·기타 매출</div><div class="value">7.73억 달러</div><div class="change up">▲50.1% YoY</div></div>
+<div class="kpi-card"><div class="label">로열티 매출</div><div class="value">6.70억 달러</div><div class="change up">▲8.1% YoY</div></div>
+<div class="kpi-card"><div class="label">Non-GAAP 영업이익률</div><div class="value">44.2%</div><div class="change up">▲3.1pp YoY</div></div>
+<div class="kpi-card"><div class="label">Non-GAAP EPS</div><div class="value">US$0.52</div><div class="change up">▲33.3% YoY</div></div>
+<div class="kpi-card"><div class="label">Q2 잉여현금흐름</div><div class="value">1.10억 달러</div><div class="change dn">▼73.2% YoY</div></div>
+<div class="kpi-card"><div class="label">연 환산 계약가치 ACV</div><div class="value">17.9억 달러</div><div class="change up">▲12% YoY</div></div>
+<div class="kpi-card"><div class="label">Q3 FY27 매출 가이던스 중간값</div><div class="value">15.4억 달러</div><div class="change up">▲24.0% YoY</div></div>
 </div>
 
-> 📌 **수치 기준**: Arm Holdings plc의 회계연도는 4월 시작이며, FY27 Q2는 2026년 9월 30일 종료다. 재무 데이터는 미국 달러(US$) 기준이며, Non-GAAP 지표는 주식보상비용, 무형자산 상각 및 관련 구조조정 비용을 제외한다.
+> 📌 <strong>기준 설명</strong>: Arm의 회계연도는 4월에 시작하며 FY27 Q2는 2026/9/30에 끝났다. 금액은 미국 달러다. 이번 분기 손익, 현금흐름, ACV, 가이던스는 FY27 Q2 주주서한(SEC Form 6-K, 2026-11-04)에서 가져왔고, 재무상태표와 소송 상황은 같은 날 제출된 중간재무보고서와도 대조했다. 직전 분기는 FY27 Q1 주주서한, 가이던스의 전년 동기는 FY26 Q3 주주서한을 따랐다. Non-GAAP은 인수 관련 비용, 주식보상과 관련 고용주 세금, 지분투자 손익 등을 제외하며, 잉여현금흐름은 회사의 Non-GAAP 정의를 따른다. <strong>정정</strong>: 이 글은 2026/12/17에 정정했다. 원문에서 틀린 부분은 다음과 같다. Q1 FY27 비교 항목(예: 매출은 12.89억 달러인데 13.25억 달러로 표기), Non-GAAP 매출총이익률(97.9%인데 96.2%로 표기), 현금·현금흐름·자기자본(예: 잉여현금흐름은 1.10억 달러인데 3.92억 달러로 표기), Q3 FY27 가이던스의 EPS 전년 대비 증가율, 동종업체 매출총이익률이다. 라이선스 매출을 분기 최대라고 했지만 실제로는 FY26 Q4의 8.19억 달러보다 적었고, 회사가 제시하지 않은 FY27 연간 가이던스도 실었다. 출처를 찾을 수 없는 CEO 인용문, Armv9 요율 배수, 예상 PER은 삭제했다.
 
 ## 1. 📈 핵심 수치 요약
 
-### FY2027 2분기(Q2 FY27) 및 상반기 손익계산서(백만 달러, 공식 실적)
+### Q2 FY27 손익계산서(백만 달러)
 
 <div class="sw"><table>
-<thead><tr><th>핵심 재무 지표 (US$M)</th><th>Q2 FY27</th><th>Q1 FY27</th><th>QoQ</th><th>Q2 FY26</th><th>YoY</th><th>주요 영업 코멘트</th></tr></thead>
+<thead><tr><th>지표</th><th>Q2 FY27</th><th>Q1 FY27</th><th>QoQ</th><th>Q2 FY26</th><th>YoY</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>연결 총매출 (Total Revenue)</b></td><td><b>$1,443</b></td><td>$1,325</td><td class="good">+8.9%</td><td>$1,136</td><td class="good">+27.0%</td><td class="good">🟢 회사 가이던스 상단 $1,430M 크게 상회</td></tr>
-<tr><td><b>라이선스 및 기타 수입 (License)</b></td><td><b>$773</b></td><td>$615</td><td class="good">+25.7%</td><td>$515</td><td class="good">+50.1%</td><td class="good">🟢 ATA와 CSS 서브시스템 설계 착수 급증</td></tr>
-<tr><td><b>로열티 수입 (Royalty)</b></td><td><b>$670</b></td><td>$710</td><td class="warn">-5.6%</td><td>$621</td><td class="good">+8.1%</td><td class="good">🟢 Armv9 칩 요율 두 배로 평균 단가 상승</td></tr>
-<tr><td><b>Non-GAAP 매출총이익률 (GM%)</b></td><td><b>96.2%</b></td><td>96.0%</td><td class="good">+0.2pp</td><td>95.8%</td><td class="good">+0.4pp</td><td class="good">🟢 IP 라이선스 모델로 매우 높은 마진 유지</td></tr>
-<tr><td><b>Non-GAAP 영업이익</b></td><td><b>$638</b></td><td>$572</td><td class="good">+11.5%</td><td>$468</td><td class="good">+36.3%</td><td class="good">🟢 영업이익률 44.2%로 확대</td></tr>
-<tr><td><b>GAAP 순이익 (Net Income)</b></td><td><b>$130</b></td><td>$185</td><td class="bad">-29.7%</td><td>$238</td><td class="bad">-45.4%</td><td class="warn">🟡 자체 칩 연구개발과 주식보상 투입</td></tr>
-<tr><td><b>Non-GAAP 희석 EPS (US$)</b></td><td><b>$0.52</b></td><td>$0.45</td><td class="good">+15.6%</td><td>$0.39</td><td class="good">+33.3%</td><td class="good">🟢 가이던스 상단 $0.51 상회</td></tr>
+<tr><td><b>매출</b></td><td><b>1,443</b></td><td>1,289</td><td class="good">+11.9%</td><td>1,135</td><td class="good">+27.1%</td><td>가이던스 13.3억~14.3억 달러</td></tr>
+<tr><td><b>라이선스·기타</b></td><td><b>773</b></td><td>574</td><td class="good">+34.7%</td><td>515</td><td class="good">+50.1%</td><td>고액 계약의 인식 시점 포함</td></tr>
+<tr><td><b>로열티</b></td><td><b>670</b></td><td>715</td><td class="bad">-6.3%</td><td>620</td><td class="good">+8.1%</td><td class="warn">🟡 스마트폰 시장 영향</td></tr>
+<tr><td><b>Non-GAAP 매출총이익률</b></td><td><b>97.9%</b></td><td>98.1%</td><td class="bad">-0.2pp</td><td>98.2%</td><td class="bad">-0.3pp</td><td>GAAP 기준 97.1%</td></tr>
+<tr><td><b>Non-GAAP 영업비용</b></td><td><b>774</b></td><td>733</td><td>+5.6%</td><td>648</td><td>+19.4%</td><td>매출보다 느린 증가</td></tr>
+<tr><td><b>Non-GAAP 영업이익</b></td><td><b>638</b></td><td>531</td><td class="good">+20.2%</td><td>467</td><td class="good">+36.6%</td><td>—</td></tr>
+<tr><td><b>Non-GAAP 영업이익률</b></td><td><b>44.2%</b></td><td>41.2%</td><td class="good">+3.0pp</td><td>41.1%</td><td class="good">+3.1pp</td><td>—</td></tr>
+<tr><td><b>Non-GAAP 희석 EPS(달러)</b></td><td><b>0.52</b></td><td>0.45</td><td class="good">+15.6%</td><td>0.39</td><td class="good">+33.3%</td><td>가이던스 0.43~0.51달러</td></tr>
+<tr><td><b>GAAP 영업이익</b></td><td><b>201</b></td><td>91</td><td class="good">+120.9%</td><td>163</td><td class="good">+23.3%</td><td>주식보상 3.77억 반영</td></tr>
+<tr><td><b>GAAP 순이익</b></td><td><b>130</b></td><td>270</td><td class="bad">-51.9%</td><td>238</td><td class="bad">-45.4%</td><td class="warn">🟡 전년에는 사업 매각 이익</td></tr>
+<tr><td><b>GAAP 희석 EPS(달러)</b></td><td><b>0.12</b></td><td>0.25</td><td class="bad">-52.0%</td><td>0.22</td><td class="bad">-45.5%</td><td>—</td></tr>
 </tbody></table></div>
 
-> 📌 **연환산 계약가치(ACV)**: 분기 말 ACV는 **$17.9억 달러**(전년 대비 +12%)로, 글로벌 주요 칩 설계 기업들의 Arm 컴퓨팅 아키텍처에 대한 다년 약정이 계속 늘고 있음을 보여 준다.
+> 📌 <strong>GAAP 순이익이 줄어든 이유</strong>: GAAP 영업이익은 전년 대비 23.3% 늘었지만, 전년 동기에 있던 1.31억 달러의 사업 매각 이익이 이번에는 없었다. Q1 FY27에는 지분투자 이익이 1.28억 달러였는데 이번 분기는 0.20억 달러 손실이다. 이익률 차이는 회사가 공개한 백분율끼리 뺀 값이다.
 
 ---
 
-### 두 핵심 사업의 매출 구성과 성장 동력(백만 달러)
+### 매출 구성(백만 달러)
 
 <div class="sw"><table>
-<thead><tr><th>사업 부문</th><th>Q2 FY27</th><th>Q2 FY26</th><th>전년 대비 변동</th><th>매출 비중</th><th>시장 동향과 핵심 동력</th></tr></thead>
+<thead><tr><th>구분</th><th>Q2 FY27</th><th>Q2 FY26</th><th>YoY</th><th>매출 비중</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>라이선스 및 기타 (Licensing & Other)</b></td><td><b>$773</b></td><td>$515</td><td class="good"><b>+50.1%</b></td><td>53.6%</td><td class="good">🟢 여러 CSP가 Arm Total Access 장기 계약 체결</td></tr>
-<tr><td><b>로열티 (Royalty Revenue)</b></td><td><b>$670</b></td><td>$621</td><td class="good"><b>+8.1%</b></td><td>46.4%</td><td class="good">🟢 클라우드 서버 로열티 두 배, PC 보급 가속</td></tr>
+<tr><td><b>라이선스·기타</b></td><td><b>773</b></td><td>515</td><td class="good">+50.1%</td><td>53.6%</td><td>ACV 17.9억 달러, 12% 증가</td></tr>
+<tr><td><b>로열티</b></td><td><b>670</b></td><td>620</td><td class="good">+8.1%</td><td>46.4%</td><td>데이터센터 로열티는 전년의 두 배</td></tr>
+<tr><td><b>이 중 특수관계자 매출</b></td><td><b>424</b></td><td>422</td><td class="good">+0.5%</td><td>29.4%</td><td>위 두 항목과 중복</td></tr>
 </tbody></table></div>
 
-> 🌍 **최종 시장 판도 변화**: 주요 CSP(Amazon, Google, Microsoft, Oracle)의 데이터센터 클라우드 서버 배치에서 비중이 <strong>50%</strong>를 넘었고, 2026년 말에는 60% 이상이 될 전망이다. Arm 기반 PC 점유율은 **20%** 선을 넘었다.
+> 🌍 <strong>최종 시장</strong>: 회사에 따르면 최상위 대형 클라우드 업체에서 Arm 기반 서버 점유율은 2024년 15%에서 2025년 50% 이상으로 올랐고, 2026년 말에는 60%를 넘을 것으로 본다. Arm 기반 PC는 세계 출하량의 약 20%다. 최종 시장별 매출은 공개하지 않았다.
 
 ---
 
-### 재무상태표 및 현금흐름 요약 (US$ 백만)
+### 재무상태표와 현금흐름(백만 달러)
 
 <div class="sw"><table>
-<thead><tr><th>주요 재무상태·현금흐름 항목</th><th>Q2 FY27 말</th><th>Q1 FY27 말</th><th>QoQ 변동</th><th>재무 구조와 자본력 평가</th></tr></thead>
+<thead><tr><th>지표</th><th>Q2 FY27 기말／분기</th><th>Q1 FY27 기말／분기</th><th>QoQ</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>현금 및 현금성 자산·단기 투자</b></td><td><b>$2,540</b></td><td>$2,410</td><td class="good">+5.4%</td><td class="good">🟢 유동성 매우 우수, 장기 금융부채 전무</td></tr>
-<tr><td><b>영업활동 현금흐름 (OCF)</b></td><td><b>$425</b></td><td>$380</td><td class="good">+11.8%</td><td class="good">🟢 고품질 경자산 모델로 안정적 현금화</td></tr>
-<tr><td><b>잉여현금흐름 (Free Cash Flow)</b></td><td><b>$392</b></td><td>$352</td><td class="good">+11.4%</td><td class="good">🟢 FCF 마진 27.2%, 현금흐름 풍부</td></tr>
-<tr><td><b>자본총계 (Total Equity)</b></td><td><b>$5,780</b></td><td>$5,520</td><td class="good">+4.7%</td><td class="good">🟢 재무상태표 건전</td></tr>
+<tr><td><b>현금 및 단기투자</b></td><td><b>3,621</b></td><td>3,888</td><td class="bad">-6.9%</td><td>DreamBig 인수에 2.49억 지급</td></tr>
+<tr><td><b>매출채권</b></td><td><b>1,086</b></td><td>1,119</td><td>-2.9%</td><td>—</td></tr>
+<tr><td><b>총자산</b></td><td><b>11,414</b></td><td>11,196</td><td>+1.9%</td><td>—</td></tr>
+<tr><td><b>자기자본</b></td><td><b>9,088</b></td><td>8,630</td><td class="good">+5.3%</td><td>은행 차입금·회사채 없음</td></tr>
+<tr><td><b>영업현금흐름(분기)</b></td><td><b>207</b></td><td>902</td><td class="bad">-77.1%</td><td>전년 동기 567</td></tr>
+<tr><td><b>유형자산 취득(분기)</b></td><td><b>72</b></td><td>197</td><td>-63.5%</td><td>전년 동기 138</td></tr>
+<tr><td><b>잉여현금흐름(분기)</b></td><td><b>110</b></td><td>665</td><td class="bad">-83.5%</td><td class="warn">🟡 전년 동기 411</td></tr>
 </tbody></table></div>
+
+> 📌 잉여현금흐름은 영업현금흐름에서 유형자산, 무형자산 취득과 관련 지급을 뺀 금액이며 이번 분기에는 매출의 7.6%였다(본문 추산). 회사는 Q1 현금흐름이 대금 회수와 세금 납부 시점의 덕을 봤다고 설명했고, 그래서 분기별 변동이 크다. 최근 12개월 잉여현금흐름은 10.96억 달러로 전년 대비 2% 늘었다.
 
 ---
 
-## 2. 🔍 5대 핵심 인사이트와 경영진 발언
+## 2. 🔍 5대 핵심 인사이트
 
 <div class="sb">
-<h3>🎯 인사이트 1: 라이선스 수입 50% 급증해 7.73억 달러, Arm Total Access 장기 계약 폭발</h3>
-<p>라이선스 매출은 분기 사상 최고를 기록했다. 동력은 Arm Total Access(ATA)와 컴퓨트 서브시스템(CSS) 라이선스의 두 배 증가다. 르네 하스 CEO는 "고객들이 더 이상 단일 CPU IP만 사지 않고 사전 검증된 완전한 컴퓨트 서브시스템을 바로 채택해, 첨단 칩 개발 주기가 몇 달로 크게 짧아졌다"고 말했다.</p>
+<h3>🎯 인사이트 1: 라이선스 매출 전년 대비 50% 증가한 7.73억 달러</h3>
+<p>회사는 Arm IP 수요, 여러 고액 라이선스 계약의 시점과 규모, 수주 잔고의 기여를 이유로 들었다. 라이선스 수입은 인식 시점의 영향을 크게 받는다. 더 평준화된 지표인 ACV는 12% 늘어난 17.9억 달러로, 분기 라이선스 매출보다 증가폭이 작다. 르네 하스 CEO는 주주서한에서 50% 라이선스 성장은 고객이 Arm 컴퓨팅 플랫폼 투자를 늘리고 있음을 보여 주며 앞으로 로열티 성장을 이끌 것이라고 했다. Q1 FY27부터 회사는 잔여 이행의무와 Total Access, Flexible Access 라이선스 수를 공개하지 않는다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 2: 자체 AGI CPU 2년 매출 20억 달러 전망, Q4 FY27 본격 양산</h3>
-<p>실적 발표의 가장 큰 놀라움은 Arm이 자체 AGI 칩 사업 목표를 공식 상향한 것이다. FY2027과 FY2028 동안 최대 20억 달러의 칩 판매 수입을 만들겠다고 밝혔다. 첫 AGI CPU는 Q4 FY27부터 주요 클라우드 및 소버린 AI 고객에게 공급되며, Arm이 단순 IP 라이선서에서 고부가가치 실물 컴퓨팅 솔루션 공급자로 올라섰음을 뜻한다.</p>
+<h3>🎯 인사이트 2: 자체 AGI CPU 매출 최대 20억 달러, 첫 출하는 FY27 Q4</h3>
+<p>회사는 공급 확대와 고객 구성에 힘입어 FY27과 FY28 합계 최대 20억 달러의 AGI CPU 매출을 달성할 자신감이 지난 90일 동안 커졌다고 밝혔다. 이 금액은 상한이며 새로운 가이던스가 아니다. 여러 고객에게서 2027년 말까지 이어지는 구매 주문을 확보했고, 첫 상업 출하는 계획대로 FY27 Q4에 이뤄질 전망이다. Oracle Cloud Infrastructure는 2027년에 AGI CPU 인스턴스를 제공할 계획이다. 이번 분기 실적에는 이 제품의 매출이 따로 나와 있지 않다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 3: 하이퍼스케일 데이터센터 채택률 50% 돌파, 클라우드 로열티 두 배</h3>
-<p>클라우드 아키텍처 전환이 계속 빨라지고 있다. AWS Graviton4, Google Axion, 마이크로소프트 Cobalt 100은 2025년에 이미 주요 CSP 서버 배치의 50% 넘게 차지했고, 2026년 말에는 60%를 넘을 전망이다. 고밀도·저전력 컴퓨팅 강점으로 데이터센터 관련 로열티 수입이 전년 대비 두 배가 되며 가장 빠르게 성장하는 로열티 엔진이 됐다.</p>
+<h3>🎯 인사이트 3: 데이터센터 로열티는 전년의 두 배</h3>
+<p>회사는 점유율 상승의 이유로 Google Axion, AWS Graviton, Microsoft Cobalt, NVIDIA 플랫폼의 확대를 꼽았다. 15%에서 50% 이상으로의 상승은 최상위 대형 클라우드 업체의 서버를 가리키며 전체 서버 시장이 아니다. 이번 분기에 Neoverse CSS N4도 내놓았고, 소켓당 성능은 이전 세대의 최대 2배, 와트당 성능은 25% 높다고 밝혔다. 데이터센터 로열티 금액은 공개하지 않았다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 4: 분기 칩 출하량 100억 개 돌파, Armv9 고요율 효과 확대</h3>
-<p>전 세계 파트너들은 분기에 Arm 아키텍처 칩 100억 개를 출하했다(전년 대비 15억 개 증가). 스마트폰과 엣지 기기가 Armv9(로열티 요율이 Armv8의 약 두 배 이상)로 빠르게 옮겨 가면서, 소비자 전자 출하가 정체돼도 칩당 평균 로열티(ASP)가 전체 수입을 꾸준히 끌어올린다.</p>
+<h3>🎯 인사이트 4: 로열티 전분기 대비 6.3% 감소, 스마트폰 시장이 성장 일부 상쇄</h3>
+<p>로열티는 6.70억 달러로 전년 대비 8.1% 늘고 전분기 대비 6.3% 줄었다. Q1의 전년 대비 증가율은 22%였다. 회사는 Armv9, CSS처럼 칩당 요율이 높은 기술과 데이터센터 도입 확대가 성장을 이끌었지만, 메모리 가격이 스마트폰 시장에 준 영향이 일부를 상쇄했다고 밝혔다. 파트너가 보고한 분기 칩 출하량은 100억 개를 넘어 전년 동기보다 15억 개 많았다. 칩당 평균 로열티는 공개하지 않았다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 5: Arm PC 점유율 20% 돌파, 피지컬 AI 엣지 로봇 로열티 50% 급증</h3>
-<p>퀄컴 Snapdragon X 시리즈와 이어지는 미디어텍/엔비디아 AI PC 칩 양산으로 Arm PC의 글로벌 점유율이 20%에 달했다. 또한 스마트카, 산업용 엣지 로봇, 무인 이동체 등 '피지컬 AI(Physical AI)' 분야에서 로열티가 전년 대비 최대 50% 늘어 엣지 단말 전반에 경쟁 우위를 구축했다.</p>
+<h3>🎯 인사이트 5: 피지컬 AI 로열티 전년 대비 50% 증가, 주로 자동차</h3>
+<p>회사는 피지컬 AI 로열티 매출이 전년 대비 50% 늘었으며 첨단 운전자 보조와 차량용 인포테인먼트 시스템 도입 확대 덕분이라고 밝혔다. 로봇은 앞으로의 수요원으로 언급했지만 수치는 없었다. PC에서는 Arm 기반이 세계 출하량의 약 20%를 차지하며, 주주서한은 구글의 Googlebook과 NVIDIA의 RTX Spark를 언급했다. 두 분야 모두 로열티 금액은 공개하지 않아 매출 기여도를 판단할 수 없다.</p>
 </div>
 
 ---
 
-## 3. 🛡️ 경쟁 우위와 Q3 가이던스 전망
+## 3. 🛡️ 경쟁 우위와 Q3 FY27 전망
 
 <div class="sb">
-<h3>🏰 핵심 경쟁 우위: 글로벌 아키텍처 표준 지배력, 초저전력 강점, 다양한 서브시스템 생태계</h3>
-<p>전 세계 스마트폰의 99%, 클라우드 서버의 50% 이상, PC의 20%가 Arm 아키텍처를 쓰며, 생태계 개발자는 2,000만 명을 넘는다. 클라우드 연산 전력 소비가 전력망 한계에 다가가면서 Arm의 와트당 성능은 AI 시대에 대체 불가능한 컴퓨팅 표준이 됐다.</p>
+<h3>🏰 핵심 경쟁 우위: 여러 기기에 걸친 아키텍처 보급과 개발자 생태계</h3>
+<p>중간보고서에 따르면 Arm 제품은 거의 모든 스마트폰과 대다수 태블릿, 디지털 TV에 쓰인다. 주주서한은 플랫폼 개발자가 3,000만 명을 넘는다고 밝혔다. 칩 설계가 끝나면 라이선스 고객은 출하하는 칩마다 로열티를 내므로 라이선스 계약은 몇 년 뒤의 로열티까지 좌우한다. Non-GAAP 매출총이익률 97.9%는 매출이 IP 라이선스 중심임을 보여 준다. AGI CPU 출하가 시작되면 매출에 실물 칩이 더해져 매출총이익률이 달라질 수 있다(본문 추론).</p>
 </div>
 
-### 2027 회계연도 3분기(Q3 FY27) 영업 가이던스(공식 발표)
+### Q3 FY27 가이던스(회사 발표)
 
 <div class="sw"><table>
-<thead><tr><th>가이던스 영업 지표</th><th>Q3 FY27 가이던스 범위</th><th>중간값</th><th>예상 전년 대비 성장</th><th>핵심 동력과 달성 가능성</th></tr></thead>
+<thead><tr><th>지표</th><th>범위</th><th>중간값</th><th>YoY</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>총매출 (US$M)</b></td><td>$1,490 – $1,590</td><td><b>$1,540</b></td><td class="good">+24.0%</td><td class="good">🟢 라이선스 계약 갱신 성수기와 서버 양산</td></tr>
-<tr><td><b>Non-GAAP 희석 EPS (US$)</b></td><td>$0.52 – $0.60</td><td><b>$0.56</b></td><td class="good">+21.7%</td><td class="good">🟢 영업 레버리지로 순이익 두 자릿수 성장</td></tr>
-<tr><td><b>연간 매출 전망 (FY27)</b></td><td>$5,850 – $6,050</td><td><b>$5,950</b></td><td class="good">+25.3%</td><td class="good">🟢 연간 성장 목표 견고</td></tr>
-<tr><td><b>연간 Non-GAAP EPS</b></td><td>$2.10 – $2.20</td><td><b>$2.15</b></td><td class="good">+30.3%</td><td class="good">🟢 높은 마진과 로열티가 함께 이익 견인</td></tr>
+<tr><td><b>매출(백만 달러)</b></td><td>1,490 – 1,590</td><td><b>1,540</b></td><td class="good">+24.0%</td><td>전분기 대비 6.7% 증가</td></tr>
+<tr><td><b>Non-GAAP 영업비용(백만 달러)</b></td><td>—</td><td><b>~825</b></td><td>+15.2%</td><td>전분기 대비 6.6% 증가</td></tr>
+<tr><td><b>Non-GAAP 희석 EPS(달러)</b></td><td>0.52 – 0.60</td><td><b>0.56</b></td><td class="good">+30.2%</td><td>전년 동기 0.43달러</td></tr>
 </tbody></table></div>
+
+> 📌 전년 대비는 가이던스 중간값을 Q3 FY26 실적과 비교했다. 당시 매출은 12.42억 달러, Non-GAAP 영업비용은 7.16억 달러였다(본문 추산). 주주서한은 다음 분기 가이던스만 제시했고 FY27 연간 매출이나 EPS 가이던스는 없다.
 
 ---
 
 ## 4. ⚠️ 리스크
 
-<h3 class="risk-red">🔴 고위험 (High Risk)</h3>
+<h3 class="risk-red">🔴 고위험</h3>
 <div class="sb rh"><ul>
-<li><b>오픈소스 RISC-V 생태계의 엣지 점유율 잠식</b>: 마이크로컨트롤러와 IoT 저가 시장이 오픈소스 RISC-V를 빠르게 채택하면 Arm의 저가 IP 라이선스 기반이 장기적으로 잠식될 수 있다.</li>
-<li><b>자체 AGI 칩의 고객과 이해충돌 가능성</b>: AGI CPU 직접 판매는 일부 맞춤형 칩 고객에게 경쟁 우려를 일으킬 수 있어 사업 모델의 균형이 시험대에 오른다.</li>
+<li><b>AGI CPU 확대와 공급</b>: 첫 상업 출하는 FY27 Q4로 예정돼 아직 매출 실적이 없고, 회사는 생산능력을 계속 늘리고 있다고 밝혔다. 중간보고서에 따르면 Arm은 2027년부터 2029년까지의 제조 능력을 확보하려고 2.00억 달러를 선지급할 예정이며 최소 물량에 못 미치면 부족분도 내야 한다.</li>
+<li><b>자체 칩과 고객 관계</b>: Arm이 CPU를 직접 팔면 Arm IP로 자체 서버 칩을 만드는 고객과 경쟁할 수 있다(본문 추론).</li>
 </ul></div>
 
-<h3 class="risk-gold">🟡 중위험 (Medium Risk)</h3>
+<h3 class="risk-gold">🟡 중위험</h3>
 <div class="sb rm"><ul>
-<li><b>퀄컴(Qualcomm) 라이선스 소송과 특허 분쟁 후속</b>: Nuvia 핵심 분쟁 소송에서 불리한 판결이 나오면 일부 PC 칩 로열티 산정 기준과 계약 조건에 영향을 줄 수 있다.</li>
-<li><b>스마트폰 교체 주기 장기화</b>: 글로벌 휴대폰 출하 성장이 둔화되고 있어, Armv9 전환이 느려지면 단기 로열티 급증 폭이 제한된다.</li>
+<li><b>퀄컴과의 소송</b>: 2026년 10월 배심원단은 4개 주장에서 Arm, 2개 주장에서 퀄컴의 손을 들어 주고 퀄컴에 명목상 손해배상을 인정했다. 퀄컴이 일부 로열티 지급을 보류할 수 있는지 등은 법원이 아직 결정하지 않았다.</li>
+<li><b>스마트폰 시장</b>: 메모리 가격은 이번 분기 로열티에 이미 영향을 줬고, 이어지면 로열티 성장은 더 눌릴 수 있다.</li>
 </ul></div>
 
-<h3 class="risk-green">🟢 저위험／잠재 기회 (Low Risk / Opportunity)</h3>
+<h3 class="risk-green">🟢 저위험／잠재 기회</h3>
 <div class="sb rl"><ul>
-<li><b>CSP 자체 CPU 전면 확대 도입</b>: 마이크로소프트, 구글, 아마존의 자체 칩이 x86을 빠르게 대체해 서버당 로열티 가치가 크게 두 배로 늘어난다.</li>
-<li><b>AI PC의 기업 구매·소비자 시장 보급 가속</b>: Windows on Arm 생태계가 성숙해, 2027년 PC 점유율이 30%로 향하면 막대한 로열티 수익을 가져온다.</li>
+<li><b>라이선스가 선행</b>: 회사는 라이선스 성장을 로열티의 선행 지표로 보며 새 설계가 양산되면 로열티가 빨라질 것으로 본다.</li>
+<li><b>은행 차입 없음</b>: 현금 및 단기투자는 36.2억 달러이며 은행 차입금이나 회사채가 없다.</li>
 </ul></div>
 
 ---
 
 ## 5. 📊 밸류에이션
 
-### 글로벌 반도체·컴퓨팅 아키텍처 대형주 비교(Peer Comparison)
+### 밸류에이션 지표(2026/11/4 종가 기준)
 
 <div class="sw"><table>
-<thead><tr><th>기업명 (티커)</th><th>시가총액 (US$B)</th><th>TTM PE</th><th>Forward PE</th><th>매출총이익률 (GM%)</th><th>주요 수혜 제품과 전략적 위치</th></tr></thead>
+<thead><tr><th>지표</th><th>수치</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>Arm Holdings (ARM)</b></td><td><b>148.5</b></td><td><b>78.2x</b></td><td><b>44.5x</b></td><td><b>96.2%</b></td><td class="good">🟢 글로벌 CPU 아키텍처 최강자, 자체 AGI 칩 곧 양산</td></tr>
-<tr><td><b>NVIDIA (NVDA)</b></td><td>3,520.0</td><td>42.5x</td><td>31.2x</td><td>75.5%</td><td class="good">🟢 글로벌 AI GPU 최강자, Grace CPU는 Arm 아키텍처 채택</td></tr>
-<tr><td><b>Broadcom (AVGO)</b></td><td>840.0</td><td>33.8x</td><td>24.5x</td><td>63.0%</td><td class="good">🟢 클라우드 맞춤형 ASIC 선두, 고속 네트워크 스위치 칩</td></tr>
-<tr><td><b>Qualcomm (QCOM)</b></td><td>172.0</td><td>15.8x</td><td>14.2x</td><td>52.4%</td><td class="good">🟢 Snapdragon X 시리즈 AI PC, 차량용 콕핏 칩</td></tr>
-<tr><td><b>Intel (INTC)</b></td><td>108.0</td><td>손실</td><td>24.0x</td><td>38.2%</td><td class="bad">🔴 x86 서버·PC 점유율이 Arm에 계속 잠식</td></tr>
+<tr><td><b>종가</b></td><td>US$191.80</td><td>실적은 같은 날 장 마감 후 발표</td></tr>
+<tr><td><b>시가총액(추산)</b></td><td>2,052억 달러</td><td>10.70억 주</td></tr>
+<tr><td><b>기업가치 EV(추산)</b></td><td>2,016억 달러</td><td>현금 36.2억 차감</td></tr>
+<tr><td><b>PER(Non-GAAP)</b></td><td>95.9x</td><td>최근 네 분기 EPS 2.00달러</td></tr>
+<tr><td><b>PER(GAAP)</b></td><td>220.5x</td><td>최근 네 분기 EPS 0.87달러</td></tr>
+<tr><td><b>PSR</b></td><td>37.6x</td><td>최근 네 분기 매출 54.6억</td></tr>
+<tr><td><b>PBR</b></td><td>22.6x</td><td>—</td></tr>
+<tr><td><b>잉여현금흐름 수익률</b></td><td>0.53%</td><td>최근 네 분기 10.96억</td></tr>
 </tbody></table></div>
 
-> 📌 **동종업계 밸류에이션 해설**: Arm의 선행 PER은 현재 약 44.5x로 반도체 동종업계 대비 프리미엄 구간이다. 높은 밸류에이션은 최대 96%에 이르는 매출총이익률, 세계적으로 독보적인 생태계 지배력, 자체 AGI CPU로 실물 칩 판매에 뛰어들며 열린 백억 달러 규모의 새로운 TAM에서 나온다.
+> 📌 최근 네 분기＝FY26 Q3부터 FY27 Q2까지: Non-GAAP EPS 0.43, 0.60, 0.45, 0.52달러, GAAP EPS 0.21, 0.29, 0.25, 0.12달러, 매출 1,242, 1,490, 1,289, 1,443백만 달러. 시가총액＝주가 × 기말 유통주식 수(본문 추산). 주가는 Yahoo Finance 기준이다.
+
+---
+
+### 동종업체 매출총이익률과 매출 성장률(각 사 최근 분기)
+
+<div class="sw"><table>
+<thead><tr><th>회사</th><th>분기</th><th>Non-GAAP 매출총이익률</th><th>매출 YoY</th><th>코멘트</th></tr></thead>
+<tbody>
+<tr><td><b>Arm (ARM)</b></td><td>FY27 Q2</td><td>97.9%</td><td class="good">+27.1%</td><td>IP 라이선스 중심</td></tr>
+<tr><td><b>NVIDIA (NVDA)</b></td><td>FY27 Q2</td><td>75.0%</td><td class="good">+106%</td><td>Vera CPU는 Arm 기반</td></tr>
+<tr><td><b>Broadcom (AVGO)</b></td><td>FY26 Q3</td><td>75.0%</td><td class="good">+86%</td><td>AI 반도체 매출 221% 증가</td></tr>
+<tr><td><b>Qualcomm (QCOM)</b></td><td>FY26 Q4</td><td>52.4%</td><td class="bad">-7.3%</td><td>Non-GAAP 매출 기준</td></tr>
+<tr><td><b>Intel (INTC)</b></td><td>2026 Q3</td><td>44.1%</td><td class="good">+21%</td><td>GAAP 매출총이익률 43.0%</td></tr>
+</tbody></table></div>
+
+> 📌 수치는 각 사의 실적 발표문에서 가져왔고 퀄컴의 매출총이익률은 조정표로 계산했다. Arm은 라이선스 중심이고 다른 회사는 칩을 팔기 때문에 매출총이익률을 그대로 비교할 수 없다. 동종업체의 예상 PER은 공식 출처가 없어 싣지 않았다.
 
 ---
 
 ## 6. 📋 핵심 관찰
 
-- **라이선스 성장 동력 폭발**: 라이선스 매출 50% 급증해 7.7억 달러 돌파, ATA와 CSS 서브시스템 장기 계약이 칩 설계 착수를 가속.
-- **자체 AGI 칩 전략 돌파**: 20억 달러 매출 기여 예상, Q4 FY27 정식 출하, 사업 모델의 큰 진화.
-- **클라우드 서버 점유율 50% 돌파**: 주요 CSP들이 Arm 아키텍처로 전면 전환해 서버 로열티가 두 배 증가의 강한 흐름을 유지.
-- **분기 출하 100억 개 돌파**: Armv9 보급으로 평균 로열티 요율이 올라 소비자 전자 침체를 상쇄.
-- **PC와 피지컬 AI 동반 성장**: Arm PC 점유율 20% 돌파, 차량·엣지 로봇 로열티는 전년 대비 50% 강하게 증가.
+- <strong>라이선스 50.1% 증가</strong>: 더 평준화된 ACV는 12% 늘었으며 분기 라이선스 매출은 계약 시점의 영향을 받는다.
+- <strong>로열티 전년 대비 8.1% 증가, 전분기 대비 6.3% 감소</strong>: 데이터센터 로열티는 두 배가 됐지만 스마트폰 시장이 성장 일부를 상쇄했다.
+- <strong>이익률 확대</strong>: Non-GAAP 영업이익률은 44.2%로 전년 동기보다 3.1pp 높다. GAAP 영업이익률은 13.9%에 그치며 차이는 주로 주식보상 때문이다.
+- <strong>분기 현금흐름 감소</strong>: 잉여현금흐름은 1.10억 달러로 전년 동기는 4.11억 달러였다. 최근 12개월로는 2% 늘었다.
+- <strong>앞으로 볼 점</strong>: AGI CPU가 FY27 Q4에 예정대로 출하되는지, 로열티가 언제 전분기 대비 증가로 돌아서는지다.
 
-> 💡 **한 줄 요약**: 라이선스 50% 급증, 클라우드 점유율 과반, 자체 AGI 칩 20억 달러 목표라는 굵직한 진전으로 Arm은 단순 IP 라이선서에서 종합 AI 컴퓨팅 솔루션 강자로 질적 도약을 이뤘다.
+> 💡 <strong>한 줄 요약</strong>: Arm의 이번 분기는 라이선스 매출 50% 증가가 이익을 이끌었지만 로열티는 전분기보다 줄었고 분기 현금흐름도 감소했다. 자체 AGI CPU 매출은 FY27 Q4 출하가 시작돼야 확인할 수 있다.
 
 <div class="disc">
-<b>면책 조항 및 저작권 고지</b><br>
-본 보고서의 데이터, 도표, 견해는 연구 참고용일 뿐 어떠한 형태의 매매 권유, 투자 제안, 법률 의견도 아니다. 재무 데이터는 Arm Holdings plc 공식 보도자료와 2026/11/04 실적 발표 공개 정보에서 가져왔다. 반도체 아키텍처와 칩 설계 진행에는 불확실성이 있으므로 투자자는 위험을 독립적으로 평가하고 손익을 스스로 책임져야 한다. 저작권 소유, 전재 시 출처를 밝혀 주십시오.
+<b>면책 조항 (Disclaimer)</b>: 본 보고서는 재무 데이터를 객관적으로 정리하고 산업 전략을 분석한 것으로, 어떠한 증권의 매수·매도·보유 권유도 아니며 목표주가를 제시하지 않는다. 투자자는 스스로 판단하고 투자 위험을 직접 부담해야 한다.<br><br>
+<b>자료 출처(Sources)</b>: Arm FY27 Q2 주주서한과 실적 발표문(SEC Form 6-K, 2026-11-04), Arm FY27 Q2 중간재무보고서(SEC Form 6-K, 2026-11-04), Arm FY27 Q1 주주서한(2026-07-29), FY26 Q4 주주서한(2026-05-06), FY26 Q3 주주서한(2026-02-04), NVIDIA FY27 Q2·Broadcom FY26 Q3·퀄컴 FY26 Q4·Intel 2026 Q3 발표문(SEC Form 8-K), Yahoo Finance 주가(ARM, 2026-11-04).
 </div>

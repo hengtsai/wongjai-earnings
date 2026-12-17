@@ -1,108 +1,117 @@
 ---
-title: "퀄컴(QCOM) Q4 FY26 실적 분석: 자동차 89% 급증해 사상 최대, 데이터센터 부문 신설, 비휴대폰 매출 절반 넘을 전망"
+title: "퀄컴(QCOM) Q4 FY26 실적 분석: 자동차 89% 증가, 휴대폰 26% 감소"
 date: 2026-11-06T00:00:00+08:00
 ticker: "QCOM"
 quarter: "FY2026 Q4"
 logo: "https://www.google.com/s2/favicons?domain=qualcomm.com&sz=128"
 color: "#3253dc"
 translationKey: "qcom-q4-fy2026"
-summary: "Q4 매출 104.4억 달러로 가이던스를 맞췄고 EPS는 $2.17이며, 자동차 매출은 처음으로 20억 달러에 근접했다(+89%). 새로 만든 데이터센터 사업은 하이퍼스케일러용 맞춤형 AI 칩을 공략하며, FY27에는 비휴대폰 매출 비중이 처음으로 절반을 넘을 전망이다."
+summary: "Q4 Non-GAAP 매출은 104.4억 달러로 전년 대비 7.3%, Non-GAAP EPS는 2.17달러로 27.7% 줄었다. 자동차 매출은 19.9억 달러로 89% 늘고 휴대폰 매출은 51.4억 달러로 26% 줄었다. 데이터센터는 FY27부터 QCT에 편입되며 FY27 매출 목표는 50억 달러다."
 tags: ["반도체", "Qualcomm", "QCOM", "차량용 칩", "Snapdragon", "데이터센터", "AI 가속기", "QTL", "5G"]
 author: "Wongjai ⚡"
 draft: false
 ---
 
 <div class="kpi-grid">
-<div class="kpi-card"><div class="label">Q4 Non-GAAP 매출</div><div class="value">104.4억 달러</div><div class="change up">가이던스 상단 도달｜▼ 7% YoY</div></div>
-<div class="kpi-card"><div class="label">Q4 Non-GAAP 매출총이익률</div><div class="value">52.4%</div><div class="change down">▼ 1.8pp QoQ｜원가 상승 영향</div></div>
-<div class="kpi-card"><div class="label">Q4 Non-GAAP EPS</div><div class="value">US$2.17</div><div class="change up">FY26 $10.54</div></div>
-<div class="kpi-card"><div class="label">Q4 차량용 칩 매출</div><div class="value">19.9억 달러</div><div class="change up">▲ 89% YoY｜사상 최대</div></div>
-<div class="kpi-card"><div class="label">Q4 IoT 칩 매출</div><div class="value">18.9억 달러</div><div class="change up">▲ 4% YoY｜PC·산업 견조</div></div>
-<div class="kpi-card"><div class="label">Q4 QTL 라이선스 매출</div><div class="value">13.0억 달러</div><div class="change up">EBT 이익률 70%｜대형 고객 재계약</div></div>
-<div class="kpi-card"><div class="label">FY26 연간 총매출</div><div class="value">432.4억 달러</div><div class="change up">Non-GAAP 최대｜자동차 연간 두 배</div></div>
-<div class="kpi-card"><div class="label">FY26 잉여현금흐름</div><div class="value">86.5억 달러</div><div class="change up">FCF 마진 20.1%｜순현금 건전</div></div>
+<div class="kpi-card"><div class="label">Q4 Non-GAAP 매출</div><div class="value">104.4억 달러</div><div class="change dn">▼7.3% YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 Non-GAAP 매출총이익률</div><div class="value">52.4%</div><div class="change dn">▼3.7pp YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 Non-GAAP EPS</div><div class="value">US$2.17</div><div class="change dn">▼27.7% YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 자동차 매출</div><div class="value">19.9억 달러</div><div class="change up">▲89.0% YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 IoT 매출</div><div class="value">18.9억 달러</div><div class="change up">▲4.5% YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 QTL 라이선스 매출</div><div class="value">13.0억 달러</div><div class="change dn">▼7.5% YoY</div></div>
+<div class="kpi-card"><div class="label">FY26 Non-GAAP 매출</div><div class="value">432.4억 달러</div><div class="change dn">▼2.0% YoY</div></div>
+<div class="kpi-card"><div class="label">FY26 잉여현금흐름</div><div class="value">86.5억 달러</div><div class="change dn">▼32.5% YoY</div></div>
 </div>
 
-> 📌 **수치 기준**: 퀄컴의 회계연도는 2026/9/27에 끝났다. 본문 재무 데이터는 공식 Form 10-K와 Non-GAAP 기준(주식보상, 인수 관련 상각 등 제외)이며, Q4 희석 주식 수는 1,114M주(연간 1,118M주)로 계산했다.
+> 📌 <strong>기준 설명</strong>: 퀄컴 회계연도는 2026/9/27에 끝났고 금액은 미국 달러다. 이번 분기 손익, 부문, 현금흐름은 FY26 Q4 실적 발표문(SEC Form 8-K), 직전 분기는 FY26 Q3 발표문, FY25 연간은 FY25 Q4 발표문에서 가져왔다. 재무상태표는 FY26 Form 10-K와 대조했고, 가이던스는 발표문과 실적 자료, 경영진 발언은 컨퍼런스콜 녹취록을 따랐다. Non-GAAP은 QSI, 주식보상, 인수 관련, 기타 항목을 제외하며, 매출총이익률과 영업이익률은 발표문의 조정표로 계산했다. 희석 주식 수는 Q4와 연간 모두 10.73억 주다. <strong>정정</strong>: 이 글은 2026/12/17에 정정했다. 원문에서 틀린 부분은 다음과 같다. Q3와 전년 동기 비교 수치, 연간 비교에서 FY25의 441.4억 달러가 아니라 FY24의 389.6억 달러를 쓴 점, 57억 달러인 법인세 이익을 5.7억 달러로 적은 점, Non-GAAP 연구개발비·영업이익률·세율, 매출채권·재고자산·총자산·자기자본, 전년 대비 감소인 Q1 FY27 가이던스를 증가로 적은 점, 데이터센터를 독립 부문으로 적은 점, 배당과 동종업체 매출총이익률이다. 공식 출처가 없는 점유율, 수주잔고, 예상 PER은 삭제했다.
 
 ## 1. 📈 핵심 수치 요약
 
-### Q4 FY2026 및 FY2026 연간 연결 손익계산서(백만 달러, 공식 Form 10-K)
+### Q4 FY26 및 FY26 연간 손익계산서(백만 달러)
 
 <div class="sw"><table>
-<thead><tr><th>핵심 지표 (US$M)</th><th>Q4 FY26</th><th>Q3 FY26</th><th>QoQ</th><th>Q4 FY25</th><th>YoY</th><th>가이던스 대비와 핵심 코멘트</th></tr></thead>
+<thead><tr><th>지표</th><th>Q4 FY26</th><th>Q3 FY26</th><th>QoQ</th><th>Q4 FY25</th><th>YoY</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>Non-GAAP 연결 총매출</b></td><td><b>10,442</b></td><td>10,368</td><td class="good">+0.7%</td><td>11,270</td><td class="bad">-7.3%</td><td class="good">🟢 가이던스 상단($10.1-$10.9B)</td></tr>
-<tr><td><b>GAAP 연결 총매출</b></td><td><b>10,322</b></td><td>10,240</td><td class="good">+0.8%</td><td>11,270</td><td class="bad">-8.4%</td><td class="good">🟢 일부 해지 계약의 이연 조정 포함</td></tr>
-<tr><td><b>Non-GAAP 매출총이익률</b></td><td><b>52.4%</b></td><td>54.2%</td><td class="warn">-1.8pp</td><td>55.6%</td><td class="bad">-3.2pp</td><td class="warn">🟡 웨이퍼·패키징 원가 상승이 이익률 압박</td></tr>
-<tr><td><b>Non-GAAP 연구개발비 (R&D)</b></td><td><b>2,246</b></td><td>2,210</td><td class="warn">+1.6%</td><td>2,187</td><td class="warn">+2.7%</td><td class="good">🟢 연구개발비율 21.5%, 서버 AI에 집중 투자</td></tr>
-<tr><td><b>Non-GAAP 영업이익률</b></td><td><b>24.5%</b></td><td>26.2%</td><td class="warn">-1.7pp</td><td>29.2%</td><td class="bad">-4.7pp</td><td class="warn">🟡 선투자 확대</td></tr>
-<tr><td><b>Non-GAAP 세후 순이익</b></td><td><b>2,417</b></td><td>2,525</td><td class="warn">-4.3%</td><td>3,381</td><td class="bad">-28.5%</td><td class="warn">🟡 전년 대비 28.5% 감소</td></tr>
-<tr><td><b>Non-GAAP 희석 EPS</b></td><td><b>$2.17</b></td><td>$2.26</td><td class="warn">-4.0%</td><td>$3.00</td><td class="bad">-27.7%</td><td class="good">🟢 가이던스 중간값($2.05-$2.25) 상회</td></tr>
-<tr><td><b>FY26 연간 Non-GAAP 매출/EPS</b></td><td><b>43,240 ($10.54)</b></td><td>—</td><td>—</td><td>38,962 ($10.22)</td><td class="good"><b>+11.0%</b></td><td class="good">🟢 연간 EPS $10.54, 역대 두 번째</td></tr>
+<tr><td><b>Non-GAAP 매출</b></td><td><b>10,442</b></td><td>9,947</td><td class="good">+5.0%</td><td>11,270</td><td class="bad">-7.3%</td><td>가이던스 97억~105억 달러</td></tr>
+<tr><td><b>GAAP 매출</b></td><td><b>10,322</b></td><td>9,947</td><td class="good">+3.8%</td><td>11,270</td><td class="bad">-8.4%</td><td>고객에게 준 합의금 1.2억 차감</td></tr>
+<tr><td><b>Non-GAAP 매출총이익률</b></td><td><b>52.4%</b></td><td>54.0%</td><td class="bad">-1.6pp</td><td>56.1%</td><td class="bad">-3.7pp</td><td class="warn">🟡 투입 원가 상승</td></tr>
+<tr><td><b>Non-GAAP 연구개발비</b></td><td><b>1,972</b></td><td>1,895</td><td>+4.1%</td><td>1,802</td><td>+9.4%</td><td>매출의 18.9%</td></tr>
+<tr><td><b>Non-GAAP 영업이익</b></td><td><b>2,769</b></td><td>2,776</td><td class="bad">-0.3%</td><td>3,808</td><td class="bad">-27.3%</td><td>—</td></tr>
+<tr><td><b>Non-GAAP 영업이익률</b></td><td><b>26.5%</b></td><td>27.9%</td><td class="bad">-1.4pp</td><td>33.8%</td><td class="bad">-7.3pp</td><td class="warn">🟡 매출총이익률 하락, 연구개발비 증가</td></tr>
+<tr><td><b>Non-GAAP 순이익</b></td><td><b>2,332</b></td><td>2,356</td><td class="bad">-1.0%</td><td>3,257</td><td class="bad">-28.4%</td><td>—</td></tr>
+<tr><td><b>Non-GAAP 희석 EPS(달러)</b></td><td><b>2.17</b></td><td>2.21</td><td class="bad">-1.8%</td><td>3.00</td><td class="bad">-27.7%</td><td>가이던스 2.05~2.25달러</td></tr>
+<tr><td><b>GAAP 영업이익</b></td><td><b>1,356</b></td><td>1,626</td><td class="bad">-16.6%</td><td>2,918</td><td class="bad">-53.5%</td><td>주식보상 8.73억 반영</td></tr>
+<tr><td><b>GAAP 희석 EPS(달러)</b></td><td><b>1.17</b></td><td>1.87</td><td class="bad">-37.4%</td><td>-2.89</td><td class="good">흑자 전환</td><td>전년 동기에 세무 평가충당금 설정</td></tr>
+<tr><td><b>FY26 연간 Non-GAAP 매출</b></td><td><b>43,240</b></td><td>—</td><td>—</td><td>44,141</td><td class="bad">-2.0%</td><td>비교 기간은 FY25 연간</td></tr>
+<tr><td><b>FY26 연간 Non-GAAP EPS(달러)</b></td><td><b>10.54</b></td><td>—</td><td>—</td><td>12.03</td><td class="bad">-12.4%</td><td>비교 기간은 FY25 연간</td></tr>
 </tbody></table></div>
 
-> 📌 **세율과 GAAP 주석**: Q4 GAAP EPS는 $1.17(세무 조정과 자산 상각 포함)이다. FY26 연간 GAAP EPS는 $12.70으로, 주로 5.7억 달러의 세무 평가충당금 환입 이익을 인식했기 때문이다. Q4 Non-GAAP 유효세율은 **14.8%**(연간 평균 14.5%)다.
+> 📌 <strong>세율과 GAAP</strong>: Q4 GAAP와 Non-GAAP EPS의 차이는 주로 주식보상 주당 0.72달러와 기타 항목 0.20달러에서 나왔다. FY26 연간 GAAP 매출은 431.2억 달러, GAAP EPS는 12.70달러이며, 이 가운데 Q2에 평가충당금을 환입해 생긴 법인세 이익이 57억 달러, 주당 약 5.32달러다. Non-GAAP 유효세율은 Q4 12.5%, 연간 약 13%다.
 
 ---
 
-### 매출 구성: QCT 칩 3대 부문과 QTL 라이선스(백만 달러)
+### Q4 매출 구성: QCT 3개 분야와 QTL(백만 달러)
 
 <div class="sw"><table>
-<thead><tr><th>사업 부문</th><th>Q4 FY26 매출</th><th>Q4 FY25 매출</th><th>전년 대비 변동</th><th>비중</th><th>핵심 수요 모멘텀</th></tr></thead>
+<thead><tr><th>구분</th><th>Q4 FY26</th><th>Q4 FY25</th><th>YoY</th><th>매출 비중</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>QCT - Handsets(휴대폰)</b></td><td><b>5,137</b></td><td>6,973</td><td class="bad"><b>-26.3%</b></td><td>49.2%</td><td class="warn">🟡 애플 모뎀 전환기와 교체 수요 둔화</td></tr>
-<tr><td><b>QCT - Automotive(자동차)</b></td><td><b>1,990</b></td><td>1,053</td><td class="good"><b>+89.0%</b></td><td>19.1%</td><td class="good">🟢 사상 최대, 디지털 콕핏과 자율주행 확대</td></tr>
-<tr><td><b>QCT - IoT(사물인터넷/PC)</b></td><td><b>1,888</b></td><td>1,815</td><td class="good"><b>+4.0%</b></td><td>18.1%</td><td class="good">🟢 Snapdragon X 시리즈 AI PC 침투율 상승</td></tr>
-<tr><td><b>QTL(기술 라이선스 사업)</b></td><td><b>1,304</b></td><td>1,402</td><td class="bad"><b>-7.0%</b></td><td>12.5%</td><td class="good">🟢 EBT 이익률 70%, 애플·화웨이 재계약</td></tr>
-<tr><td><b>QCT 합계</b></td><td><b>9,015</b></td><td>9,841</td><td class="bad"><b>-8.4%</b></td><td>86.3%</td><td class="good">🟢 자동차·IoT 합계 전년 대비 36% 증가</td></tr>
+<tr><td><b>QCT 휴대폰</b></td><td><b>5,137</b></td><td>6,961</td><td class="bad">-26.2%</td><td>49.2%</td><td class="warn">🟡 메모리 상황이 휴대폰 시장에 영향</td></tr>
+<tr><td><b>QCT 자동차</b></td><td><b>1,990</b></td><td>1,053</td><td class="good">+89.0%</td><td>19.1%</td><td>회사 발표 기준 분기 최대</td></tr>
+<tr><td><b>QCT IoT</b></td><td><b>1,888</b></td><td>1,807</td><td class="good">+4.5%</td><td>18.1%</td><td>산업·네트워크·로봇 20% 증가</td></tr>
+<tr><td><b>QCT 합계</b></td><td><b>9,015</b></td><td>9,821</td><td class="bad">-8.2%</td><td>86.3%</td><td>EBT 이익률 24%, 전년 29%</td></tr>
+<tr><td><b>QTL 기술 라이선스</b></td><td><b>1,304</b></td><td>1,409</td><td class="bad">-7.5%</td><td>12.5%</td><td>EBT 이익률 70%, 전년 72%</td></tr>
 </tbody></table></div>
 
-> 🌍 **고객 구성 전환**: 비휴대폰 사업(자동차＋IoT＋곧 양산될 데이터센터)의 기여도는 전년 동기 29%에서 <strong>43%</strong>로 빠르게 높아졌고, FY27에는 50%를 넘어 휴대폰 단일 사이클 의존에서 벗어날 전망이다.
+> 🌍 <strong>비휴대폰 비중</strong>: 자동차와 IoT를 합치면 38.8억 달러로 전년 대비 36% 늘었고 QCT 매출의 43%를 차지했다. 전년 동기는 29%였다. FY26 QCT에는 데이터센터가 들어 있지 않다. 회사는 FY27에 데이터센터를 포함한 비휴대폰 매출이 QCT의 50%를 넘을 것으로 본다. 비중은 Non-GAAP 매출 기준이다(본문 추산).
 
 ---
 
-### 재무상태표와 현금흐름 요약(백만 달러, 공식 Form 10-K)
+### 재무상태표와 현금흐름(백만 달러)
 
 <div class="sw"><table>
-<thead><tr><th>재무상태와 현금 지표</th><th>FY2026 기말</th><th>FY2025 기말</th><th>전년 대비 변동</th><th>재무 구조와 회전율</th></tr></thead>
+<thead><tr><th>지표</th><th>FY26 기말／연간</th><th>FY25 기말／연간</th><th>YoY</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>현금 및 유가증권 합계</b></td><td><b>7,681</b></td><td>8,565</td><td class="warn">-10.3%</td><td class="good">🟢 현금 $4,636M, 유가증권 $3,045M 포함</td></tr>
-<tr><td><b>매출채권 (AR)</b></td><td><b>3,892</b></td><td>4,215</td><td class="good">-7.7%</td><td class="good">🟢 DSO 34일의 건전한 낮은 수준 유지</td></tr>
-<tr><td><b>재고자산 순액 (Inventories)</b></td><td><b>5,124</b></td><td>5,380</td><td class="good">-4.8%</td><td class="good">🟢 재고회전일수 92일, 유통 재고 건전</td></tr>
-<tr><td><b>총자산 (Total Assets)</b></td><td><b>54,820</b></td><td>51,240</td><td class="good">+7.0%</td><td class="good">🟢 탄탄한 재무 구조, 순자산 278억 달러</td></tr>
-<tr><td><b>영업활동 현금흐름 (OCF)</b></td><td><b>11,145</b></td><td>14,012</td><td class="warn">-20.5%</td><td class="good">🟢 연간 백억 달러대 현금 유입 유지, 체질 탄탄</td></tr>
-<tr><td><b>설비투자 (CapEx)</b></td><td><b>2,494</b></td><td>1,192</td><td class="warn">+109.2%</td><td class="warn">🟡 테스트 장비와 자체 서버 칩 투자 확대</td></tr>
-<tr><td><b>잉여현금흐름 (FCF)</b></td><td><b>8,651</b></td><td>12,820</td><td class="warn">-32.5%</td><td class="good">🟢 FCF 전환율 82%, 배당·자사주 매입 뒷받침</td></tr>
+<tr><td><b>현금 및 유가증권</b></td><td><b>7,681</b></td><td>10,155</td><td class="bad">-24.4%</td><td>FY25는 별도로 사용제한 현금 23.2억</td></tr>
+<tr><td><b>매출채권</b></td><td><b>4,199</b></td><td>4,315</td><td>-2.7%</td><td>매출 약 37일분</td></tr>
+<tr><td><b>재고자산</b></td><td><b>8,640</b></td><td>6,526</td><td class="bad">+32.4%</td><td class="warn">🟡 약 155일분, 전년 118일분</td></tr>
+<tr><td><b>총자산</b></td><td><b>60,829</b></td><td>50,143</td><td>+21.3%</td><td>이연법인세자산과 영업권 증가</td></tr>
+<tr><td><b>단기·장기 차입금</b></td><td><b>15,112</b></td><td>14,811</td><td>+2.0%</td><td>순차입금 약 74.3억</td></tr>
+<tr><td><b>자기자본</b></td><td><b>30,401</b></td><td>21,206</td><td class="good">+43.4%</td><td>—</td></tr>
+<tr><td><b>영업현금흐름(연간)</b></td><td><b>11,145</b></td><td>14,012</td><td class="bad">-20.5%</td><td>—</td></tr>
+<tr><td><b>설비투자(연간)</b></td><td><b>2,494</b></td><td>1,192</td><td>+109.2%</td><td>엔지니어링 기반과 칩 테스트</td></tr>
+<tr><td><b>잉여현금흐름(연간)</b></td><td><b>8,651</b></td><td>12,820</td><td class="bad">-32.5%</td><td>Non-GAAP 순이익의 76%</td></tr>
+<tr><td><b>배당과 자사주 매입(연간)</b></td><td><b>11,671</b></td><td>12,596</td><td>-7.3%</td><td>잉여현금흐름보다 많음</td></tr>
 </tbody></table></div>
+
+> 📌 매출채권은 재무상태표 합계로 미청구분 15.0억 달러를 포함한다. 청구된 금액만 보면 26.7억 달러이고 FY25는 28.6억 달러였다. 일수는 Q4 GAAP 매출과 매출원가, 91일로 계산했다. 잉여현금흐름＝영업현금흐름－설비투자, 순차입금＝차입금－현금 및 유가증권(본문 추산).
 
 ---
 
-## 2. 🔍 5대 핵심 인사이트와 경영진 발언
+## 2. 🔍 5대 핵심 인사이트
 
 <div class="sb">
-<h3>🎯 인사이트 1: 차량용 칩 89% 급증해 20억 달러 근접, 비휴대폰 사업 비중 곧 절반</h3>
-<p>Q4 차량용 칩 매출은 19.9억 달러로 사상 최대를 기록했고, 연간으로는 두 배가 됐으며 IoT와 합쳐 전년 대비 36% 늘었다. Snapdragon Digital Chassis 누적 수주잔고는 450억 달러를 넘었다. 크리스티아노 아몬 CEO는 FY27 비휴대폰 사업 성장률이 60%를 넘어 QCT 매출의 50%를 공식적으로 넘어설 것이라고 밝혀, 퀄컴이 순수 휴대폰 칩 업체에서 지능형 엣지 선두주자로 질적 전환을 이뤘음을 보여줬다.</p>
+<h3>🎯 인사이트 1: 자동차 매출 전년 대비 89% 증가, 자동차와 IoT 합계 36% 증가</h3>
+<p>Q4 자동차 매출은 19.9억 달러로 회사는 분기 최대 기록이라고 밝혔다. FY26 연간은 60.0억 달러로 전년 대비 52% 늘었다. 아카시 팔키왈라 CFO는 5세대 컴퓨팅 플랫폼용 통합 모듈 채택 확대가 성장을 이끌었다고 했고, 크리스티아노 아몬 CEO는 자동차 연 환산 매출이 약 80억 달러라고 말했다. IoT 매출은 18.9억 달러로 4.5% 늘었다. 산업·네트워크·로봇 제품은 20% 늘었지만 소비자 제품이 메모리 공급 제약을 받아 일부 상쇄됐다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 2: 애플 자체 5G 모뎀 전환기 가시화, 휴대폰 매출 전년 대비 26% 감소했지만 ASP는 유지</h3>
-<p>휴대폰 칩 매출은 51.37억 달러로 줄었는데, 주로 iPhone이 자체 모뎀 칩을 점차 도입하고 안드로이드 교체 주기가 길어졌기 때문이다. 그러나 퀄컴은 Snapdragon 8 Gen 5로 플래그십 안드로이드 진영(삼성, 샤오미, 아너)에서 점유율 80% 이상을 차지하며, 고가 ASP는 전분기 대비 4% 올랐다. 경영진은 FY27 스마트폰 출하량이 보합일 것으로 보지만, 고성능 엣지 AI 연산 수요 덕분에 플래그십 시장에서 가격 결정력은 유지된다.</p>
+<h3>🎯 인사이트 2: 휴대폰 매출 전년 대비 26% 감소, 애플 제품 매출은 계속 하락</h3>
+<p>Q4 휴대폰 매출은 51.4억 달러다. 회사는 업계 전반의 메모리 상황이 세계 스마트폰 시장에 미친 영향을 반영했다고 설명했다. FY26 휴대폰 매출은 240.7억 달러로 전년 대비 13% 줄었으며, 10-K는 일부 대형 고객이 생산 계획을 조정해 재고를 줄인 것을 주된 이유로 들었다. 10-K에 따르면 애플은 이미 일부 휴대폰에 자체 모뎀을 쓰고 있고, 회사는 앞으로 애플이 주로 자체 제품을 쓸 것으로 본다. Q1 FY27 휴대폰 매출은 전분기 대비 한 자릿수 중반의 감소율로 제시했으며, 안드로이드 성장은 애플 제품 매출 감소로 상쇄된다. 회사 계획은 2027년 세계 휴대폰 출하량이 보합에서 감소라고 가정한다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 3: 데이터센터 부문 공식 신설, 하이퍼스케일러 맞춤형 AI 칩 공략</h3>
-<p>실적 발표의 가장 큰 전략적 하이라이트는 Q1 FY27부터 'Data Center' 부문을 별도로 공시한다는 것이다. 크리스티아노 아몬은 맞춤형 서버 CPU와 AI 추론 가속기를 북미 대형 하이퍼스케일러 두 곳이 구매했으며, 첫 분기 출하가 6.5억 달러를 넘고, FY27 목표는 50억 달러, 연말 런레이트는 70억 달러라고 확인했다. 퀄컴은 고효율 아키텍처로 엣지에서 데이터센터 클라우드의 주전장으로 본격 진입한다.</p>
+<h3>🎯 인사이트 3: 데이터센터는 FY27부터 QCT에 편입, 매출 목표 50억 달러</h3>
+<p>데이터센터는 FY26에 비보고 부문이었지만 Q1 FY27부터 QCT에 편입돼 휴대폰, 자동차, IoT와 나란히 매출 분야로 공시된다. 이 때문에 Q1 QCT EBT 이익률 가이던스가 약 3%포인트 낮아진다. 회사는 Q1 FY27에 대형 클라우드 고객 두 곳에 맞춤형 칩 출하를 시작하며 데이터센터 매출이 6.5억 달러를 넘을 것으로 본다. FY27 목표는 50억 달러, 연말 연 환산 규모는 약 70억 달러다. 아마존과의 협력은 여러 세대의 맞춤형 칩과 광 연결을 포함하고, 함께 부여한 워런트는 십 년간 최대 600억 달러의 잠재 구매와 연결된다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 4: QTL 특허 간판 견고, 애플·화웨이·트랜션 장기 계약 모두 갱신</h3>
-<p>QTL 라이선스 사업의 분기 매출은 13.04억 달러, EBT 이익률은 70%에 달해 특허 수입이 끊길 수 있다는 시장의 우려를 해소했다. 퀄컴은 Apple, 화웨이, 트랜션과의 다년간 5G/6G 라이선스 계약 연장을 마쳐 향후 3–5년간 매년 50–55억 달러의 안정적인 현금흐름을 확보했으며, 이는 서버와 엣지 AI 전환을 위한 견고한 이익 안전망이 된다.</p>
+<h3>🎯 인사이트 4: 애플·화웨이·트랜션과 장기 라이선스 갱신</h3>
+<p>QTL의 Q4 매출은 13.0억 달러로 전년 대비 7.5% 줄었고 EBT 이익률은 70%다. FY26 매출은 55.6억 달러로 FY25의 55.8억 달러와 비슷하며 EBT 이익률은 72%다. 회사는 애플, 화웨이, 트랜션과 장기 라이선스 계약을 마쳤고 QTL의 매출 수준과 장기 매출 전망은 그대로이며, 앞으로 몇 년간 대형 휴대폰 고객의 계약 갱신이 없다고 밝혔다. 다음 갱신 주기는 FY30부터 FY33까지다. 계약 세부 내용은 공개하지 않았다.</p>
 </div>
 
 <div class="sb">
-<h3>🎯 인사이트 5: 파운드리·첨단 패키징 원가 상승이 마진 압박, 전면 가격 인상 효과는 하반기에 나타나</h3>
-<p>Q4 Non-GAAP 매출총이익률은 52.4%로 낮아졌는데, 주로 파운드리 가격 인상과 메모리 등 자재 원가 상승 때문이다. 아카시 팔키왈라 CFO는 맞춤형 데이터센터 칩이 초기에는 매출총이익률을 낮추지만 영업이익 금액은 크게 늘린다고 짚었다. 전 제품군 가격 인상은 10월에 이미 시행됐으며, FY27 하반기에는 QCT 매출총이익률이 48%–50%의 역사적 정상 범위로 돌아올 것으로 예상된다.</p>
+<h3>🎯 인사이트 5: 매출총이익률 전년 대비 3.7pp 하락, 가격 인상 효과는 FY27 하반기에 모두 반영</h3>
+<p>Q4 Non-GAAP 매출총이익률은 52.4%로 Q3보다 1.6pp, 전년 동기보다 3.7pp 낮다. 회사는 웨이퍼 제조, 조립·테스트, 첨단 패키징, 메모리 등 투입 원가가 전반적으로 올라 제품 가격을 조정하고 있다고 밝혔다. CFO는 효과가 Q2 FY27부터 나타나 하반기에 모두 반영되고, 기준 매출총이익률은 과거 범위인 48%에서 50%의 하단으로 돌아간다고 말했다. 데이터센터용 맞춤형 칩은 별도로 매출총이익률을 낮추지만 영업이익률에는 도움이 된다.</p>
 </div>
 
 ---
@@ -110,92 +119,99 @@ draft: false
 ## 3. 🛡️ 경쟁 우위와 Q1 FY27 전망
 
 <div class="sb">
-<h3>🏰 핵심 경쟁 우위: 무선통신 특허 기반과 디지털 콕핏 생태계</h3>
-<p>퀄컴은 대체 불가능한 셀룰러 연결 기본 특허 포트폴리오를 전 세계적으로 보유하고(QTL이 70% 고이익 완충 역할), Snapdragon 브랜드로 연산, 모뎀, NPU, 소프트웨어 스택을 세계 일류 완성차와 PC 브랜드에 깊이 묶어, 엣지 AI 추론과 차량용 연산에서 매우 높은 전환 비용 장벽을 쌓았다.</p>
+<h3>🏰 핵심 경쟁 우위: 통신 특허 라이선스와 여러 기기를 아우르는 칩 플랫폼</h3>
+<p>QTL은 통신 특허 라이선스로 수익을 내며 FY26 매출은 55.6억 달러, EBT 이익률은 72%다. 애플, 화웨이, 트랜션과의 장기 계약도 갱신했다. QCT 칩은 휴대폰, 자동차, PC, 네트워크 장비, 산업용 기기에 쓰이며 FY26 자동차와 IoT 합계 매출은 131.4억 달러로 QCT의 35%를 차지했다. 전년은 28%였다(본문 추산).</p>
 </div>
 
-### Q1 FY2027 가이던스(회사 발표)
+### Q1 FY27 가이던스(회사 발표)
 
 <div class="sw"><table>
-<thead><tr><th>가이던스 항목</th><th>Q1 FY27 가이던스 범위</th><th>중간값</th><th>YoY 성장 예상</th><th>달성 가능성</th></tr></thead>
+<thead><tr><th>지표</th><th>범위</th><th>중간값</th><th>YoY</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>총매출 (US$M)</b></td><td>10,400 – 11,200</td><td><b>10,800</b></td><td>+3.5%</td><td class="good">🟢 데이터센터 신사업 기여</td></tr>
-<tr><td><b>QCT 칩 매출 (US$M)</b></td><td>9,000 – 9,600</td><td><b>9,300</b></td><td>+4.2%</td><td class="good">🟢 자동차·데이터센터 확대로 휴대폰 공백 메움</td></tr>
-<tr><td><b>QTL 라이선스 매출 (US$M)</b></td><td>1,300 – 1,500</td><td><b>1,400</b></td><td>+1.8%</td><td class="good">🟢 대형 고객 모두 재계약, 운영 매우 안정</td></tr>
-<tr><td><b>Non-GAAP 희석 EPS</b></td><td><b>$2.15 – $2.35</b></td><td><b>$2.25</b></td><td>+1.4%</td><td class="good">🟢 선행 연구개발이 이익 압박</td></tr>
-<tr><td><b>데이터센터 첫 분기 출하</b></td><td><b>> 650M</b></td><td>700M</td><td>신규 항목</td><td class="good">🟢 연간 목표 $5.0B, 클라우드 대기업 검증 순조</td></tr>
-<tr><td><b>Non-GAAP 유효세율</b></td><td>14.0% – 15.0%</td><td>14.5%</td><td>—</td><td class="good">🟢 회사 장기 가이던스의 정상 범위 내</td></tr>
+<tr><td><b>매출(백만 달러)</b></td><td>10,400 – 11,200</td><td><b>10,800</b></td><td class="bad">-11.9%</td><td>전분기 대비 3.4% 증가</td></tr>
+<tr><td><b>QCT 매출(백만 달러)</b></td><td>9,000 – 9,600</td><td><b>9,300</b></td><td class="bad">-12.4%</td><td>데이터센터 포함, 전년 동기는 미포함</td></tr>
+<tr><td><b>QTL 매출(백만 달러)</b></td><td>1,300 – 1,500</td><td><b>1,400</b></td><td class="bad">-12.1%</td><td>EBT 이익률 72%에서 76%</td></tr>
+<tr><td><b>Non-GAAP 희석 EPS(달러)</b></td><td>2.15 – 2.35</td><td><b>2.25</b></td><td class="bad">-35.7%</td><td>전년 동기 3.50달러</td></tr>
+<tr><td><b>GAAP 희석 EPS(달러)</b></td><td>1.03 – 1.23</td><td><b>1.13</b></td><td class="bad">-59.4%</td><td>전년 동기 2.78달러</td></tr>
+<tr><td><b>데이터센터 매출(백만 달러)</b></td><td>&gt; 650</td><td>—</td><td>—</td><td>QCT에 포함</td></tr>
+<tr><td><b>Non-GAAP 유효세율</b></td><td>12.5%</td><td>—</td><td>—</td><td>FY27 연간도 동일</td></tr>
 </tbody></table></div>
+
+> 📌 전년 대비는 가이던스 중간값을 Q1 FY26 실적과 비교했고, 전분기 대비는 Q4 Non-GAAP 매출을 기준으로 계산했다(본문 추산). 회사는 이 밖에 휴대폰 매출은 전분기 대비 한 자릿수 중반의 감소율, 자동차와 IoT 합계는 대체로 보합, QCT EBT 이익률은 20%에서 22%, Non-GAAP 영업비용은 약 28억 달러로 본다.
 
 ---
 
 ## 4. ⚠️ 리스크
 
-<h3 class="risk-red">🔴 고위험 (High Risk)</h3>
+<h3 class="risk-red">🔴 고위험</h3>
 <div class="sb rh"><ul>
-<li><b>애플 모뎀 교체 가속</b>: iPhone 18에서 자체 5G 모뎀 채택이 전면 가속하면 퀄컴 휴대폰 칩 매출이 15%–20% 더 줄어든다.</li>
-<li><b>데이터센터 맞춤형 칩 확대 지연</b>: 하이퍼스케일러의 설비투자 방향 전환이나 검증 일정 지연은 FY27 매출 목표 50억 달러 달성에 타격을 줄 수 있다.</li>
+<li><b>애플의 자체 모뎀 전환</b>: 10-K는 QCT 매출, 영업 실적, 현금흐름에 상당한 부정적 영향을 줄 것이라고 밝혔다.</li>
+<li><b>데이터센터 확대가 소수 고객에 집중</b>: CEO는 FY27 목표 50억 달러의 대부분이 클라우드 고객 두 곳에서 나온다고 했다. Q1 가이던스는 6.5억 달러 초과에 그쳐 이후 분기마다 늘어나야 한다.</li>
 </ul></div>
 
-<h3 class="risk-gold">🟡 중위험 (Medium Risk)</h3>
+<h3 class="risk-gold">🟡 중위험</h3>
 <div class="sb rm"><ul>
-<li><b>첨단 공정 원가 전가 지연</b>: TSMC 등 파운드리의 가격 인상을 휴대폰 업체에 완전히 전가하지 못하면 FY27 상반기 QCT 영업이익률이 압박받는다.</li>
-<li><b>글로벌 스마트폰 시장 지속 부진</b>: 중저가 Android 기종 판매 회복이 더뎌 IoT와 통신 칩 재고 조정 속도를 늦춘다.</li>
+<li><b>투입 원가 상승</b>: 가격 인상 효과는 FY27 하반기에야 모두 반영돼 그전까지 매출총이익률 압박이 남는다.</li>
+<li><b>메모리 공급과 가격</b>: 10-K는 현재의 공급 제약과 가격 상승이 여러 휴대폰 고객의 수요에 영향을 줄 것으로 본다. 회사의 기말 재고자산은 전년 대비 32.4% 늘었다.</li>
 </ul></div>
 
-<h3 class="risk-green">🟢 저위험／잠재 기회 (Low Risk / Opportunity)</h3>
+<h3 class="risk-green">🟢 저위험／잠재 기회</h3>
 <div class="sb rl"><ul>
-<li><b>엣지 AI PC·차량 보급 가속</b>: Copilot+ PC 보급으로 Snapdragon X Elite 시리즈 출하가 늘어 비휴대폰 사업 매출 성장을 가속한다.</li>
-<li><b>6G 특허 준비와 IoT 폭발</b>: 차세대 표준이 확립되면 퀄컴의 특허 영향력이 더 넓어져 라이선스 수입의 하방 지지력은 문제없다.</li>
+<li><b>자동차 매출 기반</b>: 연 환산 매출은 약 80억 달러이며 5세대 Snapdragon Digital Chassis는 9월 분기에 출하를 시작했다.</li>
+<li><b>라이선스 수입 가시성</b>: 세 고객이 계약을 갱신했고, 회사는 앞으로 몇 년간 대형 휴대폰 고객의 계약 갱신이 없다고 밝혔다.</li>
 </ul></div>
 
 ---
 
 ## 5. 📊 밸류에이션
 
-### 밸류에이션 지표와 과거 범위 비교
+### 밸류에이션 지표(2026/11/5 종가 기준)
 
 <div class="sw"><table>
-<thead><tr><th>핵심 밸류에이션 지표</th><th>최신 수치</th><th>과거 5년 중앙값</th><th>할증·할인 여부</th><th>밸류에이션 결론</th></tr></thead>
+<thead><tr><th>지표</th><th>수치</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>최신 주가 (US$)</b></td><td><b>$154.58</b></td><td>$142.00</td><td>+8.8%</td><td class="good">🟢 52주 범위 $121.99 - $259.92</td></tr>
-<tr><td><b>시가총액 (Market Cap)</b></td><td><b>1,660억 달러</b></td><td>1,550억 달러</td><td>+7.1%</td><td class="good">🟢 글로벌 반도체 시가총액 상위 10위</td></tr>
-<tr><td><b>TTM Non-GAAP PE</b></td><td><b>14.6x</b></td><td>16.5x</td><td class="good">-11.5%</td><td class="good">🟢 기술주·동종업체 대비 가성비 매우 높음</td></tr>
-<tr><td><b>2027E Forward PE</b></td><td><b>13.8x</b></td><td>15.2x</td><td class="good">-9.2%</td><td class="good">🟢 데이터센터 확대가 아직 주가에 충분히 반영되지 않음</td></tr>
-<tr><td><b>EV / EBITDA</b></td><td><b>12.5x</b></td><td>13.8x</td><td class="good">-9.4%</td><td class="good">🟢 영업현금흐름 강력, 기업가치 매력적</td></tr>
-<tr><td><b>배당수익률 (Dividend Yield)</b></td><td><b>2.20%</b></td><td>2.10%</td><td class="good">+10bps</td><td class="good">🟢 연간 배당 3.40달러, 21년 연속 인상</td></tr>
-<tr><td><b>FCF 수익률 (FCF Yield)</b></td><td><b>5.21%</b></td><td>4.80%</td><td class="good">+41bps</td><td class="good">🟢 현금 창출 기계, 방어력 탁월</td></tr>
+<tr><td><b>종가</b></td><td>US$156.75</td><td>실적 발표일 종가 173.19달러</td></tr>
+<tr><td><b>시가총액(추산)</b></td><td>1,680억 달러</td><td>10.72억 주</td></tr>
+<tr><td><b>기업가치 EV(추산)</b></td><td>1,755억 달러</td><td>순차입금 74.3억</td></tr>
+<tr><td><b>PER(Non-GAAP)</b></td><td>14.9x</td><td>EPS 10.54달러</td></tr>
+<tr><td><b>PER(GAAP)</b></td><td>12.3x</td><td>EPS에 법인세 이익 5.32달러 포함</td></tr>
+<tr><td><b>PSR</b></td><td>3.9x</td><td>GAAP 매출 기준</td></tr>
+<tr><td><b>EV/Non-GAAP 영업이익</b></td><td>13.3x</td><td>영업이익 132.4억</td></tr>
+<tr><td><b>배당수익률</b></td><td>2.35%</td><td>분기 0.92달러, 연 환산 3.68달러</td></tr>
+<tr><td><b>잉여현금흐름 수익률</b></td><td>5.15%</td><td>—</td></tr>
 </tbody></table></div>
+
+> 📌 배수는 모두 FY26 연간 수치로 계산했다(본문 추산). 시가총액＝주가 × 기말 유통주식 수, EV＝시가총액＋차입금 151.1억 달러－현금 및 유가증권 76.8억 달러. 주가는 Yahoo Finance의 배당 미조정 종가다.
 
 ---
 
-### 반도체·칩 동종업체 밸류에이션 비교(Peer Comparison)
+### 동종업체 매출총이익률과 매출 성장률(각 사 최근 분기)
 
 <div class="sw"><table>
-<thead><tr><th>기업명 (Ticker)</th><th>시가총액 (US$B)</th><th>TTM PE</th><th>Forward PE</th><th>매출총이익률 (GM%)</th><th>매출 성장 (YoY)</th><th>동종업체 포지셔닝</th></tr></thead>
+<thead><tr><th>회사</th><th>분기</th><th>Non-GAAP 매출총이익률</th><th>매출 YoY</th><th>코멘트</th></tr></thead>
 <tbody>
-<tr><td><b>Qualcomm (QCOM)</b></td><td><b>166.0</b></td><td><b>14.6x</b></td><td><b>13.8x</b></td><td><b>52.4%</b></td><td>-7.3%</td><td class="good">🟢 비휴대폰 전환, 뚜렷한 저평가로 안전마진 높음</td></tr>
-<tr><td><b>Broadcom (AVGO)</b></td><td>840.5</td><td>34.2x</td><td>26.5x</td><td>62.8%</td><td>+42.0%</td><td class="warn">🟡 ASIC·소프트웨어 두 엔진, 고성장 프리미엄</td></tr>
-<tr><td><b>AMD (AMD)</b></td><td>242.0</td><td>42.5x</td><td>28.0x</td><td>53.5%</td><td>+17.5%</td><td class="warn">🟡 MI350/MI400으로 추격 가속, PER 높음</td></tr>
-<tr><td><b>Intel (INTC)</b></td><td>108.5</td><td>26.8x</td><td>21.5x</td><td>40.2%</td><td>-3.0%</td><td class="bad">🔴 파운드리 적자 부담, 전환기 진통 극심</td></tr>
-<tr><td><b>NVIDIA (NVDA)</b></td><td>3,520.0</td><td>52.0x</td><td>35.5x</td><td>74.8%</td><td>+94.0%</td><td class="warn">🟡 AI 데이터센터 절대 강자, 최고 수준 밸류에이션</td></tr>
+<tr><td><b>Qualcomm (QCOM)</b></td><td>FY26 Q4</td><td>52.4%</td><td class="bad">-7.3%</td><td>휴대폰이 매출의 49.2%</td></tr>
+<tr><td><b>Broadcom (AVGO)</b></td><td>FY26 Q3</td><td>75.0%</td><td class="good">+86%</td><td>AI 반도체 매출 221% 증가</td></tr>
+<tr><td><b>AMD (AMD)</b></td><td>2026 Q3</td><td>56%</td><td class="good">+45%</td><td>데이터센터 매출 97% 증가</td></tr>
+<tr><td><b>Intel (INTC)</b></td><td>2026 Q3</td><td>44.1%</td><td class="good">+21%</td><td>GAAP 매출총이익률 43.0%</td></tr>
+<tr><td><b>NVIDIA (NVDA)</b></td><td>FY27 Q2</td><td>75.0%</td><td class="good">+106%</td><td>매출 962.2억 달러</td></tr>
 </tbody></table></div>
 
-> 📌 **동종업체 비교**: Broadcom(PER 26.5배), AMD(PER 28.0배)에 비해 퀄컴은 선행 PER 14배 미만에 거래된다. 시장은 그간 휴대폰 둔화를 지나치게 비관적으로 반영했고, 자동차 89% 성장과 데이터센터 50억 달러의 신규 동력은 아직 충분히 반영하지 않았다.
+> 📌 수치는 각 사의 실적 발표문에서 가져왔으며 AMD는 매출총이익률을 정수로만 공개한다. 회사마다 회계연도와 분기 마감일이 다르다. 동종업체의 예상 PER은 공식 출처가 없어 싣지 않았다.
 
 ---
 
 ## 6. 📋 핵심 관찰
 
-- **비휴대폰 매출 과반 카운트다운**: 자동차 분기 20억 달러와 IoT 확대로 FY27 비휴대폰 사업 비중이 50%를 넘어, 퀄컴은 휴대폰 단일 사이클에서 벗어났다.
-- **데이터센터가 새 성장 축으로**: 신설 데이터센터 부문은 첫해 50억 달러 매출을 겨냥하며, 맞춤형 AI 가속기로 클라우드 하이퍼스케일러에 진입해 두 번째 성장 곡선을 연다.
-- **특허 캐시카우가 든든한 버팀목**: QTL 사업은 애플·화웨이·트랜션과 재계약을 마쳤고, 70%의 높은 EBT 이익률이 연구개발 전환에 끊임없는 현금을 공급한다.
-- **단기 원가 압박이 장기 추세를 바꾸진 않아**: 웨이퍼·부품 가격 인상으로 매출총이익률이 단기 압박을 받지만, 10월 제품 가격 인상이 반영되면 FY27H2에 이익률이 평균으로 회귀할 것이다.
-- **뛰어난 가성비**: 선행 PER 13.8배에 배당수익률 2.2%, FCF 수익률 5.2%로 하방 방어력이 매우 높고, 클라우드 전환이라는 옵션 가치도 갖췄다.
+- <strong>자동차 89% 증가, 휴대폰 26% 감소</strong>: 자동차와 IoT 합계가 QCT 매출의 43%가 됐다.
+- <strong>이익 감소폭이 매출보다 큼</strong>: Non-GAAP 매출은 7.3%, EPS는 27.7% 줄었고 영업이익률은 26.5%로 내려갔다.
+- <strong>Q1 가이던스는 전년 동기 미달</strong>: 중간값 기준 매출은 11.9%, EPS는 35.7% 줄어든다.
+- <strong>현금 감소, 재고 증가</strong>: 현금 및 유가증권은 24.4% 줄고 재고자산은 32.4% 늘었으며 기말 순차입금은 약 74.3억 달러다.
+- <strong>앞으로 볼 점</strong>: 데이터센터 매출이 분기마다 늘어나는지, 가격 인상으로 FY27 하반기에 매출총이익률이 회복되는지다.
 
-> 💡 **한 줄 요약**: 퀄컴은 역사적 전환점을 맞고 있다. 애플 모뎀 이탈의 진통 속에서도 자동차 89% 급성장, 50억 달러 규모의 데이터센터 신사업, QTL 재계약이라는 해자를 바탕으로, 14배 미만의 밸류에이션에서 비휴대폰 시대의 강한 재평가가 시작된다.
+> 💡 <strong>한 줄 요약</strong>: 퀄컴은 자동차 성장으로 휴대폰과 매출총이익률 하락을 메우지 못했고 Q4 Non-GAAP EPS는 27.7% 줄었다. FY27의 핵심은 데이터센터가 50억 달러 목표에 도달하느냐다.
 
 <div class="disc">
-<b>면책 조항 및 저작권 고지</b><br>
-본 보고서의 데이터, 차트와 견해는 연구 참고용일 뿐이며 어떠한 형태의 매매 권유, 투자 제안 또는 법률 의견도 아닙니다. 재무 데이터는 퀄컴 공식 Form 10-K와 실적 발표 공개 정보에서 가져왔으며, 실제 영업·재무 실적은 거시경제, 지정학, 공급망 원가, 환율 급변의 영향을 받을 수 있습니다. 투자자는 위험을 독립적으로 평가하고 손익을 스스로 책임져야 합니다. 모든 권리 보유, 전재 시 출처를 밝혀 주십시오.
+<b>면책 조항 (Disclaimer)</b>: 본 보고서는 재무 데이터를 객관적으로 정리하고 산업 전략을 분석한 것으로, 어떠한 증권의 매수·매도·보유 권유도 아니며 목표주가를 제시하지 않는다. 투자자는 스스로 판단하고 투자 위험을 직접 부담해야 한다.<br><br>
+<b>자료 출처(Sources)</b>: 퀄컴 FY26 Q4·연간 실적 발표문(SEC Form 8-K, 2026-11-04), FY26 Form 10-K(2026-11-04), FY26 Q4 실적 자료와 컨퍼런스콜 녹취록(회사 IR 사이트), FY26 Q3 발표문(2026-07-29), FY26 Q1 발표문(2026-02-04), FY25 Q4 발표문(2025-11-05), Broadcom FY26 Q3·AMD 2026 Q3·Intel 2026 Q3·NVIDIA FY27 Q2 발표문(SEC Form 8-K), Yahoo Finance 주가(QCOM, 2026-11-04와 2026-11-05).
 </div>

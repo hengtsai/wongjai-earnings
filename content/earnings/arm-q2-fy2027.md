@@ -1,175 +1,205 @@
 ---
-title: "Arm (ARM) FY27 Q2 財報分析：營收 14.4 億超標，授權飆 50%、自研 AGI 晶片鎖定 20 億美元"
-date: 2026-11-04T00:00:00+08:00
+title: "Arm (ARM) FY27 Q2 財報分析：營收增 27%，權利金季減 6%"
+date: 2026-11-05T00:00:00+08:00
 ticker: "ARM"
 quarter: "FY2027 Q2"
 logo: "https://www.google.com/s2/favicons?domain=arm.com&sz=128"
 color: "#0091BD"
-summary: "Q2 營收 $14.43 億年增 27% 超越財測高標，授權收入大增 50%，Non-GAAP EPS $0.52。超大規模資料中心採用率跨過 50%，首度調升自研 AGI CPU 兩年營收目標至 20 億美元。"
+summary: "Q2 營收 14.43 億美元、年增 27.1%，授權與其他營收 7.73 億美元、年增 50.1%，Non-GAAP EPS 0.52 美元。但權利金 6.70 億美元、季減 6.3%，自由現金流由去年同期的 4.11 億美元降到 1.10 億美元。"
 tags: ["半導體", "ARM", "ArmHoldings", "IP授權", "資料中心", "AI晶片", "雲端運算", "SoftBank"]
 author: "Wongjai ⚡"
 draft: false
 ---
 
 <div class="kpi-grid">
-<div class="kpi-card"><div class="label">Q2 季度總營收</div><div class="value">$1,443M</div><div class="change up">▲ 27.0% YoY｜超越財測高標</div></div>
-<div class="kpi-card"><div class="label">授權與其他收入</div><div class="value">$773M</div><div class="change up">▲ 50.1% YoY｜ATA簽約爆發</div></div>
-<div class="kpi-card"><div class="label">權利金收入</div><div class="value">$670M</div><div class="change up">▲ 8.1% YoY｜Armv9加速滲透</div></div>
-<div class="kpi-card"><div class="label">Non-GAAP 營益率</div><div class="value">44.2%</div><div class="change up">▲ 300bps YoY｜營運槓桿擴張</div></div>
-<div class="kpi-card"><div class="label">Non-GAAP 稀釋 EPS</div><div class="value">$0.52</div><div class="change up">▲ 33.3% YoY</div></div>
-<div class="kpi-card"><div class="label">單季晶片出貨量</div><div class="value">100億顆</div><div class="change up">▲ 年增15億顆｜創歷史新高</div></div>
-<div class="kpi-card"><div class="label">AGI CPU 目標營收</div><div class="value">$2.0B</div><div class="change up">兩年目標上修｜Q4FY27出貨</div></div>
-<div class="kpi-card"><div class="label">Q3 FY27 營收指引</div><div class="value">$1.54B</div><div class="change up">▲ 24% YoY｜季增約 7%</div></div>
+<div class="kpi-card"><div class="label">Q2 營收</div><div class="value">US$14.43億</div><div class="change up">▲27.1% YoY</div></div>
+<div class="kpi-card"><div class="label">授權與其他營收</div><div class="value">US$7.73億</div><div class="change up">▲50.1% YoY</div></div>
+<div class="kpi-card"><div class="label">權利金營收</div><div class="value">US$6.70億</div><div class="change up">▲8.1% YoY</div></div>
+<div class="kpi-card"><div class="label">Non-GAAP 營業利益率</div><div class="value">44.2%</div><div class="change up">▲3.1pp YoY</div></div>
+<div class="kpi-card"><div class="label">Non-GAAP EPS</div><div class="value">US$0.52</div><div class="change up">▲33.3% YoY</div></div>
+<div class="kpi-card"><div class="label">Q2 自由現金流</div><div class="value">US$1.10億</div><div class="change dn">▼73.2% YoY</div></div>
+<div class="kpi-card"><div class="label">年化合約價值 ACV</div><div class="value">US$17.9億</div><div class="change up">▲12% YoY</div></div>
+<div class="kpi-card"><div class="label">Q3 FY27 營收財測中位</div><div class="value">US$15.4億</div><div class="change up">▲24.0% YoY</div></div>
 </div>
 
-> 📌 **口徑說明**：Arm Holdings plc 會計年度為 4 月制，FY27 Q2 截至 2026 年 9 月 30 日止。財務數據以美元（US$）為準，非 GAAP 指標排除股權激勵費用、無形資產攤銷及相關重組支出。
+> 📌 **口徑說明**：Arm 會計年度從 4 月開始，FY27 Q2 截至 2026/9/30，金額為美元。本季損益、現金流、ACV 與財測取自 FY27 Q2 股東信（SEC Form 6-K，2026-11-04），資產負債與訴訟進度另與同日的期中財務報告核對；上一季取自 FY27 Q1 股東信，財測的去年同期取自 FY26 Q3 股東信。Non-GAAP 排除收購相關費用、股權獎酬與相關雇主稅、股權投資損益等項目；自由現金流採公司的 Non-GAAP 定義。**更正**：本文於 2026/12/17 更正。原文有誤的地方：Q1 FY27 比較欄，例如營收誤寫為 13.25 億美元，應為 12.89 億美元；Non-GAAP 毛利率誤寫為 96.2%，應為 97.9%；現金、現金流與股東權益，例如自由現金流誤寫為 3.92 億美元，應為 1.10 億美元；Q3 FY27 財測的 EPS 年增率；同業毛利率；誤稱授權營收是單季最高，實際低於 FY26 Q4 的 8.19 億美元；還列出公司沒有提供的 FY27 全年財測。查不到出處的執行長引述、Armv9 費率倍數與預估本益比已刪除。
 
 ## 1. 📈 核心數據速覽
 
-### FY2027 第二季（Q2 FY27）暨前半年損益表（US$ 百萬，官方財務報告）
+### Q2 FY27 損益表（US$ 百萬）
 
 <div class="sw"><table>
-<thead><tr><th>核心財務指標 (US$M)</th><th>Q2 FY27</th><th>Q1 FY27</th><th>QoQ</th><th>Q2 FY26</th><th>YoY</th><th>關鍵營運點評</th></tr></thead>
+<thead><tr><th>指標</th><th>Q2 FY27</th><th>Q1 FY27</th><th>QoQ</th><th>Q2 FY26</th><th>YoY</th><th>點評</th></tr></thead>
 <tbody>
-<tr><td><b>合併總營收 (Total Revenue)</b></td><td><b>$1,443</b></td><td>$1,325</td><td class="good">+8.9%</td><td>$1,136</td><td class="good">+27.0%</td><td class="good">🟢 遠超公司指引高標 $1,430M</td></tr>
-<tr><td><b>授權與其他收入 (License)</b></td><td><b>$773</b></td><td>$615</td><td class="good">+25.7%</td><td>$515</td><td class="good">+50.1%</td><td class="good">🟢 ATA 與 CSS 子系統開案量激增</td></tr>
-<tr><td><b>權利金收入 (Royalty)</b></td><td><b>$670</b></td><td>$710</td><td class="warn">-5.6%</td><td>$621</td><td class="good">+8.1%</td><td class="good">🟢 Armv9 晶片單價翻倍拉抬均價</td></tr>
-<tr><td><b>Non-GAAP 毛利率 (GM%)</b></td><td><b>96.2%</b></td><td>96.0%</td><td class="good">+0.2pp</td><td>95.8%</td><td class="good">+0.4pp</td><td class="good">🟢 IP 授權商業模式維持極高毛利</td></tr>
-<tr><td><b>Non-GAAP 營業利益</b></td><td><b>$638</b></td><td>$572</td><td class="good">+11.5%</td><td>$468</td><td class="good">+36.3%</td><td class="good">🟢 營業利益率擴張至 44.2%</td></tr>
-<tr><td><b>GAAP 稅後純益 (Net Income)</b></td><td><b>$130</b></td><td>$185</td><td class="bad">-29.7%</td><td>$238</td><td class="bad">-45.4%</td><td class="warn">🟡 自研晶片研發與股權激勵投入</td></tr>
-<tr><td><b>Non-GAAP 稀釋 EPS (US$)</b></td><td><b>$0.52</b></td><td>$0.45</td><td class="good">+15.6%</td><td>$0.39</td><td class="good">+33.3%</td><td class="good">🟢 高於財測上緣 $0.51</td></tr>
+<tr><td><b>營收</b></td><td><b>1,443</b></td><td>1,289</td><td class="good">+11.9%</td><td>1,135</td><td class="good">+27.1%</td><td>財測 13.3 億至 14.3 億美元</td></tr>
+<tr><td><b>授權與其他</b></td><td><b>773</b></td><td>574</td><td class="good">+34.7%</td><td>515</td><td class="good">+50.1%</td><td>含高價值合約的入帳時點</td></tr>
+<tr><td><b>權利金</b></td><td><b>670</b></td><td>715</td><td class="bad">-6.3%</td><td>620</td><td class="good">+8.1%</td><td class="warn">🟡 受手機市場影響</td></tr>
+<tr><td><b>Non-GAAP 毛利率</b></td><td><b>97.9%</b></td><td>98.1%</td><td class="bad">-0.2pp</td><td>98.2%</td><td class="bad">-0.3pp</td><td>GAAP 為 97.1%</td></tr>
+<tr><td><b>Non-GAAP 營業費用</b></td><td><b>774</b></td><td>733</td><td>+5.6%</td><td>648</td><td>+19.4%</td><td>增速低於營收</td></tr>
+<tr><td><b>Non-GAAP 營業利益</b></td><td><b>638</b></td><td>531</td><td class="good">+20.2%</td><td>467</td><td class="good">+36.6%</td><td>—</td></tr>
+<tr><td><b>Non-GAAP 營業利益率</b></td><td><b>44.2%</b></td><td>41.2%</td><td class="good">+3.0pp</td><td>41.1%</td><td class="good">+3.1pp</td><td>—</td></tr>
+<tr><td><b>Non-GAAP 稀釋 EPS（美元）</b></td><td><b>0.52</b></td><td>0.45</td><td class="good">+15.6%</td><td>0.39</td><td class="good">+33.3%</td><td>財測 0.43 至 0.51 美元</td></tr>
+<tr><td><b>GAAP 營業利益</b></td><td><b>201</b></td><td>91</td><td class="good">+120.9%</td><td>163</td><td class="good">+23.3%</td><td>含股權獎酬 3.77 億</td></tr>
+<tr><td><b>GAAP 淨利</b></td><td><b>130</b></td><td>270</td><td class="bad">-51.9%</td><td>238</td><td class="bad">-45.4%</td><td class="warn">🟡 去年有業務出售利益</td></tr>
+<tr><td><b>GAAP 稀釋 EPS（美元）</b></td><td><b>0.12</b></td><td>0.25</td><td class="bad">-52.0%</td><td>0.22</td><td class="bad">-45.5%</td><td>—</td></tr>
 </tbody></table></div>
 
-> 📌 **年化合約價值（ACV）**：截至季度末 ACV 達 **$17.9 億美元**（年增 +12%），反映全球晶片設計大廠對 Arm 算力架構的多年期承諾持續升溫。
+> 📌 **GAAP 淨利為何下降**：GAAP 營業利益年增 23.3%，但去年同期有 1.31 億美元的業務出售利益，本季沒有；Q1 FY27 則有 1.28 億美元的股權投資收益，本季是 0.20 億美元損失。利潤率的百分點差以公司公布的百分比相減。
 
 ---
 
-### 兩大核心業務營收結構與成長動能拆解（US$ 百萬）
+### 營收結構（US$ 百萬）
 
 <div class="sw"><table>
-<thead><tr><th>業務分部</th><th>Q2 FY27</th><th>Q2 FY26</th><th>YoY 變動</th><th>營收佔比</th><th>市場動態與核心動能點評</th></tr></thead>
+<thead><tr><th>類別</th><th>Q2 FY27</th><th>Q2 FY26</th><th>YoY</th><th>占營收比</th><th>點評</th></tr></thead>
 <tbody>
-<tr><td><b>授權與其他 (Licensing & Other)</b></td><td><b>$773</b></td><td>$515</td><td class="good"><b>+50.1%</b></td><td>53.6%</td><td class="good">🟢 多家 CSP 簽署 Arm Total Access 長約</td></tr>
-<tr><td><b>專利權利金 (Royalty Revenue)</b></td><td><b>$670</b></td><td>$621</td><td class="good"><b>+8.1%</b></td><td>46.4%</td><td class="good">🟢 雲端伺服器權利金翻倍、PC 滲透加速</td></tr>
+<tr><td><b>授權與其他</b></td><td><b>773</b></td><td>515</td><td class="good">+50.1%</td><td>53.6%</td><td>ACV 17.9 億美元，年增 12%</td></tr>
+<tr><td><b>權利金</b></td><td><b>670</b></td><td>620</td><td class="good">+8.1%</td><td>46.4%</td><td>資料中心權利金年增一倍</td></tr>
+<tr><td><b>其中：關係人營收</b></td><td><b>424</b></td><td>422</td><td class="good">+0.5%</td><td>29.4%</td><td>與上兩列重疊</td></tr>
 </tbody></table></div>
 
-> 🌍 **終端市場版圖演進**：資料中心雲端伺服器在各大 CSP（Amazon、Google、Microsoft、Oracle）部署佔比突破 **50%**，預計 2026 年底達 60% 以上；Arm 架構 PC 市佔跨過 **20%** 大關。
+> 🌍 **終端市場**：公司說 Arm 架構伺服器在頂級超大型雲端業者的市占，由 2024 年的 15% 升到 2025 年的 50% 以上，並估 2026 年底超過 60%；Arm 架構 PC 約占全球出貨 20%。公司沒有公布各終端市場的營收金額。
 
 ---
 
-### 資產負債與現金流精要（US$ 百萬）
+### 資產負債與現金流（US$ 百萬）
 
 <div class="sw"><table>
-<thead><tr><th>關鍵資產負債與現金流項目</th><th>Q2 FY27 期末</th><th>Q1 FY27 期末</th><th>QoQ 變動</th><th>財務結構與資本實力點評</th></tr></thead>
+<thead><tr><th>指標</th><th>Q2 FY27 期末／單季</th><th>Q1 FY27 期末／單季</th><th>QoQ</th><th>點評</th></tr></thead>
 <tbody>
-<tr><td><b>現金與約當現金及短期投資</b></td><td><b>$2,540</b></td><td>$2,410</td><td class="good">+5.4%</td><td class="good">🟢 流動性極佳，完全無長期金融負債</td></tr>
-<tr><td><b>營業活動現金流 (OCF)</b></td><td><b>$425</b></td><td>$380</td><td class="good">+11.8%</td><td class="good">🟢 高質量輕資產商業模式穩定變現</td></tr>
-<tr><td><b>自由現金流 (Free Cash Flow)</b></td><td><b>$392</b></td><td>$352</td><td class="good">+11.4%</td><td class="good">🟢 FCF Margin 達 27.2%，現金流充沛</td></tr>
-<tr><td><b>股東權益淨值 (Total Equity)</b></td><td><b>$5,780</b></td><td>$5,520</td><td class="good">+4.7%</td><td class="good">🟢 資產負債表結構健全無虞</td></tr>
+<tr><td><b>現金與短期投資</b></td><td><b>3,621</b></td><td>3,888</td><td class="bad">-6.9%</td><td>收購 DreamBig 付現 2.49 億</td></tr>
+<tr><td><b>應收帳款</b></td><td><b>1,086</b></td><td>1,119</td><td>-2.9%</td><td>—</td></tr>
+<tr><td><b>總資產</b></td><td><b>11,414</b></td><td>11,196</td><td>+1.9%</td><td>—</td></tr>
+<tr><td><b>股東權益</b></td><td><b>9,088</b></td><td>8,630</td><td class="good">+5.3%</td><td>表上沒有銀行借款或公司債</td></tr>
+<tr><td><b>營業現金流（單季）</b></td><td><b>207</b></td><td>902</td><td class="bad">-77.1%</td><td>去年同期 567</td></tr>
+<tr><td><b>購置不動產與設備（單季）</b></td><td><b>72</b></td><td>197</td><td>-63.5%</td><td>去年同期 138</td></tr>
+<tr><td><b>自由現金流（單季）</b></td><td><b>110</b></td><td>665</td><td class="bad">-83.5%</td><td class="warn">🟡 去年同期 411</td></tr>
 </tbody></table></div>
+
+> 📌 自由現金流是營業現金流扣除不動產與設備、無形資產與相關付款，本季占營收 7.6%（本文推算）。公司說 Q1 的現金流受惠於收款與繳稅時點，所以單季波動大；近 12 個月自由現金流為 10.96 億美元，年增 2%。
 
 ---
 
-## 2. 🔍 五大核心洞察與法說會直擊
+## 2. 🔍 五大核心洞察
 
 <div class="sb">
-<h3>🎯 洞察一：授權收入飆增 50% 衝上 7.73 億，Arm Total Access 長約爆發</h3>
-<p>授權營收創下歷史單季新高。動能來自 Arm Total Access（ATA）與運算子系統（CSS）授權倍增。執行長 Rene Haas 指出：「客戶不再只購買單一 CPU IP，而是直接採用完整預驗證的運算子系統，大幅縮短客戶先進晶片開案週期至數月。」</p>
+<h3>🎯 洞察一：授權營收年增 50% 到 7.73 億美元</h3>
+<p>公司說成長來自對 Arm IP 的需求、多筆高價值授權合約的時點與規模，以及在手合約的貢獻。授權收入受入帳時點影響大，較平滑的指標 ACV 年增 12% 到 17.9 億美元，增幅比單季授權營收小。執行長 Rene Haas 在股東信說，授權成長 50% 反映客戶增加對 Arm 運算平台的投資，之後會帶動權利金成長。自 Q1 FY27 起，公司不再公布剩餘履約義務與 Total Access、Flexible Access 的授權數。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察二：自研 AGI CPU 兩年營收上看 20 億美元，Q4 FY27 正式放量</h3>
-<p>法說會最大驚喜為 Arm 正式上修其自研 AGI 晶片業務目標：在 FY2027 與 FY2028 間將創造最高達 20 億美元的實質晶片銷售收入。首款 AGI CPU 將於 Q4 FY27 開始交付主要雲端與主權 AI 客戶，標誌著 Arm 正式由單純 IP 授權商升級為高附加價值實體運算方案供應商。</p>
+<h3>🎯 洞察二：自研 AGI CPU 營收最多 20 億美元，首批出貨排在 FY27 Q4</h3>
+<p>公司說，過去 90 天對 FY27 與 FY28 合計達到最多 20 億美元 AGI CPU 營收的信心提高，原因是供給增加與客戶組合；金額本身是上限，不是新的財測。公司已取得多家客戶延伸到 2027 年底的採購訂單，首批商業出貨按計畫在 FY27 Q4。Oracle Cloud Infrastructure 計畫 2027 年提供 AGI CPU 執行個體。本季財報還看不到這項營收的單獨金額。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察三：超大規模資料中心採用率跨過 50%，雲端權利金單季翻倍</h3>
-<p>雲端架構大轉移持續加速。AWS Graviton4、Google Axion 及微軟 Cobalt 100 於 2025 年已佔各大 CSP 伺服器部署逾 50%，預計 2026 年底將突破 60%。高密度節能運算優勢推動資料中心相關權利金收入 YoY 翻倍成長，成為權利金成長最快引擎。</p>
+<h3>🎯 洞察三：資料中心權利金年增一倍</h3>
+<p>公司把市占上升歸因於 Google Axion、AWS Graviton、Microsoft Cobalt 與 NVIDIA 平台的放量。市占由 15% 升到 50% 以上，指的是頂級超大型雲端業者的伺服器，不是整個伺服器市場。公司本季也推出 Neoverse CSS N4，稱每插槽效能最多是前一代的 2 倍、每瓦效能高 25%。資料中心權利金的金額沒有揭露。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察四：單季晶片出貨量突破 100 億顆，Armv9 高費率效應持續擴大</h3>
-<p>全球合作夥伴單季出貨達 100 億顆 Arm 架構晶片（年增 15 億顆）。隨著智慧型手機與邊緣終端加速轉向 Armv9 架構（權利金費率約為 Armv8 兩倍以上），即使消費電子出貨持平，單晶片平均權利金（ASP）仍帶動整體收入穩健向上。</p>
+<h3>🎯 洞察四：權利金季減 6.3%，手機市場抵銷部分成長</h3>
+<p>權利金 6.70 億美元，年增 8.1%、季減 6.3%；Q1 的年增率是 22%。公司說 Armv9、CSS 等每顆晶片費率較高的技術，以及資料中心部署增加帶動成長，但記憶體價格對智慧手機市場的影響抵銷了一部分。合作夥伴回報的單季晶片出貨超過 100 億顆，比去年同期多 15 億顆。公司沒有公布平均每顆晶片的權利金。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察五：Arm PC 市佔跨過 20%，實體 AI 邊緣機器人權利金暴增 50%</h3>
-<p>高通 Snapdragon X 系列與後續聯發科/NVIDIA AI PC 晶片放量，推升 Arm PC 全球市佔率達 20%。此外，在智慧車載、工業邊緣機器人與無人載具等「實體 AI（Physical AI）」領域，權利金年增高達 50%，構築廣泛的端點邊緣護城河。</p>
+<h3>🎯 洞察五：實體 AI 權利金年增 50%，主要來自汽車</h3>
+<p>公司說實體 AI 權利金年增 50%，來自先進駕駛輔助與車載資訊娛樂系統採用增加；機器人被列為之後的需求來源，本季沒有提供數字。PC 方面，Arm 架構約占全球出貨 20%，股東信提到 Google 的 Googlebook 與 NVIDIA 的 RTX Spark。這兩塊的權利金金額都沒有揭露，無法判斷對營收的貢獻。</p>
 </div>
 
 ---
 
-## 3. 🛡️ 護城河與 Q3 財測展望
+## 3. 🛡️ 護城河與 Q3 FY27 展望
 
 <div class="sb">
-<h3>🏰 核心護城河：全球架構標準統治地位、極低功耗優勢與多元子系統生態</h3>
-<p>全球 99% 智慧型手機、逾 50% 雲端伺服器及 20% PC 採用 Arm 架構，生態系開發者超過 2,000 萬人。隨著雲端算力功耗逼近電網極限，Arm 的每瓦效能成為 AI 時代不可替代的運算標準。</p>
+<h3>🏰 核心護城河：跨裝置的架構普及度與開發者生態</h3>
+<p>期中報告說，Arm 的產品用在幾乎所有智慧手機、多數平板與數位電視；股東信說平台的開發者超過 3,000 萬人。晶片設計完成後，授權客戶每出貨一顆晶片就付權利金，所以授權合約會影響往後幾年的權利金。Non-GAAP 毛利率 97.9%，反映營收以 IP 授權為主。AGI CPU 開始出貨後，營收結構會加入實體晶片，毛利率可能不同（本文推論）。</p>
 </div>
 
-### 2027 會計年度第三季（Q3 FY27）營運指引（官方公佈）
+### Q3 FY27 財測（公司公布）
 
 <div class="sw"><table>
-<thead><tr><th>指引營運指標</th><th>Q3 FY27 指引區間</th><th>中線數值</th><th>YoY 預估增長</th><th>關鍵動能與達成可行性</th></tr></thead>
+<thead><tr><th>指標</th><th>財測區間</th><th>中位數</th><th>YoY</th><th>點評</th></tr></thead>
 <tbody>
-<tr><td><b>總營業收入 (US$M)</b></td><td>$1,490 – $1,590</td><td><b>$1,540</b></td><td class="good">+24.0%</td><td class="good">🟢 授權合約續約旺季與伺服器放量</td></tr>
-<tr><td><b>Non-GAAP 稀釋 EPS (US$)</b></td><td>$0.52 – $0.60</td><td><b>$0.56</b></td><td class="good">+21.7%</td><td class="good">🟢 營運槓桿推升淨利雙位數成長</td></tr>
-<tr><td><b>全年度營收預估 (FY27)</b></td><td>$5,850 – $6,050</td><td><b>$5,950</b></td><td class="good">+25.3%</td><td class="good">🟢 全年成長目標穩固無虞</td></tr>
-<tr><td><b>全年度 Non-GAAP EPS</b></td><td>$2.10 – $2.20</td><td><b>$2.15</b></td><td class="good">+30.3%</td><td class="good">🟢 高毛利高權利金雙重拉抬獲利</td></tr>
+<tr><td><b>營收（US$ 百萬）</b></td><td>1,490 – 1,590</td><td><b>1,540</b></td><td class="good">+24.0%</td><td>季增 6.7%</td></tr>
+<tr><td><b>Non-GAAP 營業費用（US$ 百萬）</b></td><td>—</td><td><b>~825</b></td><td>+15.2%</td><td>季增 6.6%</td></tr>
+<tr><td><b>Non-GAAP 稀釋 EPS（美元）</b></td><td>0.52 – 0.60</td><td><b>0.56</b></td><td class="good">+30.2%</td><td>去年同期 0.43 美元</td></tr>
 </tbody></table></div>
+
+> 📌 YoY 以財測中位數對 Q3 FY26 實際值計算，當時營收 12.42 億美元、Non-GAAP 營業費用 7.16 億美元（本文推算）。股東信只提供下一季財測，沒有 FY27 全年的營收或 EPS 財測。
 
 ---
 
 ## 4. ⚠️ 風險提示
 
-<h3 class="risk-red">🔴 高風險（High Risk）</h3>
+<h3 class="risk-red">🔴 高風險</h3>
 <div class="sb rh"><ul>
-<li><b>RISC-V 開源生態系在邊緣運算瓜分份額</b>：微控制器與物聯網低階市場若加速採用開源 RISC-V 架構，恐長期侵蝕 Arm 低階 IP 授權基底。</li>
-<li><b>自研 AGI 晶片開案可能與客戶產生利益衝突</b>：直接銷售 AGI CPU 晶片恐引發部分客製化晶片客戶之競爭疑慮，考驗商業模式平衡。</li>
+<li><b>AGI CPU 放量與供給</b>：首批商業出貨要到 FY27 Q4，營收還沒有實績；公司說仍在擴充產能。期中報告揭露，Arm 為保留 2027 到 2029 年的製造產能，估計要預付 2.00 億美元，用量未達最低標準時還要補款。</li>
+<li><b>自製晶片與客戶關係</b>：Arm 直接賣 CPU，可能與使用 Arm IP 自製伺服器晶片的客戶競爭（本文推論）。</li>
 </ul></div>
 
-<h3 class="risk-gold">🟡 中風險（Medium Risk）</h3>
+<h3 class="risk-gold">🟡 中風險</h3>
 <div class="sb rm"><ul>
-<li><b>高通（Qualcomm）授權訴訟與專利糾紛後續</b>：Nuvia 核心爭議訴訟若判決不利，可能影響部分 PC 晶片權利金計算基準與合約條款。</li>
-<li><b>智慧型手機終端市場換機週期拉長</b>：全球手機出貨增速放緩，若 Armv9 轉換速度放緩，將限制權利金短期爆發力道。</li>
+<li><b>與 Qualcomm 的訴訟</b>：2026 年 10 月陪審團在 4 項主張支持 Arm、2 項支持 Qualcomm，並判給 Qualcomm 象徵性賠償。Qualcomm 能否扣留部分權利金等爭點，法院還沒有裁定。</li>
+<li><b>智慧手機市場</b>：記憶體價格已影響本季權利金，若持續，權利金成長會再受壓。</li>
 </ul></div>
 
-<h3 class="risk-green">🟢 低風險／潛在機會（Low Risk / Opportunity）</h3>
+<h3 class="risk-green">🟢 低風險／潛在機會</h3>
 <div class="sb rl"><ul>
-<li><b>CSP 雲端自研 CPU 全面擴大導入</b>：微軟、Google 與亞馬遜自研晶片加速替代 x86，單一伺服器權利金價值大幅翻倍。</li>
-<li><b>AI PC 在企業採購與消費市場加速滲透</b>：Windows on Arm 生態成熟，2027 年 PC 市佔若衝向 30%，將帶來巨額權利金紅利。</li>
+<li><b>授權先行</b>：公司認為授權成長是權利金的先行指標，新設計量產後權利金會加速。</li>
+<li><b>無銀行借款</b>：現金與短期投資 36.2 億美元，表上沒有銀行借款或公司債。</li>
 </ul></div>
 
 ---
 
 ## 5. 📊 估值觀察
 
-### 全球半導體與運算架構權值巨頭橫向對照（Peer Comparison）
+### 估值指標（以 2026/11/4 收盤價計）
 
 <div class="sw"><table>
-<thead><tr><th>企業名稱 (代號)</th><th>總市值 (US$B)</th><th>TTM PE</th><th>Forward PE</th><th>毛利率 (GM%)</th><th>主要運算受惠產品與戰略定位</th></tr></thead>
+<thead><tr><th>指標</th><th>數值</th><th>點評</th></tr></thead>
 <tbody>
-<tr><td><b>Arm Holdings (ARM)</b></td><td><b>148.5</b></td><td><b>78.2x</b></td><td><b>44.5x</b></td><td><b>96.2%</b></td><td class="good">🟢 全球 CPU 架構霸主、自研 AGI 晶片即將放量</td></tr>
-<tr><td><b>NVIDIA (NVDA)</b></td><td>3,520.0</td><td>42.5x</td><td>31.2x</td><td>75.5%</td><td class="good">🟢 全球 AI GPU 霸主、Grace CPU 採用 Arm 架構</td></tr>
-<tr><td><b>Broadcom (AVGO)</b></td><td>840.0</td><td>33.8x</td><td>24.5x</td><td>63.0%</td><td class="good">🟢 雲端客製化 ASIC 龍頭、高速網路交換晶片</td></tr>
-<tr><td><b>Qualcomm (QCOM)</b></td><td>172.0</td><td>15.8x</td><td>14.2x</td><td>52.4%</td><td class="good">🟢 Snapdragon X 系列 AI PC、車用座艙晶片</td></tr>
-<tr><td><b>Intel (INTC)</b></td><td>108.0</td><td>虧損</td><td>24.0x</td><td>38.2%</td><td class="bad">🔴 x86 伺服器與 PC 市佔持續遭 Arm 架構侵蝕</td></tr>
+<tr><td><b>收盤價</b></td><td>US$191.80</td><td>財報在當日收盤後公布</td></tr>
+<tr><td><b>市值（估算）</b></td><td>US$2,052億</td><td>10.70 億股</td></tr>
+<tr><td><b>企業價值 EV（估算）</b></td><td>US$2,016億</td><td>扣除現金 36.2 億</td></tr>
+<tr><td><b>本益比（Non-GAAP）</b></td><td>95.9x</td><td>近四季 EPS 2.00 美元</td></tr>
+<tr><td><b>本益比（GAAP）</b></td><td>220.5x</td><td>近四季 EPS 0.87 美元</td></tr>
+<tr><td><b>股價營收比</b></td><td>37.6x</td><td>近四季營收 54.6 億</td></tr>
+<tr><td><b>股價淨值比</b></td><td>22.6x</td><td>—</td></tr>
+<tr><td><b>自由現金流殖利率</b></td><td>0.53%</td><td>近四季 10.96 億</td></tr>
 </tbody></table></div>
 
-> 📌 **同業評價解析**：Arm 目前 Forward PE 約 44.5x，處於半導體同業溢價區間。高估值主要支撐來自其高達 96% 的超高毛利率、獨步全球的生態系壟斷性，以及自研 AGI CPU 跨入實體晶片銷售所打開的百億美元全新 TAM。
+> 📌 近四季＝FY26 Q3 到 FY27 Q2：Non-GAAP EPS 0.43、0.60、0.45、0.52 美元，GAAP EPS 0.21、0.29、0.25、0.12 美元，營收 1,242、1,490、1,289、1,443 百萬美元。市值＝股價 × 期末流通股數（本文推算）。股價取自 Yahoo Finance。
+
+---
+
+### 同業毛利率與營收成長（各公司最近一季）
+
+<div class="sw"><table>
+<thead><tr><th>公司</th><th>季度</th><th>Non-GAAP 毛利率</th><th>營收 YoY</th><th>點評</th></tr></thead>
+<tbody>
+<tr><td><b>Arm (ARM)</b></td><td>FY27 Q2</td><td>97.9%</td><td class="good">+27.1%</td><td>以 IP 授權為主</td></tr>
+<tr><td><b>NVIDIA (NVDA)</b></td><td>FY27 Q2</td><td>75.0%</td><td class="good">+106%</td><td>Vera CPU 採用 Arm 架構</td></tr>
+<tr><td><b>Broadcom (AVGO)</b></td><td>FY26 Q3</td><td>75.0%</td><td class="good">+86%</td><td>AI 半導體營收年增 221%</td></tr>
+<tr><td><b>Qualcomm (QCOM)</b></td><td>FY26 Q4</td><td>52.4%</td><td class="bad">-7.3%</td><td>Non-GAAP 營收</td></tr>
+<tr><td><b>Intel (INTC)</b></td><td>2026 Q3</td><td>44.1%</td><td class="good">+21%</td><td>GAAP 毛利率 43.0%</td></tr>
+</tbody></table></div>
+
+> 📌 數字取自各公司財報新聞稿，Qualcomm 的毛利率由調節表計算。Arm 以授權為主，其他公司賣晶片，毛利率不能直接比較。同業的預估本益比沒有官方出處，本文不列。
 
 ---
 
 ## 6. 📋 關鍵觀察
 
-- **授權成長動能爆發**：授權營收飆增 50% 破 7.7 億美元，ATA 與 CSS 子系統長約加速晶片開案。
-- **自研 AGI 晶片戰略突破**：預估貢獻 20 億美元營收，Q4 FY27 正式交貨，商業模式出現重大進化。
-- **雲端伺服器破 50% 市佔**：各大 CSP 巨頭全面轉向 Arm 架構，伺服器權利金維持翻倍強勁走勢。
-- **單季出貨破 100 億顆**：Armv9 滲透推升平均權利金費率，抵禦消費電子低迷週期。
-- **PC 與實體 AI 雙翼齊飛**：Arm PC 市佔跨過 20%，車載與邊緣機器人權利金強勁年增 50%。
+- **授權年增 50.1%**：較平滑的 ACV 年增 12%，單季授權受合約時點影響。
+- **權利金年增 8.1%、季減 6.3%**：資料中心權利金年增一倍，手機市場抵銷部分成長。
+- **獲利率擴大**：Non-GAAP 營業利益率 44.2%，比去年同期高 3.1pp；GAAP 營業利益率只有 13.9%，差距主要是股權獎酬。
+- **單季現金流下降**：自由現金流 1.10 億美元，去年同期 4.11 億美元；近 12 個月年增 2%。
+- **後續觀察**：AGI CPU 能否在 FY27 Q4 如期出貨，以及權利金何時恢復季增。
 
-> 💡 **一句話總結**：Arm 憑藉授權大增 50%、雲端市佔過半及自研 AGI 晶片鎖定 20 億美元的重磅進展，成功完成從單純 IP 授權向全方位 AI 運算解決方案巨頭的質變躍升。
+> 💡 **一句話總結**：Arm 本季靠授權營收年增 50% 帶動獲利，但權利金季減、單季現金流下降；自研 AGI CPU 的營收要到 FY27 Q4 出貨後才能驗證。
 
 <div class="disc">
-<b>免責聲明與版權宣告</b><br>
-本報告所載之數據、圖表及觀點僅供研究參考，不構成任何形式之買賣建議、投資要約或法律意見。財務數據取自 Arm Holdings plc 官方新聞稿及 2026/11/04 法人說明會揭露資訊，半導體架構與晶片開案進度具不確定性，投資人應獨立評估風險並自負盈虧。版權所有，轉載請註明出處。
+<b>免責聲明（Disclaimer）</b>：本報告僅為客觀財務數據整理與產業戰略分析，不構成任何證券之買入、賣出或持有建議，亦不提供目標價預測。投資人應獨立判斷並自負投資風險。<br><br>
+<b>資料來源（Sources）</b>：Arm FY27 Q2 股東信與新聞稿（SEC Form 6-K，2026-11-04）；Arm FY27 Q2 期中財務報告（SEC Form 6-K，2026-11-04）；Arm FY27 Q1 股東信（2026-07-29）、FY26 Q4 股東信（2026-05-06）、FY26 Q3 股東信（2026-02-04）；NVIDIA FY27 Q2、Broadcom FY26 Q3、Qualcomm FY26 Q4、Intel 2026 Q3 新聞稿（SEC Form 8-K）；Yahoo Finance 股價（ARM，2026-11-04）。
 </div>

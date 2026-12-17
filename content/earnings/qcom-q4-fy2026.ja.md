@@ -1,108 +1,117 @@
 ---
-title: "クアルコム（QCOM）Q4 FY26 決算分析：車載が89%急増し過去最高、データセンター部門を新設、スマホ以外の売上高が過半へ"
+title: "クアルコム（QCOM）Q4 FY26 決算分析：車載は89%増、スマホは26%減"
 date: 2026-11-06T00:00:00+08:00
 ticker: "QCOM"
 quarter: "FY2026 Q4"
 logo: "https://www.google.com/s2/favicons?domain=qualcomm.com&sz=128"
 color: "#3253dc"
 translationKey: "qcom-q4-fy2026"
-summary: "Q4売上高は104.4億ドルでガイダンスどおり、EPSは$2.17、車載は初めて20億ドルに迫った（+89%）。新設のデータセンター事業はハイパースケーラー向けカスタムAIチップを狙い、FY27にはスマホ以外の売上高比率が史上初めて過半となる見込み。"
+summary: "Q4のNon-GAAP売上高は104.4億ドルで前年比7.3%減、Non-GAAP EPSは2.17ドルで27.7%減。車載は19.9億ドルで89%増、スマホは51.4億ドルで26%減。データセンターはFY27からQCTに編入され、FY27の売上高目標は50億ドル。"
 tags: ["半導体", "Qualcomm", "QCOM", "車載チップ", "Snapdragon", "データセンター", "AIアクセラレーター", "QTL", "5G"]
 author: "Wongjai ⚡"
 draft: false
 ---
 
 <div class="kpi-grid">
-<div class="kpi-card"><div class="label">Q4 Non-GAAP 売上高</div><div class="value">104.4億ドル</div><div class="change up">ガイダンス上限に到達｜▼ 7% YoY</div></div>
-<div class="kpi-card"><div class="label">Q4 Non-GAAP 粗利益率</div><div class="value">52.4%</div><div class="change down">▼ 1.8pp QoQ｜コスト上昇の影響</div></div>
-<div class="kpi-card"><div class="label">Q4 Non-GAAP EPS</div><div class="value">US$2.17</div><div class="change up">FY26 $10.54</div></div>
-<div class="kpi-card"><div class="label">Q4 車載チップ売上高</div><div class="value">19.9億ドル</div><div class="change up">▲ 89% YoY｜過去最高</div></div>
-<div class="kpi-card"><div class="label">Q4 IoTチップ売上高</div><div class="value">18.9億ドル</div><div class="change up">▲ 4% YoY｜PCと産業向けは堅調</div></div>
-<div class="kpi-card"><div class="label">Q4 QTLライセンス売上高</div><div class="value">13.0億ドル</div><div class="change up">EBT利益率70%｜大口顧客が契約更新</div></div>
-<div class="kpi-card"><div class="label">FY26 通期総売上高</div><div class="value">432.4億ドル</div><div class="change up">Non-GAAPで過去最高｜車載は通期で倍増</div></div>
-<div class="kpi-card"><div class="label">FY26 フリーキャッシュフロー</div><div class="value">86.5億ドル</div><div class="change up">FCFマージン20.1%｜ネットキャッシュは健全</div></div>
+<div class="kpi-card"><div class="label">Q4 Non-GAAP 売上高</div><div class="value">104.4億ドル</div><div class="change dn">▼7.3% YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 Non-GAAP 粗利益率</div><div class="value">52.4%</div><div class="change dn">▼3.7pp YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 Non-GAAP EPS</div><div class="value">US$2.17</div><div class="change dn">▼27.7% YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 車載売上高</div><div class="value">19.9億ドル</div><div class="change up">▲89.0% YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 IoT売上高</div><div class="value">18.9億ドル</div><div class="change up">▲4.5% YoY</div></div>
+<div class="kpi-card"><div class="label">Q4 QTLライセンス売上高</div><div class="value">13.0億ドル</div><div class="change dn">▼7.5% YoY</div></div>
+<div class="kpi-card"><div class="label">FY26 Non-GAAP 売上高</div><div class="value">432.4億ドル</div><div class="change dn">▼2.0% YoY</div></div>
+<div class="kpi-card"><div class="label">FY26 フリーキャッシュフロー</div><div class="value">86.5億ドル</div><div class="change dn">▼32.5% YoY</div></div>
 </div>
 
-> 📌 **数値の前提**：クアルコムの会計年度は2026/9/27まで。本稿の財務データは公式Form 10-KとNon-GAAPベース（株式報酬、買収関連償却などを除外）によるもので、Q4の希薄化後株式数は1,114M株（通期は1,118M株）で計算した。
+> 📌 <strong>前提</strong>：クアルコムの会計年度は2026/9/27まで、金額は米ドル。当四半期の損益、部門、キャッシュフローはFY26 Q4決算リリース（SEC Form 8-K）、前四半期はFY26 Q3決算リリース、FY25通期はFY25 Q4決算リリースによる。貸借対照表はFY26 Form 10-Kと照合し、ガイダンスはリリースと決算資料、経営陣の発言は説明会の書き起こしによる。Non-GAAPはQSI、株式報酬、買収関連、その他の項目を除く。粗利益率と営業利益率はリリースの調整表から計算した。希薄化後株式数はQ4も通期も10.73億株。<strong>訂正</strong>：本記事は2026/12/17に訂正した。誤りがあったのは次の点。Q3と前年同期の比較数値。通期比較でFY25の441.4億ドルではなくFY24の389.6億ドルを使っていたこと。57億ドルの税金利益を5.7億ドルと記したこと。Non-GAAPの研究開発費、営業利益率、税率。売掛金、棚卸資産、総資産、株主資本。前年比減となるQ1 FY27ガイダンスを前年比増と記したこと。データセンターを独立部門と記したこと。配当と同業の粗利益率。公式な出典のない市場シェア、受注残、予想PERは削除した。
 
 ## 1. 📈 主要数値の概要
 
-### Q4 FY2026およびFY2026通期の連結損益計算書（百万ドル、公式Form 10-K）
+### Q4 FY26とFY26通期の損益計算書（百万ドル）
 
 <div class="sw"><table>
-<thead><tr><th>主要指標（百万ドル）</th><th>Q4 FY26</th><th>Q3 FY26</th><th>QoQ</th><th>Q4 FY25</th><th>YoY</th><th>ガイダンス比較と主なコメント</th></tr></thead>
+<thead><tr><th>指標</th><th>Q4 FY26</th><th>Q3 FY26</th><th>QoQ</th><th>Q4 FY25</th><th>YoY</th><th>コメント</th></tr></thead>
 <tbody>
-<tr><td><b>Non-GAAP連結売上高</b></td><td><b>10,442</b></td><td>10,368</td><td class="good">+0.7%</td><td>11,270</td><td class="bad">-7.3%</td><td class="good">🟢 ガイダンスの上限（$10.1〜$10.9B）</td></tr>
-<tr><td><b>GAAP連結売上高</b></td><td><b>10,322</b></td><td>10,240</td><td class="good">+0.8%</td><td>11,270</td><td class="bad">-8.4%</td><td class="good">🟢 一部の解約契約に係る繰延調整を含む</td></tr>
-<tr><td><b>Non-GAAP粗利益率</b></td><td><b>52.4%</b></td><td>54.2%</td><td class="warn">-1.8pp</td><td>55.6%</td><td class="bad">-3.2pp</td><td class="warn">🟡 ウェハーとパッケージングのコスト上昇が利益率を圧迫</td></tr>
-<tr><td><b>Non-GAAP研究開発費（R&D）</b></td><td><b>2,246</b></td><td>2,210</td><td class="warn">+1.6%</td><td>2,187</td><td class="warn">+2.7%</td><td class="good">🟢 研究開発費率21.5%、サーバーAIに重点投資</td></tr>
-<tr><td><b>Non-GAAP営業利益率</b></td><td><b>24.5%</b></td><td>26.2%</td><td class="warn">-1.7pp</td><td>29.2%</td><td class="bad">-4.7pp</td><td class="warn">🟡 先行投資を拡大</td></tr>
-<tr><td><b>Non-GAAP税引後純利益</b></td><td><b>2,417</b></td><td>2,525</td><td class="warn">-4.3%</td><td>3,381</td><td class="bad">-28.5%</td><td class="warn">🟡 前年同期比28.5%減</td></tr>
-<tr><td><b>Non-GAAP希薄化後EPS</b></td><td><b>$2.17</b></td><td>$2.26</td><td class="warn">-4.0%</td><td>$3.00</td><td class="bad">-27.7%</td><td class="good">🟢 ガイダンス中央値（$2.05〜$2.25）を上回る</td></tr>
-<tr><td><b>FY26通期Non-GAAP売上高/EPS</b></td><td><b>43,240 ($10.54)</b></td><td>—</td><td>—</td><td>38,962 ($10.22)</td><td class="good"><b>+11.0%</b></td><td class="good">🟢 通期EPS $10.54は過去最高に次ぐ水準</td></tr>
+<tr><td><b>Non-GAAP売上高</b></td><td><b>10,442</b></td><td>9,947</td><td class="good">+5.0%</td><td>11,270</td><td class="bad">-7.3%</td><td>ガイダンス97億〜105億ドル</td></tr>
+<tr><td><b>GAAP売上高</b></td><td><b>10,322</b></td><td>9,947</td><td class="good">+3.8%</td><td>11,270</td><td class="bad">-8.4%</td><td>顧客への和解金1.2億を控除</td></tr>
+<tr><td><b>Non-GAAP粗利益率</b></td><td><b>52.4%</b></td><td>54.0%</td><td class="bad">-1.6pp</td><td>56.1%</td><td class="bad">-3.7pp</td><td class="warn">🟡 投入コストが上昇</td></tr>
+<tr><td><b>Non-GAAP研究開発費</b></td><td><b>1,972</b></td><td>1,895</td><td>+4.1%</td><td>1,802</td><td>+9.4%</td><td>売上高の18.9%</td></tr>
+<tr><td><b>Non-GAAP営業利益</b></td><td><b>2,769</b></td><td>2,776</td><td class="bad">-0.3%</td><td>3,808</td><td class="bad">-27.3%</td><td>—</td></tr>
+<tr><td><b>Non-GAAP営業利益率</b></td><td><b>26.5%</b></td><td>27.9%</td><td class="bad">-1.4pp</td><td>33.8%</td><td class="bad">-7.3pp</td><td class="warn">🟡 粗利益率低下と研究開発費増</td></tr>
+<tr><td><b>Non-GAAP純利益</b></td><td><b>2,332</b></td><td>2,356</td><td class="bad">-1.0%</td><td>3,257</td><td class="bad">-28.4%</td><td>—</td></tr>
+<tr><td><b>Non-GAAP希薄化後EPS（ドル）</b></td><td><b>2.17</b></td><td>2.21</td><td class="bad">-1.8%</td><td>3.00</td><td class="bad">-27.7%</td><td>ガイダンス2.05〜2.25ドル</td></tr>
+<tr><td><b>GAAP営業利益</b></td><td><b>1,356</b></td><td>1,626</td><td class="bad">-16.6%</td><td>2,918</td><td class="bad">-53.5%</td><td>株式報酬8.73億を計上</td></tr>
+<tr><td><b>GAAP希薄化後EPS（ドル）</b></td><td><b>1.17</b></td><td>1.87</td><td class="bad">-37.4%</td><td>-2.89</td><td class="good">黒字転換</td><td>前年同期は税務の評価性引当金</td></tr>
+<tr><td><b>FY26通期Non-GAAP売上高</b></td><td><b>43,240</b></td><td>—</td><td>—</td><td>44,141</td><td class="bad">-2.0%</td><td>比較対象はFY25通期</td></tr>
+<tr><td><b>FY26通期Non-GAAP EPS（ドル）</b></td><td><b>10.54</b></td><td>—</td><td>—</td><td>12.03</td><td class="bad">-12.4%</td><td>比較対象はFY25通期</td></tr>
 </tbody></table></div>
 
-> 📌 **税率とGAAPの注記**：Q4のGAAP EPSは$1.17（税務調整と資産償却を含む）。FY26通期のGAAP EPSは$12.70で、主因は5.7億ドルの税務上の評価性引当金の戻入益を計上したこと。Q4のNon-GAAP実効税率は**14.8%**（通期平均14.5%）。
+> 📌 <strong>税率とGAAP</strong>：Q4のGAAPとNon-GAAPのEPSの差は、主に株式報酬の1株0.72ドルとその他の項目の0.20ドルによる。FY26通期のGAAP売上高は431.2億ドル、GAAP EPSは12.70ドルで、このうちQ2の評価性引当金の取り崩しによる税金利益が57億ドル、1株当たり約5.32ドルを占める。Non-GAAPの実効税率はQ4が12.5%、通期が約13%。
 
 ---
 
-### 売上高の内訳：QCTチップ3部門とQTLライセンス（百万ドル）
+### Q4売上高の内訳：QCTの3区分とQTL（百万ドル）
 
 <div class="sw"><table>
-<thead><tr><th>事業部門</th><th>Q4 FY26 売上高</th><th>Q4 FY25 売上高</th><th>前年同期比</th><th>構成比</th><th>主要な需要の勢い</th></tr></thead>
+<thead><tr><th>区分</th><th>Q4 FY26</th><th>Q4 FY25</th><th>YoY</th><th>構成比</th><th>コメント</th></tr></thead>
 <tbody>
-<tr><td><b>QCT - Handsets（スマートフォン）</b></td><td><b>5,137</b></td><td>6,973</td><td class="bad"><b>-26.3%</b></td><td>49.2%</td><td class="warn">🟡 アップルのモデム移行期と買い替え需要の鈍さ</td></tr>
-<tr><td><b>QCT - Automotive（車載）</b></td><td><b>1,990</b></td><td>1,053</td><td class="good"><b>+89.0%</b></td><td>19.1%</td><td class="good">🟢 過去最高、デジタルコックピットと自動運転が拡大</td></tr>
-<tr><td><b>QCT - IoT（IoT/PC）</b></td><td><b>1,888</b></td><td>1,815</td><td class="good"><b>+4.0%</b></td><td>18.1%</td><td class="good">🟢 Snapdragon XシリーズのAI PC浸透率が上昇</td></tr>
-<tr><td><b>QTL（技術ライセンス事業）</b></td><td><b>1,304</b></td><td>1,402</td><td class="bad"><b>-7.0%</b></td><td>12.5%</td><td class="good">🟢 EBT利益率70%、アップルとファーウェイは契約更新済み</td></tr>
-<tr><td><b>QCT合計</b></td><td><b>9,015</b></td><td>9,841</td><td class="bad"><b>-8.4%</b></td><td>86.3%</td><td class="good">🟢 車載とIoTの合計は前年同期比36%増</td></tr>
+<tr><td><b>QCT スマートフォン</b></td><td><b>5,137</b></td><td>6,961</td><td class="bad">-26.2%</td><td>49.2%</td><td class="warn">🟡 メモリー事情がスマホ市場に影響</td></tr>
+<tr><td><b>QCT 車載</b></td><td><b>1,990</b></td><td>1,053</td><td class="good">+89.0%</td><td>19.1%</td><td>会社発表で四半期の最高額</td></tr>
+<tr><td><b>QCT IoT</b></td><td><b>1,888</b></td><td>1,807</td><td class="good">+4.5%</td><td>18.1%</td><td>産業・ネットワーク・ロボットは20%増</td></tr>
+<tr><td><b>QCT合計</b></td><td><b>9,015</b></td><td>9,821</td><td class="bad">-8.2%</td><td>86.3%</td><td>EBT率24%、前年は29%</td></tr>
+<tr><td><b>QTL 技術ライセンス</b></td><td><b>1,304</b></td><td>1,409</td><td class="bad">-7.5%</td><td>12.5%</td><td>EBT率70%、前年は72%</td></tr>
 </tbody></table></div>
 
-> 🌍 **顧客構成の転換**：スマホ以外の事業（車載＋IoT＋まもなく量産のデータセンター）の寄与度は前年同期の29%から<strong>43%</strong>に急上昇し、FY27には50%突破が確実で、スマホという単一サイクルへの依存から脱却する。
+> 🌍 <strong>スマホ以外の比率</strong>：車載とIoTの合計は38.8億ドルで前年比36%増、QCT売上高の43%を占めた。前年同期は29%。FY26のQCTにデータセンターは含まれない。会社はFY27に、データセンターを含むスマホ以外の売上高がQCTの50%を超えると見込む。構成比はNon-GAAP売上高に対する割合（本記事の試算）。
 
 ---
 
-### 貸借対照表とキャッシュフローの要点（百万ドル、公式Form 10-K）
+### 貸借対照表とキャッシュフロー（百万ドル）
 
 <div class="sw"><table>
-<thead><tr><th>貸借対照表と現金の指標</th><th>FY2026 期末</th><th>FY2025 期末</th><th>前年同期比</th><th>財務構造と回転期間</th></tr></thead>
+<thead><tr><th>指標</th><th>FY26 期末／通期</th><th>FY25 期末／通期</th><th>YoY</th><th>コメント</th></tr></thead>
 <tbody>
-<tr><td><b>現金および有価証券の合計</b></td><td><b>7,681</b></td><td>8,565</td><td class="warn">-10.3%</td><td class="good">🟢 現金$4,636Mと有価証券$3,045Mを含む</td></tr>
-<tr><td><b>売掛金（AR）</b></td><td><b>3,892</b></td><td>4,215</td><td class="good">-7.7%</td><td class="good">🟢 DSOは34日の健全な低水準を維持</td></tr>
-<tr><td><b>棚卸資産（純額）</b></td><td><b>5,124</b></td><td>5,380</td><td class="good">-4.8%</td><td class="good">🟢 棚卸資産回転日数92日、流通在庫は健全</td></tr>
-<tr><td><b>総資産 (Total Assets)</b></td><td><b>54,820</b></td><td>51,240</td><td class="good">+7.0%</td><td class="good">🟢 財務構造は強固、純資産は278億ドル</td></tr>
-<tr><td><b>営業キャッシュフロー（OCF）</b></td><td><b>11,145</b></td><td>14,012</td><td class="warn">-20.5%</td><td class="good">🟢 通期で百億ドル規模の現金流入を維持、体質は堅固</td></tr>
-<tr><td><b>設備投資（CapEx）</b></td><td><b>2,494</b></td><td>1,192</td><td class="warn">+109.2%</td><td class="warn">🟡 テスト設備と自社開発サーバーチップへの投資を拡大</td></tr>
-<tr><td><b>フリーキャッシュフロー（FCF）</b></td><td><b>8,651</b></td><td>12,820</td><td class="warn">-32.5%</td><td class="good">🟢 FCF転換率82%で配当と自社株買いを支える</td></tr>
+<tr><td><b>現金および有価証券</b></td><td><b>7,681</b></td><td>10,155</td><td class="bad">-24.4%</td><td>FY25は別に拘束性現金23.2億</td></tr>
+<tr><td><b>売掛金</b></td><td><b>4,199</b></td><td>4,315</td><td>-2.7%</td><td>売上高の約37日分</td></tr>
+<tr><td><b>棚卸資産</b></td><td><b>8,640</b></td><td>6,526</td><td class="bad">+32.4%</td><td class="warn">🟡 約155日分、前年は118日分</td></tr>
+<tr><td><b>総資産</b></td><td><b>60,829</b></td><td>50,143</td><td>+21.3%</td><td>繰延税金資産とのれんが増加</td></tr>
+<tr><td><b>短期・長期の有利子負債</b></td><td><b>15,112</b></td><td>14,811</td><td>+2.0%</td><td>純有利子負債は約74.3億</td></tr>
+<tr><td><b>株主資本</b></td><td><b>30,401</b></td><td>21,206</td><td class="good">+43.4%</td><td>—</td></tr>
+<tr><td><b>営業キャッシュフロー（通期）</b></td><td><b>11,145</b></td><td>14,012</td><td class="bad">-20.5%</td><td>—</td></tr>
+<tr><td><b>設備投資（通期）</b></td><td><b>2,494</b></td><td>1,192</td><td>+109.2%</td><td>開発基盤とチップ検査向け</td></tr>
+<tr><td><b>フリーキャッシュフロー（通期）</b></td><td><b>8,651</b></td><td>12,820</td><td class="bad">-32.5%</td><td>Non-GAAP純利益の76%</td></tr>
+<tr><td><b>配当と自社株買い（通期）</b></td><td><b>11,671</b></td><td>12,596</td><td>-7.3%</td><td>フリーキャッシュフローを上回る</td></tr>
 </tbody></table></div>
+
+> 📌 売掛金は貸借対照表の合計額で、未請求分15.0億ドルを含む。請求済みの分だけなら26.7億ドルで、FY25は28.6億ドル。日数はQ4のGAAP売上高と売上原価、91日で計算した。フリーキャッシュフロー＝営業キャッシュフロー－設備投資、純有利子負債＝有利子負債－現金と有価証券（本記事の試算）。
 
 ---
 
-## 2. 🔍 5つの重要ポイントと経営陣のコメント
+## 2. 🔍 5つの重要ポイント
 
 <div class="sb">
-<h3>🎯 ポイント1：車載チップは89%急増し20億ドルに迫る、スマホ以外の事業比率はまもなく過半</h3>
-<p>Q4の車載チップは19.9億ドルと過去最高を記録し、通期で倍増、IoTと合わせて前年同期比36%増となった。Snapdragon Digital Chassisの累計受注残は450億ドルを超えた。CEOのクリスティアーノ・アモン氏は、FY27のスマホ以外の事業の成長率は60%を超え、QCT売上高に占める比率が正式に50%を上回ると明言し、クアルコムが純粋なスマホ向けチップメーカーからあらゆるもののインテリジェント・エッジの盟主へと質的に転換したことを示した。</p>
+<h3>🎯 ポイント1：車載は前年比89%増、車載とIoTの合計は36%増</h3>
+<p>Q4の車載売上高は19.9億ドルで、会社は四半期として過去最高額だと説明した。FY26通期は60.0億ドルで前年比52%増。アカシュ・パルキワラCFOは、第5世代コンピュートプラットフォーム向け統合モジュールの採用拡大が伸びをけん引したと述べ、クリスティアーノ・アモンCEOは車載の年換算売上高を約80億ドルとした。IoTは18.9億ドルで4.5%増。産業・ネットワーク・ロボット向けは20%伸びたが、消費者向け製品がメモリー供給の制約を受け、一部を打ち消した。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 ポイント2：アップルの自社製5Gモデムへの移行が表面化、スマホ売上高は前年同期比26%減もASPは堅持</h3>
-<p>スマホ向けチップは51.37億ドルに減少した。主因はiPhoneが自社開発モデムチップを段階的に採用していることと、Androidの買い替えサイクルの長期化。ただしクアルコムはSnapdragon 8 Gen 5で旗艦Android陣営（サムスン、シャオミ、Honor）のシェア80%超を握り、高価格帯のASPは前期比4%上昇した。経営陣はFY27のスマホ出荷台数は横ばいと見込むが、高性能エッジAI演算の需要により旗艦市場での価格決定力は保たれる。</p>
+<h3>🎯 ポイント2：スマホ売上高は前年比26%減、アップル製品向けは減少が続く</h3>
+<p>Q4のスマホ売上高は51.4億ドル。会社は、業界全体のメモリー事情が世界のスマホ市場に及ぼした影響を反映したと説明した。FY26のスマホ売上高は240.7億ドルで前年比13%減。10-Kは、一部の大口顧客が生産計画を調整して在庫を減らしたことを主因に挙げている。10-Kによると、アップルはすでに一部のスマホで自社製モデムを使っており、会社は今後アップルが主に自社製品を使うと見込む。Q1 FY27のスマホ売上高は前期比で1桁台半ばの減少率を見込み、Androidの伸びはアップル製品向けの減少で打ち消される。会社の計画は、2027年の世界のスマホ出荷台数を横ばいから減少と想定している。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 ポイント3：データセンター部門を正式に新設、ハイパースケーラー向けカスタムAIチップを狙う</h3>
-<p>決算説明会で最大の戦略的な注目点は、Q1 FY27から「Data Center」部門を独立して開示することだ。クリスティアーノ・アモン氏は、カスタムサーバーCPUとAI推論アクセラレーターを北米の大手ハイパースケーラー2社が採用し、初四半期の出荷は6.5億ドル超、FY27の目標は50億ドル、期末の年換算ランレートは70億ドルに達すると明らかにした。クアルコムは高い電力効率のアーキテクチャで、エッジからデータセンター・クラウドの主戦場に本格参入する。</p>
+<h3>🎯 ポイント3：データセンターはFY27からQCTに編入、売上高目標は50億ドル</h3>
+<p>データセンターはFY26では非報告セグメントだったが、Q1 FY27からQCTに編入され、スマホ、車載、IoTと並ぶ売上区分になる。これによりQ1のQCTのEBT率ガイダンスは約3ポイント下がる。会社はQ1 FY27に大手クラウド顧客2社へのカスタムチップ出荷を始め、データセンター売上高は6.5億ドルを超えると見込む。FY27の目標は50億ドル、年度末の年換算は約70億ドル。アマゾンとの提携は複数世代のカスタムチップと光接続を対象とし、付随するワラントは十年間で最大600億ドルの潜在的な購入に対応する。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 ポイント4：QTLの特許の看板は盤石、アップル、ファーウェイ、トランシオンとの長期契約をすべて更新</h3>
-<p>QTLライセンス事業の四半期売上高は13.04億ドル、EBT利益率は70%に達し、特許収入が途絶えるという市場の懸念を払拭した。クアルコムはApple、ファーウェイ、トランシオンとの複数年の5G/6Gライセンス契約の延長を完了し、今後3〜5年は毎年50〜55億ドルの安定したキャッシュフローを確保。サーバーとエッジAIへの転換を支える強固な利益の安全網となる。</p>
+<h3>🎯 ポイント4：アップル、ファーウェイ、トランシオンと長期ライセンスを更新</h3>
+<p>QTLのQ4売上高は13.0億ドルで前年比7.5%減、EBT率は70%。FY26の売上高は55.6億ドルでFY25の55.8億ドルに近く、EBT率は72%だった。会社はアップル、ファーウェイ、トランシオンとの長期ライセンス契約を終え、QTLの売上水準と長期の売上予測に変わりはなく、今後数年は大手スマホ顧客の契約更新がないと説明した。次の更新時期はFY30からFY33まで。契約の詳細は公開していない。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 ポイント5：ファウンドリーと先端パッケージングのコスト上昇が粗利益率を圧迫、全面値上げの効果は下半期に表れる</h3>
-<p>Q4のNon-GAAP粗利益率は52.4%に低下した。主因はファウンドリーの値上げとメモリーなどの部材コストの上昇。CFOのアカシュ・パルキワラ氏は、カスタムのデータセンター向けチップは当初は粗利益率を押し下げるものの営業利益額は大きく増えると指摘。全製品ラインの値上げはすでに10月に発効しており、FY27下半期にはQCTの粗利益率が48%〜50%の歴史的な通常レンジに戻る見込みだ。</p>
+<h3>🎯 ポイント5：粗利益率は前年比3.7pp低下、値上げ効果が出そろうのはFY27下期</h3>
+<p>Q4のNon-GAAP粗利益率は52.4%で、Q3より1.6pp、前年同期より3.7pp低い。会社は、ウエハー製造、組み立て・検査、先端パッケージング、メモリーなど投入コストが幅広く上昇しており、製品価格を見直していると説明した。CFOによると、効果はQ2 FY27から表れ、下期に出そろい、基準となる粗利益率は48%から50%という過去のレンジの下限に戻る。データセンター向けカスタムチップは別途粗利益率を押し下げるが、営業利益率にはプラスになる。</p>
 </div>
 
 ---
@@ -110,92 +119,99 @@ draft: false
 ## 3. 🛡️ 競争優位とQ1 FY27の見通し
 
 <div class="sb">
-<h3>🏰 中核となる競争優位：無線通信の特許の厚みとデジタルコックピットのエコシステム</h3>
-<p>クアルコムは代替不可能なセルラー接続の基本特許群を世界規模で保有し（QTLが70%の高利益の緩衝材となる）、Snapdragonブランドで演算、モデム、NPU、ソフトウェアスタックを世界の一流自動車メーカーやPCブランドと深く結び付け、エッジAI推論と車載演算で極めて高い切り替えコストの壁を築いている。</p>
+<h3>🏰 中核となる競争優位：通信特許のライセンスと幅広い機器向けのチップ基盤</h3>
+<p>QTLは通信特許のライセンス料を得る事業で、FY26の売上高は55.6億ドル、EBT率は72%。アップル、ファーウェイ、トランシオンとの長期契約も更新した。QCTのチップはスマホ、自動車、PC、ネットワーク機器、産業機器に使われ、FY26の車載とIoTの合計は131.4億ドルでQCTの35%を占めた。前年は28%だった（本記事の試算）。</p>
 </div>
 
-### Q1 FY2027 ガイダンス（会社発表）
+### Q1 FY27 ガイダンス（会社発表）
 
 <div class="sw"><table>
-<thead><tr><th>ガイダンス項目</th><th>Q1 FY27 ガイダンス範囲</th><th>中央値</th><th>YoY 成長見込み</th><th>達成の可能性</th></tr></thead>
+<thead><tr><th>指標</th><th>レンジ</th><th>中央値</th><th>YoY</th><th>コメント</th></tr></thead>
 <tbody>
-<tr><td><b>総売上高（百万ドル）</b></td><td>10,400 – 11,200</td><td><b>10,800</b></td><td>+3.5%</td><td class="good">🟢 データセンターの新事業が寄与</td></tr>
-<tr><td><b>QCTチップ売上高（百万ドル）</b></td><td>9,000 – 9,600</td><td><b>9,300</b></td><td>+4.2%</td><td class="good">🟢 車載とデータセンターの拡大がスマホを補う</td></tr>
-<tr><td><b>QTLライセンス売上高（百万ドル）</b></td><td>1,300 – 1,500</td><td><b>1,400</b></td><td>+1.8%</td><td class="good">🟢 大口顧客はすべて契約更新、事業は極めて安定</td></tr>
-<tr><td><b>Non-GAAP希薄化後EPS</b></td><td><b>$2.15 – $2.35</b></td><td><b>$2.25</b></td><td>+1.4%</td><td class="good">🟢 先行の研究開発費が利益を圧迫</td></tr>
-<tr><td><b>データセンターの初四半期出荷</b></td><td><b>> 650M</b></td><td>700M</td><td>新項目</td><td class="good">🟢 通期目標$5.0B、クラウド大手での検証は順調</td></tr>
-<tr><td><b>Non-GAAP実効税率</b></td><td>14.0% – 15.0%</td><td>14.5%</td><td>—</td><td class="good">🟢 会社の長期ガイダンスの通常レンジ内</td></tr>
+<tr><td><b>売上高（百万ドル）</b></td><td>10,400 – 11,200</td><td><b>10,800</b></td><td class="bad">-11.9%</td><td>前期比3.4%増</td></tr>
+<tr><td><b>QCT売上高（百万ドル）</b></td><td>9,000 – 9,600</td><td><b>9,300</b></td><td class="bad">-12.4%</td><td>データセンターを含む、前年同期は含まず</td></tr>
+<tr><td><b>QTL売上高（百万ドル）</b></td><td>1,300 – 1,500</td><td><b>1,400</b></td><td class="bad">-12.1%</td><td>EBT率72%から76%</td></tr>
+<tr><td><b>Non-GAAP希薄化後EPS（ドル）</b></td><td>2.15 – 2.35</td><td><b>2.25</b></td><td class="bad">-35.7%</td><td>前年同期は3.50ドル</td></tr>
+<tr><td><b>GAAP希薄化後EPS（ドル）</b></td><td>1.03 – 1.23</td><td><b>1.13</b></td><td class="bad">-59.4%</td><td>前年同期は2.78ドル</td></tr>
+<tr><td><b>データセンター売上高（百万ドル）</b></td><td>&gt; 650</td><td>—</td><td>—</td><td>QCTに含む</td></tr>
+<tr><td><b>Non-GAAP実効税率</b></td><td>12.5%</td><td>—</td><td>—</td><td>FY27通期も同じ</td></tr>
 </tbody></table></div>
+
+> 📌 前年比はガイダンスの中央値をQ1 FY26の実績と比べ、前期比はQ4のNon-GAAP売上高を基準に計算した（本記事の試算）。会社はこのほか、スマホ売上高は前期比で1桁台半ばの減少率、車載とIoTの合計はほぼ横ばい、QCTのEBT率は20%から22%、Non-GAAP営業費用は約28億ドルと見込む。
 
 ---
 
 ## 4. ⚠️ リスク
 
-<h3 class="risk-red">🔴 高リスク（High Risk）</h3>
+<h3 class="risk-red">🔴 高リスク</h3>
 <div class="sb rh"><ul>
-<li><b>アップルのモデム置き換えが加速</b>：iPhone 18で自社開発の5Gモデムの採用が全面的に加速すれば、クアルコムのスマホ向けチップ売上高はさらに15%–20%縮小する。</li>
-<li><b>データセンター向けカスタムチップの拡大遅延</b>：ハイパースケーラーの設備投資の方向転換や検証日程の遅れは、FY27の売上高目標50億ドルの達成に影響しうる。</li>
+<li><b>アップルの自社製モデムへの切り替え</b>：10-Kは、QCTの売上高、業績、キャッシュフローに重大な悪影響が出るとしている。</li>
+<li><b>データセンターの拡大は少数の顧客に集中</b>：CEOによると、FY27の目標50億ドルの大半はクラウド顧客2社による。Q1のガイダンスは6.5億ドル超にとどまり、以降は四半期ごとの積み増しが必要になる。</li>
 </ul></div>
 
-<h3 class="risk-gold">🟡 中リスク（Medium Risk）</h3>
+<h3 class="risk-gold">🟡 中リスク</h3>
 <div class="sb rm"><ul>
-<li><b>先端プロセスのコスト転嫁の遅れ</b>：TSMCなどファウンドリーの値上げをスマホメーカーに完全に転嫁できなければ、FY27上半期のQCT営業利益率が圧迫される。</li>
-<li><b>世界のスマホ市場の低迷が続く</b>：中低価格帯のAndroid端末の販売回復が遅く、IoTと通信チップの在庫調整のペースを抑える。</li>
+<li><b>投入コストの上昇</b>：値上げ効果が出そろうのはFY27下期で、それまでは粗利益率への圧力が残る。</li>
+<li><b>メモリーの供給と価格</b>：10-Kは、現在の供給制約と値上がりが複数のスマホ顧客の需要に響くと見込む。会社の期末棚卸資産は前年比32.4%増えた。</li>
 </ul></div>
 
-<h3 class="risk-green">🟢 低リスク／潜在的な機会（Low Risk / Opportunity）</h3>
+<h3 class="risk-green">🟢 低リスク／潜在的な機会</h3>
 <div class="sb rl"><ul>
-<li><b>エッジAI PCと車載への浸透が加速</b>：Copilot+ PCの普及でSnapdragon X Eliteシリーズの出荷が増え、スマホ以外の事業の売上高成長を加速させる。</li>
-<li><b>6G特許の準備とIoTの急拡大</b>：次世代規格の確立でクアルコムの特許における発言力が広がり、ライセンス収入の下支えは揺るがない。</li>
+<li><b>車載の売上基盤</b>：年換算売上高は約80億ドルで、第5世代Snapdragon Digital Chassisは9月期に出荷を始めた。</li>
+<li><b>ライセンス収入の見通し</b>：3社が契約を更新し、会社は今後数年、大手スマホ顧客の契約更新はないとしている。</li>
 </ul></div>
 
 ---
 
 ## 5. 📊 バリュエーション
 
-### バリュエーション指標と過去のレンジとの比較
+### バリュエーション指標（2026/11/5終値ベース）
 
 <div class="sw"><table>
-<thead><tr><th>主要なバリュエーション指標</th><th>最新値</th><th>過去5年の中央値</th><th>プレミアム／ディスカウント</th><th>バリュエーションの結論</th></tr></thead>
+<thead><tr><th>指標</th><th>数値</th><th>コメント</th></tr></thead>
 <tbody>
-<tr><td><b>最新株価（ドル）</b></td><td><b>$154.58</b></td><td>$142.00</td><td>+8.8%</td><td class="good">🟢 52週レンジ $121.99 - $259.92</td></tr>
-<tr><td><b>時価総額（Market Cap）</b></td><td><b>1,660億ドル</b></td><td>1,550億ドル</td><td>+7.1%</td><td class="good">🟢 世界の半導体時価総額トップ10</td></tr>
-<tr><td><b>TTM Non-GAAP PE</b></td><td><b>14.6x</b></td><td>16.5x</td><td class="good">-11.5%</td><td class="good">🟢 ハイテク株や同業と比べ割安感が極めて高い</td></tr>
-<tr><td><b>2027E Forward PE</b></td><td><b>13.8x</b></td><td>15.2x</td><td class="good">-9.2%</td><td class="good">🟢 データセンターの拡大はまだ株価に十分織り込まれていない</td></tr>
-<tr><td><b>EV / EBITDA</b></td><td><b>12.5x</b></td><td>13.8x</td><td class="good">-9.4%</td><td class="good">🟢 営業キャッシュフローは強く、企業価値は魅力的</td></tr>
-<tr><td><b>配当利回り（Dividend Yield）</b></td><td><b>2.20%</b></td><td>2.10%</td><td class="good">+10bps</td><td class="good">🟢 年間配当3.40ドル、21年連続増配</td></tr>
-<tr><td><b>FCF利回り（FCF Yield）</b></td><td><b>5.21%</b></td><td>4.80%</td><td class="good">+41bps</td><td class="good">🟢 現金を生む装置、ディフェンシブ性は極めて高い</td></tr>
+<tr><td><b>終値</b></td><td>US$156.75</td><td>決算発表当日の終値は173.19ドル</td></tr>
+<tr><td><b>時価総額（試算）</b></td><td>1,680億ドル</td><td>10.72億株</td></tr>
+<tr><td><b>企業価値EV（試算）</b></td><td>1,755億ドル</td><td>純有利子負債74.3億</td></tr>
+<tr><td><b>PER（Non-GAAP）</b></td><td>14.9x</td><td>EPS 10.54ドル</td></tr>
+<tr><td><b>PER（GAAP）</b></td><td>12.3x</td><td>EPSに税金利益5.32ドルを含む</td></tr>
+<tr><td><b>PSR</b></td><td>3.9x</td><td>GAAP売上高で計算</td></tr>
+<tr><td><b>EV／Non-GAAP営業利益</b></td><td>13.3x</td><td>営業利益132.4億</td></tr>
+<tr><td><b>配当利回り</b></td><td>2.35%</td><td>四半期0.92ドル、年換算3.68ドル</td></tr>
+<tr><td><b>フリーキャッシュフロー利回り</b></td><td>5.15%</td><td>—</td></tr>
 </tbody></table></div>
+
+> 📌 倍率はすべてFY26通期の数値で計算（本記事の試算）。時価総額＝株価 × 期末の発行済株式数。EV＝時価総額＋有利子負債151.1億ドル－現金と有価証券76.8億ドル。株価はYahoo Financeによる配当未調整の値。
 
 ---
 
-### 半導体・チップ同業のバリュエーション比較（Peer Comparison）
+### 同業の粗利益率と売上高成長率（各社の直近四半期）
 
 <div class="sw"><table>
-<thead><tr><th>企業名（ティッカー）</th><th>時価総額（十億ドル）</th><th>TTM PE</th><th>Forward PE</th><th>粗利益率（GM%）</th><th>売上高成長率（YoY）</th><th>同業内のポジショニング</th></tr></thead>
+<thead><tr><th>会社</th><th>四半期</th><th>Non-GAAP粗利益率</th><th>売上高 YoY</th><th>コメント</th></tr></thead>
 <tbody>
-<tr><td><b>Qualcomm (QCOM)</b></td><td><b>166.0</b></td><td><b>14.6x</b></td><td><b>13.8x</b></td><td><b>52.4%</b></td><td>-7.3%</td><td class="good">🟢 スマホ以外へ転換、明らかに割安で安全余裕が大きい</td></tr>
-<tr><td><b>Broadcom (AVGO)</b></td><td>840.5</td><td>34.2x</td><td>26.5x</td><td>62.8%</td><td>+42.0%</td><td class="warn">🟡 ASICとソフトウェアの2つのエンジン、高成長プレミアム</td></tr>
-<tr><td><b>AMD (AMD)</b></td><td>242.0</td><td>42.5x</td><td>28.0x</td><td>53.5%</td><td>+17.5%</td><td class="warn">🟡 MI350/MI400で追い上げ、PERは高め</td></tr>
-<tr><td><b>Intel (INTC)</b></td><td>108.5</td><td>26.8x</td><td>21.5x</td><td>40.2%</td><td>-3.0%</td><td class="bad">🔴 ファウンドリーの赤字が重荷、転換期の痛みは大きい</td></tr>
-<tr><td><b>NVIDIA (NVDA)</b></td><td>3,520.0</td><td>52.0x</td><td>35.5x</td><td>74.8%</td><td>+94.0%</td><td class="warn">🟡 AIデータセンターの圧倒的な覇者、最高水準のバリュエーション</td></tr>
+<tr><td><b>Qualcomm (QCOM)</b></td><td>FY26 Q4</td><td>52.4%</td><td class="bad">-7.3%</td><td>スマホが売上高の49.2%</td></tr>
+<tr><td><b>Broadcom (AVGO)</b></td><td>FY26 Q3</td><td>75.0%</td><td class="good">+86%</td><td>AI半導体売上高は221%増</td></tr>
+<tr><td><b>AMD (AMD)</b></td><td>2026 Q3</td><td>56%</td><td class="good">+45%</td><td>データセンター売上高は97%増</td></tr>
+<tr><td><b>Intel (INTC)</b></td><td>2026 Q3</td><td>44.1%</td><td class="good">+21%</td><td>GAAP粗利益率は43.0%</td></tr>
+<tr><td><b>NVIDIA (NVDA)</b></td><td>FY27 Q2</td><td>75.0%</td><td class="good">+106%</td><td>売上高は962.2億ドル</td></tr>
 </tbody></table></div>
 
-> 📌 **同業比較**：Broadcom（PER 26.5倍）やAMD（PER 28.0倍）に対し、クアルコムの予想PERは14倍未満にとどまる。市場はこれまでスマホの減速を悲観的に織り込みすぎており、車載の89%成長とデータセンターの50億ドルという新たな成長要因をまだ十分に評価していない。
+> 📌 数値は各社の決算リリースによる。AMDの粗利益率は整数でのみ公表されている。会計年度と四半期末の日付は会社ごとに異なる。同業の予想PERは公式な出典がないため掲載しない。
 
 ---
 
 ## 6. 📋 主な注目点
 
-- **スマホ以外の売上高が過半へカウントダウン**：車載は四半期20億ドル、IoTも拡大が続き、FY27にはスマホ以外の事業比率が50%を超える。クアルコムはスマホ単一のサイクルから脱却した。
-- **データセンターが新たな成長の柱に**：新設のデータセンター部門は初年度に50億ドルの売上高を狙い、カスタムAIアクセラレーターでクラウドのハイパースケーラーに参入し、第2の成長曲線を開く。
-- **特許の金のなる木が盤石な支え**：QTL事業はアップル、ファーウェイ、トランシオンとの契約更新を終え、70%の高いEBT利益率が研究開発主導の転換に絶え間ない資金を供給する。
-- **短期のコスト圧力は長期トレンドを変えない**：ウェハーと部品の値上がりで粗利益率は短期的に圧迫されるが、10月の製品値上げが浸透すれば、FY27H2には利益率が平均へ回帰する。
-- **バリュエーションの割安感は極めて高い**：予想PERはわずか13.8倍で、配当利回り2.2%、FCF利回り5.2%と下値抵抗力が高く、クラウドへの転換というオプション価値も備える。
+- <strong>車載は89%増、スマホは26%減</strong>：車載とIoTの合計はQCT売上高の43%になった。
+- <strong>減益率は減収率を上回る</strong>：Non-GAAP売上高は7.3%減、EPSは27.7%減で、営業利益率は26.5%に下がった。
+- <strong>Q1ガイダンスは前年同期を下回る</strong>：中央値で売上高は11.9%減、EPSは35.7%減。
+- <strong>現金は減少、在庫は増加</strong>：現金と有価証券は24.4%減、棚卸資産は32.4%増で、期末の純有利子負債は約74.3億ドル。
+- <strong>今後の注目点</strong>：データセンター売上高が四半期ごとに増えるか、値上げでFY27下期に粗利益率が戻るか。
 
-> 💡 **ひと言でまとめると**：クアルコムは歴史的な転換点を迎えている。アップルのモデム離れの痛みの中、車載の89%急増、50億ドルのデータセンター新事業、QTLの契約更新という堀を武器に、14倍未満のバリュエーションからスマホ以外の時代に向けた力強い再評価が始まる。
+> 💡 <strong>ひとことで言うと</strong>：クアルコムは車載の伸びでスマホと粗利益率の落ち込みを補えず、Q4のNon-GAAP EPSは27.7%減った。FY27の焦点は、データセンターが50億ドルの目標に届くかどうかだ。
 
 <div class="disc">
-<b>免責事項および著作権表示</b><br>
-本レポートに掲載したデータ、図表、見解は研究の参考にすぎず、いかなる形の売買推奨、投資勧誘、法的助言でもありません。財務データはクアルコムの公式Form 10-Kと決算説明会の公開情報によります。実際の事業・財務の実績はマクロ経済、地政学、サプライチェーンのコスト、為替の急変動の影響を受ける可能性があります。投資家はご自身でリスクを評価し、損益を負ってください。無断転載を禁じます。転載の際は出典を明記してください。
+<b>免責事項（Disclaimer）</b>：本レポートは財務データの客観的な整理と業界戦略の分析にすぎず、いかなる有価証券の購入・売却・保有を推奨するものではなく、目標株価も示さない。投資判断はご自身で行い、投資リスクはご自身で負担してください。<br><br>
+<b>出典（Sources）</b>：クアルコムFY26 Q4・通期決算リリース（SEC Form 8-K、2026-11-04）、FY26 Form 10-K（2026-11-04）、FY26 Q4決算資料と説明会の書き起こし（会社IRサイト）、FY26 Q3決算リリース（2026-07-29）、FY26 Q1決算リリース（2026-02-04）、FY25 Q4決算リリース（2025-11-05）、Broadcom FY26 Q3・AMD 2026 Q3・Intel 2026 Q3・NVIDIA FY27 Q2の決算リリース（SEC Form 8-K）、Yahoo Finance株価（QCOM、2026-11-04と2026-11-05）。
 </div>

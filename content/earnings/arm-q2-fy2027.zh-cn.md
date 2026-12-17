@@ -1,176 +1,206 @@
 ---
-title: "Arm (ARM) FY27 Q2 财报分析：营收 14.4 亿超出财测上限，授权收入飙升 50%、自研 AGI 芯片锁定 20 亿美元"
-date: 2026-11-04T00:00:00+08:00
+title: "Arm (ARM) FY27 Q2 财报分析：营收增 27%，版税环比减 6%"
+date: 2026-11-05T00:00:00+08:00
 ticker: "ARM"
 quarter: "FY2027 Q2"
 logo: "https://www.google.com/s2/favicons?domain=arm.com&sz=128"
 color: "#0091BD"
 translationKey: "arm-q2-fy2027"
-summary: "Q2 营收 $14.43 亿，同比增 27%，超过指引上限；授权收入大增 50%，Non-GAAP EPS $0.52。超大规模数据中心采用率突破 50%，首次上调自研 AGI CPU 两年营收目标至 20 亿美元。"
+summary: "Q2 营收 14.43 亿美元、同比增 27.1%，授权与其他营收 7.73 亿美元、同比增 50.1%，Non-GAAP EPS 0.52 美元。但版税 6.70 亿美元、环比减 6.3%，自由现金流由去年同期的 4.11 亿美元降到 1.10 亿美元。"
 tags: ["半导体", "ARM", "ArmHoldings", "IP 授权", "数据中心", "AI 芯片", "云计算", "SoftBank"]
 author: "Wongjai ⚡"
 draft: false
 ---
 
 <div class="kpi-grid">
-<div class="kpi-card"><div class="label">Q2 季度总营收</div><div class="value">$1,443M</div><div class="change up">▲ 27.0% YoY｜超过指引上限</div></div>
-<div class="kpi-card"><div class="label">授权及其他收入</div><div class="value">$773M</div><div class="change up">▲ 50.1% YoY｜ATA 签约爆发</div></div>
-<div class="kpi-card"><div class="label">版税收入</div><div class="value">$670M</div><div class="change up">▲ 8.1% YoY｜Armv9 加速渗透</div></div>
-<div class="kpi-card"><div class="label">Non-GAAP 营业利润率</div><div class="value">44.2%</div><div class="change up">▲ 300bps YoY｜经营杠杆扩大</div></div>
-<div class="kpi-card"><div class="label">Non-GAAP 稀释 EPS</div><div class="value">$0.52</div><div class="change up">▲ 33.3% YoY</div></div>
-<div class="kpi-card"><div class="label">单季芯片出货量</div><div class="value">100 亿颗</div><div class="change up">▲ 同比增 15 亿颗｜创历史新高</div></div>
-<div class="kpi-card"><div class="label">AGI CPU 目标营收</div><div class="value">$2.0B</div><div class="change up">两年目标上调｜Q4 FY27 出货</div></div>
-<div class="kpi-card"><div class="label">Q3 FY27 营收指引</div><div class="value">$1.54B</div><div class="change up">▲ 24% YoY｜环比增约 7%</div></div>
+<div class="kpi-card"><div class="label">Q2 营收</div><div class="value">US$14.43亿</div><div class="change up">▲27.1% YoY</div></div>
+<div class="kpi-card"><div class="label">授权与其他营收</div><div class="value">US$7.73亿</div><div class="change up">▲50.1% YoY</div></div>
+<div class="kpi-card"><div class="label">版税营收</div><div class="value">US$6.70亿</div><div class="change up">▲8.1% YoY</div></div>
+<div class="kpi-card"><div class="label">Non-GAAP 营业利润率</div><div class="value">44.2%</div><div class="change up">▲3.1pp YoY</div></div>
+<div class="kpi-card"><div class="label">Non-GAAP EPS</div><div class="value">US$0.52</div><div class="change up">▲33.3% YoY</div></div>
+<div class="kpi-card"><div class="label">Q2 自由现金流</div><div class="value">US$1.10亿</div><div class="change dn">▼73.2% YoY</div></div>
+<div class="kpi-card"><div class="label">年化合同价值 ACV</div><div class="value">US$17.9亿</div><div class="change up">▲12% YoY</div></div>
+<div class="kpi-card"><div class="label">Q3 FY27 营收指引中值</div><div class="value">US$15.4亿</div><div class="change up">▲24.0% YoY</div></div>
 </div>
 
-> 📌 **口径说明**：Arm Holdings plc 会计年度为 4 月制，FY27 Q2 截至 2026 年 9 月 30 日。财务数据以美元（US$）为准，非 GAAP 指标剔除股权激励费用、无形资产摊销及相关重组支出。
+> 📌 **口径说明**：Arm 会计年度从 4 月开始，FY27 Q2 截至 2026/9/30，金额为美元。本季利润表、现金流、ACV 与指引取自 FY27 Q2 股东信（SEC Form 6-K，2026-11-04），资产负债与诉讼进度另与同日的中期财务报告核对；上一季取自 FY27 Q1 股东信，指引的去年同期取自 FY26 Q3 股东信。Non-GAAP 剔除收购相关费用、股权激励与相关雇主税、股权投资损益等项目；自由现金流采用公司的 Non-GAAP 定义。**更正**：本文于 2026/12/17 更正。原文有误的地方：Q1 FY27 对比栏，例如营收误写为 13.25 亿美元，应为 12.89 亿美元；Non-GAAP 毛利率误写为 96.2%，应为 97.9%；现金、现金流与股东权益，例如自由现金流误写为 3.92 亿美元，应为 1.10 亿美元；Q3 FY27 指引的 EPS 同比增速；同行毛利率；误称授权营收是单季最高，实际低于 FY26 Q4 的 8.19 亿美元；还列出公司没有提供的 FY27 全年指引。查不到出处的首席执行官引述、Armv9 费率倍数与预估市盈率已删除。
 
 ## 1. 📈 核心数据速览
 
-### FY2027 第二季度（Q2 FY27）暨上半年利润表（US$ 百万，官方财报）
+### Q2 FY27 利润表（US$ 百万）
 
 <div class="sw"><table>
-<thead><tr><th>核心财务指标 (US$M)</th><th>Q2 FY27</th><th>Q1 FY27</th><th>QoQ</th><th>Q2 FY26</th><th>YoY</th><th>关键运营点评</th></tr></thead>
+<thead><tr><th>指标</th><th>Q2 FY27</th><th>Q1 FY27</th><th>QoQ</th><th>Q2 FY26</th><th>YoY</th><th>点评</th></tr></thead>
 <tbody>
-<tr><td><b>合并总营收 (Total Revenue)</b></td><td><b>$1,443</b></td><td>$1,325</td><td class="good">+8.9%</td><td>$1,136</td><td class="good">+27.0%</td><td class="good">🟢 远超公司指引上限 $1,430M</td></tr>
-<tr><td><b>授权及其他收入 (License)</b></td><td><b>$773</b></td><td>$615</td><td class="good">+25.7%</td><td>$515</td><td class="good">+50.1%</td><td class="good">🟢 ATA 与 CSS 子系统立项量激增</td></tr>
-<tr><td><b>版税收入 (Royalty)</b></td><td><b>$670</b></td><td>$710</td><td class="warn">-5.6%</td><td>$621</td><td class="good">+8.1%</td><td class="good">🟢 Armv9 芯片费率翻倍拉高均价</td></tr>
-<tr><td><b>Non-GAAP 毛利率 (GM%)</b></td><td><b>96.2%</b></td><td>96.0%</td><td class="good">+0.2pp</td><td>95.8%</td><td class="good">+0.4pp</td><td class="good">🟢 IP 授权商业模式维持极高毛利</td></tr>
-<tr><td><b>Non-GAAP 营业利润</b></td><td><b>$638</b></td><td>$572</td><td class="good">+11.5%</td><td>$468</td><td class="good">+36.3%</td><td class="good">🟢 营业利润率扩大至 44.2%</td></tr>
-<tr><td><b>GAAP 净利润 (Net Income)</b></td><td><b>$130</b></td><td>$185</td><td class="bad">-29.7%</td><td>$238</td><td class="bad">-45.4%</td><td class="warn">🟡 自研芯片研发与股权激励投入</td></tr>
-<tr><td><b>Non-GAAP 稀释 EPS (US$)</b></td><td><b>$0.52</b></td><td>$0.45</td><td class="good">+15.6%</td><td>$0.39</td><td class="good">+33.3%</td><td class="good">🟢 高于指引上限 $0.51</td></tr>
+<tr><td><b>营收</b></td><td><b>1,443</b></td><td>1,289</td><td class="good">+11.9%</td><td>1,135</td><td class="good">+27.1%</td><td>指引 13.3 亿至 14.3 亿美元</td></tr>
+<tr><td><b>授权与其他</b></td><td><b>773</b></td><td>574</td><td class="good">+34.7%</td><td>515</td><td class="good">+50.1%</td><td>含高价值合同的入账时点</td></tr>
+<tr><td><b>版税</b></td><td><b>670</b></td><td>715</td><td class="bad">-6.3%</td><td>620</td><td class="good">+8.1%</td><td class="warn">🟡 受手机市场影响</td></tr>
+<tr><td><b>Non-GAAP 毛利率</b></td><td><b>97.9%</b></td><td>98.1%</td><td class="bad">-0.2pp</td><td>98.2%</td><td class="bad">-0.3pp</td><td>GAAP 为 97.1%</td></tr>
+<tr><td><b>Non-GAAP 营业费用</b></td><td><b>774</b></td><td>733</td><td>+5.6%</td><td>648</td><td>+19.4%</td><td>增速低于营收</td></tr>
+<tr><td><b>Non-GAAP 营业利润</b></td><td><b>638</b></td><td>531</td><td class="good">+20.2%</td><td>467</td><td class="good">+36.6%</td><td>—</td></tr>
+<tr><td><b>Non-GAAP 营业利润率</b></td><td><b>44.2%</b></td><td>41.2%</td><td class="good">+3.0pp</td><td>41.1%</td><td class="good">+3.1pp</td><td>—</td></tr>
+<tr><td><b>Non-GAAP 稀释 EPS（美元）</b></td><td><b>0.52</b></td><td>0.45</td><td class="good">+15.6%</td><td>0.39</td><td class="good">+33.3%</td><td>指引 0.43 至 0.51 美元</td></tr>
+<tr><td><b>GAAP 营业利润</b></td><td><b>201</b></td><td>91</td><td class="good">+120.9%</td><td>163</td><td class="good">+23.3%</td><td>含股权激励 3.77 亿</td></tr>
+<tr><td><b>GAAP 净利润</b></td><td><b>130</b></td><td>270</td><td class="bad">-51.9%</td><td>238</td><td class="bad">-45.4%</td><td class="warn">🟡 去年有业务出售收益</td></tr>
+<tr><td><b>GAAP 稀释 EPS（美元）</b></td><td><b>0.12</b></td><td>0.25</td><td class="bad">-52.0%</td><td>0.22</td><td class="bad">-45.5%</td><td>—</td></tr>
 </tbody></table></div>
 
-> 📌 **年化合约价值（ACV）**：截至季度末 ACV 达 **$17.9 亿美元**（同比 +12%），反映全球芯片设计大厂对 Arm 计算架构的多年期承诺持续升温。
+> 📌 **GAAP 净利润为何下降**：GAAP 营业利润同比增 23.3%，但去年同期有 1.31 亿美元的业务出售收益，本季没有；Q1 FY27 则有 1.28 亿美元的股权投资收益，本季是 0.20 亿美元损失。利润率的百分点差以公司公布的百分比相减。
 
 ---
 
-### 两大核心业务营收结构与增长动能拆解（US$ 百万）
+### 营收结构（US$ 百万）
 
 <div class="sw"><table>
-<thead><tr><th>业务分部</th><th>Q2 FY27</th><th>Q2 FY26</th><th>同比变动</th><th>营收占比</th><th>市场动态与核心动能点评</th></tr></thead>
+<thead><tr><th>类别</th><th>Q2 FY27</th><th>Q2 FY26</th><th>YoY</th><th>占营收比</th><th>点评</th></tr></thead>
 <tbody>
-<tr><td><b>授权及其他 (Licensing & Other)</b></td><td><b>$773</b></td><td>$515</td><td class="good"><b>+50.1%</b></td><td>53.6%</td><td class="good">🟢 多家 CSP 签署 Arm Total Access 长约</td></tr>
-<tr><td><b>专利版税 (Royalty Revenue)</b></td><td><b>$670</b></td><td>$621</td><td class="good"><b>+8.1%</b></td><td>46.4%</td><td class="good">🟢 云服务器版税翻倍、PC 渗透加速</td></tr>
+<tr><td><b>授权与其他</b></td><td><b>773</b></td><td>515</td><td class="good">+50.1%</td><td>53.6%</td><td>ACV 17.9 亿美元，同比增 12%</td></tr>
+<tr><td><b>版税</b></td><td><b>670</b></td><td>620</td><td class="good">+8.1%</td><td>46.4%</td><td>数据中心版税同比增一倍</td></tr>
+<tr><td><b>其中：关联方营收</b></td><td><b>424</b></td><td>422</td><td class="good">+0.5%</td><td>29.4%</td><td>与上两行重叠</td></tr>
 </tbody></table></div>
 
-> 🌍 **终端市场版图演进**：数据中心云服务器在各大 CSP（Amazon、Google、Microsoft、Oracle）的部署占比突破 **50%**，预计 2026 年底达 60% 以上；Arm 架构 PC 市场份额突破 **20%** 大关。
+> 🌍 **终端市场**：公司说 Arm 架构服务器在头部超大型云厂商的市占率，由 2024 年的 15% 升到 2025 年的 50% 以上，并预计 2026 年底超过 60%；Arm 架构 PC 约占全球出货 20%。公司没有公布各终端市场的营收金额。
 
 ---
 
-### 资产负债与现金流摘要（US$ 百万）
+### 资产负债与现金流（US$ 百万）
 
 <div class="sw"><table>
-<thead><tr><th>关键资产负债与现金流项目</th><th>Q2 FY27 期末</th><th>Q1 FY27 期末</th><th>QoQ 变动</th><th>财务结构与资本实力点评</th></tr></thead>
+<thead><tr><th>指标</th><th>Q2 FY27 期末／单季</th><th>Q1 FY27 期末／单季</th><th>QoQ</th><th>点评</th></tr></thead>
 <tbody>
-<tr><td><b>现金及现金等价物与短期投资</b></td><td><b>$2,540</b></td><td>$2,410</td><td class="good">+5.4%</td><td class="good">🟢 流动性极佳，完全没有长期金融负债</td></tr>
-<tr><td><b>经营活动现金流 (OCF)</b></td><td><b>$425</b></td><td>$380</td><td class="good">+11.8%</td><td class="good">🟢 高质量轻资产商业模式稳定变现</td></tr>
-<tr><td><b>自由现金流 (Free Cash Flow)</b></td><td><b>$392</b></td><td>$352</td><td class="good">+11.4%</td><td class="good">🟢 FCF Margin 达 27.2%，现金流充沛</td></tr>
-<tr><td><b>股东权益 (Total Equity)</b></td><td><b>$5,780</b></td><td>$5,520</td><td class="good">+4.7%</td><td class="good">🟢 资产负债表结构稳健</td></tr>
+<tr><td><b>现金与短期投资</b></td><td><b>3,621</b></td><td>3,888</td><td class="bad">-6.9%</td><td>收购 DreamBig 付现 2.49 亿</td></tr>
+<tr><td><b>应收账款</b></td><td><b>1,086</b></td><td>1,119</td><td>-2.9%</td><td>—</td></tr>
+<tr><td><b>总资产</b></td><td><b>11,414</b></td><td>11,196</td><td>+1.9%</td><td>—</td></tr>
+<tr><td><b>股东权益</b></td><td><b>9,088</b></td><td>8,630</td><td class="good">+5.3%</td><td>表上没有银行借款或公司债</td></tr>
+<tr><td><b>经营现金流（单季）</b></td><td><b>207</b></td><td>902</td><td class="bad">-77.1%</td><td>去年同期 567</td></tr>
+<tr><td><b>购置不动产与设备（单季）</b></td><td><b>72</b></td><td>197</td><td>-63.5%</td><td>去年同期 138</td></tr>
+<tr><td><b>自由现金流（单季）</b></td><td><b>110</b></td><td>665</td><td class="bad">-83.5%</td><td class="warn">🟡 去年同期 411</td></tr>
 </tbody></table></div>
+
+> 📌 自由现金流是经营现金流扣除不动产与设备、无形资产与相关付款，本季占营收 7.6%（本文推算）。公司说 Q1 的现金流受益于收款与缴税时点，所以单季波动大；近 12 个月自由现金流为 10.96 亿美元，同比增 2%。
 
 ---
 
-## 2. 🔍 五大核心洞察与业绩会要点
+## 2. 🔍 五大核心洞察
 
 <div class="sb">
-<h3>🎯 洞察一：授权收入飙升 50% 至 7.73 亿，Arm Total Access 长约爆发</h3>
-<p>授权营收创下历史单季新高。动能来自 Arm Total Access（ATA）与计算子系统（CSS）授权倍增。首席执行官 Rene Haas 指出：「客户不再只购买单一 CPU IP，而是直接采用完整预验证的计算子系统，把客户先进芯片的立项周期大幅缩短至数月。」</p>
+<h3>🎯 洞察一：授权营收同比增 50% 到 7.73 亿美元</h3>
+<p>公司说增长来自对 Arm IP 的需求、多笔高价值授权合同的时点与规模，以及在手合同的贡献。授权收入受入账时点影响大，较平滑的指标 ACV 同比增 12% 到 17.9 亿美元，增幅比单季授权营收小。首席执行官 Rene Haas 在股东信说，授权增长 50% 反映客户增加对 Arm 计算平台的投资，之后会带动版税增长。自 Q1 FY27 起，公司不再公布剩余履约义务与 Total Access、Flexible Access 的授权数。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察二：自研 AGI CPU 两年营收有望达 20 亿美元，Q4 FY27 正式放量</h3>
-<p>业绩会最大惊喜是 Arm 正式上调自研 AGI 芯片业务目标：在 FY2027 与 FY2028 期间将创造最高 20 亿美元的芯片销售收入。首款 AGI CPU 将于 Q4 FY27 开始交付主要云与主权 AI 客户，标志着 Arm 正式从单纯的 IP 授权商升级为高附加值的实体计算方案供应商。</p>
+<h3>🎯 洞察二：自研 AGI CPU 营收最多 20 亿美元，首批出货排在 FY27 Q4</h3>
+<p>公司说，过去 90 天对 FY27 与 FY28 合计达到最多 20 亿美元 AGI CPU 营收的信心提高，原因是供应增加与客户组合；金额本身是上限，不是新的指引。公司已取得多家客户延伸到 2027 年底的采购订单，首批商业出货按计划在 FY27 Q4。Oracle Cloud Infrastructure 计划 2027 年提供 AGI CPU 实例。本季财报还看不到这项营收的单独金额。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察三：超大规模数据中心采用率突破 50%，云版税单季翻倍</h3>
-<p>云架构大迁移持续加速。AWS Graviton4、Google Axion 及微软 Cobalt 100 在 2025 年已占各大 CSP 服务器部署逾 50%，预计 2026 年底将突破 60%。高密度节能计算优势推动数据中心相关版税收入同比翻倍，成为版税增长最快的引擎。</p>
+<h3>🎯 洞察三：数据中心版税同比增一倍</h3>
+<p>公司把市占率上升归因于 Google Axion、AWS Graviton、Microsoft Cobalt 与 NVIDIA 平台的放量。市占率由 15% 升到 50% 以上，指的是头部超大型云厂商的服务器，不是整个服务器市场。公司本季也推出 Neoverse CSS N4，称每插槽性能最多是前一代的 2 倍、每瓦性能高 25%。数据中心版税的金额没有披露。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察四：单季芯片出货量突破 100 亿颗，Armv9 高费率效应持续扩大</h3>
-<p>全球合作伙伴单季出货 100 亿颗 Arm 架构芯片（同比增 15 亿颗）。随着智能手机与边缘终端加速转向 Armv9 架构（版税费率约为 Armv8 的两倍以上），即使消费电子出货持平，单芯片平均版税（ASP）仍带动整体收入稳步向上。</p>
+<h3>🎯 洞察四：版税环比减 6.3%，手机市场抵消部分增长</h3>
+<p>版税 6.70 亿美元，同比增 8.1%、环比减 6.3%；Q1 的同比增速是 22%。公司说 Armv9、CSS 等每颗芯片费率较高的技术，以及数据中心部署增加带动增长，但内存价格对智能手机市场的影响抵消了一部分。合作伙伴回报的单季芯片出货超过 100 亿颗，比去年同期多 15 亿颗。公司没有公布平均每颗芯片的版税。</p>
 </div>
 
 <div class="sb">
-<h3>🎯 洞察五：Arm PC 市场份额突破 20%，实体 AI 边缘机器人版税暴增 50%</h3>
-<p>高通 Snapdragon X 系列与后续联发科/英伟达 AI PC 芯片放量，推动 Arm PC 全球市场份额达 20%。此外，在智能汽车、工业边缘机器人与无人载具等「实体 AI（Physical AI）」领域，版税同比增长高达 50%，构筑广泛的终端边缘护城河。</p>
+<h3>🎯 洞察五：实体 AI 版税同比增 50%，主要来自汽车</h3>
+<p>公司说实体 AI 版税同比增 50%，来自高级驾驶辅助与车载信息娱乐系统采用增加；机器人被列为之后的需求来源，本季没有提供数字。PC 方面，Arm 架构约占全球出货 20%，股东信提到 Google 的 Googlebook 与 NVIDIA 的 RTX Spark。这两块的版税金额都没有披露，无法判断对营收的贡献。</p>
 </div>
 
 ---
 
-## 3. 🛡️ 护城河与 Q3 指引展望
+## 3. 🛡️ 护城河与 Q3 FY27 展望
 
 <div class="sb">
-<h3>🏰 核心护城河：全球架构标准的统治地位、极低功耗优势与多元子系统生态</h3>
-<p>全球 99% 的智能手机、逾 50% 的云服务器及 20% 的 PC 采用 Arm 架构，生态开发者超过 2,000 万人。随着云算力功耗逼近电网极限，Arm 的每瓦性能成为 AI 时代不可替代的计算标准。</p>
+<h3>🏰 核心护城河：跨设备的架构普及度与开发者生态</h3>
+<p>中期报告说，Arm 的产品用在几乎所有智能手机、多数平板与数字电视；股东信说平台的开发者超过 3,000 万人。芯片设计完成后，授权客户每出货一颗芯片就付版税，所以授权合同会影响往后几年的版税。Non-GAAP 毛利率 97.9%，反映营收以 IP 授权为主。AGI CPU 开始出货后，营收结构会加入实体芯片，毛利率可能不同（本文推论）。</p>
 </div>
 
-### 2027 财年第三季度（Q3 FY27）经营指引（官方公布）
+### Q3 FY27 业绩指引（公司公布）
 
 <div class="sw"><table>
-<thead><tr><th>指引运营指标</th><th>Q3 FY27 指引区间</th><th>中值</th><th>预估同比增长</th><th>关键动能与达成可行性</th></tr></thead>
+<thead><tr><th>指标</th><th>指引区间</th><th>中值</th><th>YoY</th><th>点评</th></tr></thead>
 <tbody>
-<tr><td><b>总营业收入 (US$M)</b></td><td>$1,490 – $1,590</td><td><b>$1,540</b></td><td class="good">+24.0%</td><td class="good">🟢 授权合约续约旺季与服务器放量</td></tr>
-<tr><td><b>Non-GAAP 稀释 EPS (US$)</b></td><td>$0.52 – $0.60</td><td><b>$0.56</b></td><td class="good">+21.7%</td><td class="good">🟢 经营杠杆推动净利润两位数增长</td></tr>
-<tr><td><b>全年营收预估 (FY27)</b></td><td>$5,850 – $6,050</td><td><b>$5,950</b></td><td class="good">+25.3%</td><td class="good">🟢 全年增长目标稳固</td></tr>
-<tr><td><b>全年 Non-GAAP EPS</b></td><td>$2.10 – $2.20</td><td><b>$2.15</b></td><td class="good">+30.3%</td><td class="good">🟢 高毛利与高版税双重拉动盈利</td></tr>
+<tr><td><b>营收（US$ 百万）</b></td><td>1,490 – 1,590</td><td><b>1,540</b></td><td class="good">+24.0%</td><td>环比增 6.7%</td></tr>
+<tr><td><b>Non-GAAP 营业费用（US$ 百万）</b></td><td>—</td><td><b>~825</b></td><td>+15.2%</td><td>环比增 6.6%</td></tr>
+<tr><td><b>Non-GAAP 稀释 EPS（美元）</b></td><td>0.52 – 0.60</td><td><b>0.56</b></td><td class="good">+30.2%</td><td>去年同期 0.43 美元</td></tr>
 </tbody></table></div>
+
+> 📌 YoY 以指引中值对 Q3 FY26 实际值计算，当时营收 12.42 亿美元、Non-GAAP 营业费用 7.16 亿美元（本文推算）。股东信只提供下一季指引，没有 FY27 全年的营收或 EPS 指引。
 
 ---
 
 ## 4. ⚠️ 风险提示
 
-<h3 class="risk-red">🔴 高风险（High Risk）</h3>
+<h3 class="risk-red">🔴 高风险</h3>
 <div class="sb rh"><ul>
-<li><b>RISC-V 开源生态在边缘计算抢占份额</b>：若微控制器与物联网低端市场加速采用开源 RISC-V 架构，可能长期侵蚀 Arm 低端 IP 授权基础。</li>
-<li><b>自研 AGI 芯片可能与客户产生利益冲突</b>：直接销售 AGI CPU 芯片可能引发部分定制芯片客户的竞争疑虑，考验商业模式的平衡。</li>
+<li><b>AGI CPU 放量与供应</b>：首批商业出货要到 FY27 Q4，营收还没有实绩；公司说仍在扩充产能。中期报告披露，Arm 为保留 2027 到 2029 年的制造产能，预计要预付 2.00 亿美元，用量未达最低标准时还要补款。</li>
+<li><b>自制芯片与客户关系</b>：Arm 直接卖 CPU，可能与使用 Arm IP 自制服务器芯片的客户竞争（本文推论）。</li>
 </ul></div>
 
-<h3 class="risk-gold">🟡 中风险（Medium Risk）</h3>
+<h3 class="risk-gold">🟡 中风险</h3>
 <div class="sb rm"><ul>
-<li><b>高通（Qualcomm）授权诉讼与专利纠纷后续</b>：若 Nuvia 核心争议诉讼判决不利，可能影响部分 PC 芯片版税的计算基准与合约条款。</li>
-<li><b>智能手机终端市场换机周期拉长</b>：全球手机出货增速放缓，若 Armv9 转换速度放缓，将限制版税短期爆发力度。</li>
+<li><b>与高通的诉讼</b>：2026 年 10 月陪审团在 4 项主张支持 Arm、2 项支持高通，并判给高通象征性赔偿。高通能否扣留部分版税等争点，法院还没有裁定。</li>
+<li><b>智能手机市场</b>：内存价格已影响本季版税，若持续，版税增长会再受压。</li>
 </ul></div>
 
-<h3 class="risk-green">🟢 低风险／潜在机会（Low Risk / Opportunity）</h3>
+<h3 class="risk-green">🟢 低风险／潜在机会</h3>
 <div class="sb rl"><ul>
-<li><b>CSP 云厂商自研 CPU 全面扩大导入</b>：微软、Google 与亚马逊的自研芯片加速替代 x86，单台服务器的版税价值大幅翻倍。</li>
-<li><b>AI PC 在企业采购与消费市场加速渗透</b>：Windows on Arm 生态成熟，若 2027 年 PC 市场份额冲向 30%，将带来巨额版税红利。</li>
+<li><b>授权先行</b>：公司认为授权增长是版税的先行指标，新设计量产后版税会加速。</li>
+<li><b>无银行借款</b>：现金与短期投资 36.2 亿美元，表上没有银行借款或公司债。</li>
 </ul></div>
 
 ---
 
 ## 5. 📊 估值观察
 
-### 全球半导体与计算架构权重巨头横向对比（Peer Comparison）
+### 估值指标（以 2026/11/4 收盘价计）
 
 <div class="sw"><table>
-<thead><tr><th>企业名称 (代码)</th><th>总市值 (US$B)</th><th>TTM PE</th><th>Forward PE</th><th>毛利率 (GM%)</th><th>主要计算受益产品与战略定位</th></tr></thead>
+<thead><tr><th>指标</th><th>数值</th><th>点评</th></tr></thead>
 <tbody>
-<tr><td><b>Arm Holdings (ARM)</b></td><td><b>148.5</b></td><td><b>78.2x</b></td><td><b>44.5x</b></td><td><b>96.2%</b></td><td class="good">🟢 全球 CPU 架构霸主、自研 AGI 芯片即将放量</td></tr>
-<tr><td><b>NVIDIA (NVDA)</b></td><td>3,520.0</td><td>42.5x</td><td>31.2x</td><td>75.5%</td><td class="good">🟢 全球 AI GPU 霸主、Grace CPU 采用 Arm 架构</td></tr>
-<tr><td><b>Broadcom (AVGO)</b></td><td>840.0</td><td>33.8x</td><td>24.5x</td><td>63.0%</td><td class="good">🟢 云定制 ASIC 龙头、高速网络交换芯片</td></tr>
-<tr><td><b>Qualcomm (QCOM)</b></td><td>172.0</td><td>15.8x</td><td>14.2x</td><td>52.4%</td><td class="good">🟢 Snapdragon X 系列 AI PC、车用座舱芯片</td></tr>
-<tr><td><b>Intel (INTC)</b></td><td>108.0</td><td>亏损</td><td>24.0x</td><td>38.2%</td><td class="bad">🔴 x86 服务器与 PC 市场份额持续遭 Arm 架构侵蚀</td></tr>
+<tr><td><b>收盘价</b></td><td>US$191.80</td><td>财报在当日收盘后公布</td></tr>
+<tr><td><b>市值（估算）</b></td><td>US$2,052亿</td><td>10.70 亿股</td></tr>
+<tr><td><b>企业价值 EV（估算）</b></td><td>US$2,016亿</td><td>扣除现金 36.2 亿</td></tr>
+<tr><td><b>市盈率（Non-GAAP）</b></td><td>95.9x</td><td>近四季 EPS 2.00 美元</td></tr>
+<tr><td><b>市盈率（GAAP）</b></td><td>220.5x</td><td>近四季 EPS 0.87 美元</td></tr>
+<tr><td><b>市销率</b></td><td>37.6x</td><td>近四季营收 54.6 亿</td></tr>
+<tr><td><b>市净率</b></td><td>22.6x</td><td>—</td></tr>
+<tr><td><b>自由现金流收益率</b></td><td>0.53%</td><td>近四季 10.96 亿</td></tr>
 </tbody></table></div>
 
-> 📌 **同业估值解析**：Arm 目前远期市盈率约 44.5x，处于半导体同业溢价区间。高估值主要来自其高达 96% 的超高毛利率、独步全球的生态垄断性，以及自研 AGI CPU 跨入实体芯片销售所打开的百亿美元全新 TAM。
+> 📌 近四季＝FY26 Q3 到 FY27 Q2：Non-GAAP EPS 0.43、0.60、0.45、0.52 美元，GAAP EPS 0.21、0.29、0.25、0.12 美元，营收 1,242、1,490、1,289、1,443 百万美元。市值＝股价 × 期末流通股数（本文推算）。股价取自 Yahoo Finance。
+
+---
+
+### 同行毛利率与营收增长（各公司最近一季）
+
+<div class="sw"><table>
+<thead><tr><th>公司</th><th>季度</th><th>Non-GAAP 毛利率</th><th>营收 YoY</th><th>点评</th></tr></thead>
+<tbody>
+<tr><td><b>Arm (ARM)</b></td><td>FY27 Q2</td><td>97.9%</td><td class="good">+27.1%</td><td>以 IP 授权为主</td></tr>
+<tr><td><b>NVIDIA (NVDA)</b></td><td>FY27 Q2</td><td>75.0%</td><td class="good">+106%</td><td>Vera CPU 采用 Arm 架构</td></tr>
+<tr><td><b>Broadcom (AVGO)</b></td><td>FY26 Q3</td><td>75.0%</td><td class="good">+86%</td><td>AI 半导体营收同比增 221%</td></tr>
+<tr><td><b>Qualcomm (QCOM)</b></td><td>FY26 Q4</td><td>52.4%</td><td class="bad">-7.3%</td><td>Non-GAAP 营收</td></tr>
+<tr><td><b>Intel (INTC)</b></td><td>2026 Q3</td><td>44.1%</td><td class="good">+21%</td><td>GAAP 毛利率 43.0%</td></tr>
+</tbody></table></div>
+
+> 📌 数字取自各公司财报新闻稿，高通的毛利率由调节表计算。Arm 以授权为主，其他公司卖芯片，毛利率不能直接比较。同行的预估市盈率没有官方出处，本文不列。
 
 ---
 
 ## 6. 📋 关键观察
 
-- **授权增长动能爆发**：授权营收飙升 50% 突破 7.7 亿美元，ATA 与 CSS 子系统长约加速芯片立项。
-- **自研 AGI 芯片战略突破**：预计贡献 20 亿美元营收，Q4 FY27 正式交货，商业模式出现重大进化。
-- **云服务器份额突破 50%**：各大 CSP 巨头全面转向 Arm 架构，服务器版税维持翻倍的强劲走势。
-- **单季出货突破 100 亿颗**：Armv9 渗透拉高平均版税费率，抵御消费电子低迷周期。
-- **PC 与实体 AI 双翼齐飞**：Arm PC 市场份额突破 20%，车载与边缘机器人版税同比强劲增长 50%。
+- **授权同比增 50.1%**：较平滑的 ACV 同比增 12%，单季授权受合同时点影响。
+- **版税同比增 8.1%、环比减 6.3%**：数据中心版税同比增一倍，手机市场抵消部分增长。
+- **利润率扩大**：Non-GAAP 营业利润率 44.2%，比去年同期高 3.1pp；GAAP 营业利润率只有 13.9%，差距主要是股权激励。
+- **单季现金流下降**：自由现金流 1.10 亿美元，去年同期 4.11 亿美元；近 12 个月同比增 2%。
+- **后续观察**：AGI CPU 能否在 FY27 Q4 如期出货，以及版税何时恢复环比增长。
 
-> 💡 **一句话总结**：凭借授权收入大增 50%、云份额过半及自研 AGI 芯片锁定 20 亿美元的重磅进展，Arm 成功完成从单纯 IP 授权商向全方位 AI 计算解决方案巨头的质变跃升。
+> 💡 **一句话总结**：Arm 本季靠授权营收同比增 50% 带动利润，但版税环比减少、单季现金流下降；自研 AGI CPU 的营收要到 FY27 Q4 出货后才能验证。
 
 <div class="disc">
-<b>免责声明与版权声明</b><br>
-本报告所载数据、图表及观点仅供研究参考，不构成任何形式的买卖建议、投资要约或法律意见。财务数据取自 Arm Holdings plc 官方新闻稿及 2026/11/04 业绩会披露信息，半导体架构与芯片立项进度存在不确定性，投资者应独立评估风险并自负盈亏。版权所有，转载请注明出处。
+<b>免责声明（Disclaimer）</b>：本报告仅为客观的财务数据整理与产业战略分析，不构成任何证券的买入、卖出或持有建议，也不提供目标价预测。投资者应独立判断并自负投资风险。<br><br>
+<b>资料来源（Sources）</b>：Arm FY27 Q2 股东信与新闻稿（SEC Form 6-K，2026-11-04）；Arm FY27 Q2 中期财务报告（SEC Form 6-K，2026-11-04）；Arm FY27 Q1 股东信（2026-07-29）、FY26 Q4 股东信（2026-05-06）、FY26 Q3 股东信（2026-02-04）；NVIDIA FY27 Q2、Broadcom FY26 Q3、高通 FY26 Q4、Intel 2026 Q3 新闻稿（SEC Form 8-K）；Yahoo Finance 股价（ARM，2026-11-04）。
 </div>
