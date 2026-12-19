@@ -77,3 +77,9 @@ goog-q3-2026:
   en: "Corrected (2026-12-18): the original valuation tables had errors in the share-price date, net cash, decline from the high, EV/EBITDA and Meta’s market cap. These have been corrected from the companies’ financial reports, and estimates without a source have been removed."
   ja: "訂正済み（2026/12/18）：当初のバリュエーション表は、株価の日付、ネットキャッシュ、高値からの下落率、EV/EBITDA、Metaの時価総額に誤りがありました。各社の決算資料に基づき訂正し、出典のない予想値は削除しました。"
   ko: "정정 완료(2026/12/18): 최초 밸류에이션 표에는 주가 날짜, 순현금, 고점 대비 하락률, EV/EBITDA, Meta 시가총액에 오류가 있었습니다. 각 회사의 재무보고서를 바탕으로 정정했으며, 출처가 없는 추정치는 삭제했습니다."
+mu-q4-fy2026:
+  zh-tw: "已更正（2026/12/19）：原版把客戶依策略合約支付的保證金寫成「預付」；客戶達到最低採購量後，這些款項要退還，已更正用詞。"
+  zh-cn: "已更正（2026/12/19）：原版把客户依策略合约支付的保证金写成“预付”；客户达到最低采购量后，这些款项要退还，已更正用词。"
+  en: "Corrected (2026-12-19): the original version described deposits paid by customers under strategic agreements as prepayments. These deposits are returned once customers meet minimum purchases, and the wording has been corrected."
+  ja: "訂正済み（2026/12/19）：当初の記事は、顧客が戦略契約に基づき支払った保証金を「前払い」と記載していました。顧客が最低購入量を満たせば返還されるため、表現を訂正しました。"
+  ko: "정정 완료(2026/12/19): 최초 기사에는 고객이 전략 계약에 따라 낸 보증금이 '선지급'으로 잘못 표현되었습니다. 고객이 최소 구매량을 채우면 돌려주는 돈이므로 표현을 정정했습니다."
